@@ -1,0 +1,22 @@
+Data and outputs licence
+
+Copyright (c) 2026 Joseph Amponsah, Pallavi Dubey, Jian Shi and Mark Mba Wright
+
+The data files compiled by the authors (data/parameters/, and the tables the authors compiled in data/raw/ and
+data/validation/) and the outputs in results/ and figures/ are licensed under the Creative Commons Attribution 4.0
+International License (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
+
+Every value taken from a published source keeps the terms of that source. Third-party data in this package:
+
+- data/raw/what_a_waste/waw3_country.csv: World Bank, What a Waste Global Database, country-level data set of
+  What a Waste 3.0 (Cook et al., 2026), CC BY 4.0,
+  https://datacatalog.worldbank.org/search/dataset/0039597/what-a-waste-global-database.
+  Exported from the original spreadsheet to CSV; values unchanged.
+- data/raw/components/phyllis2_*.csv: records from Phyllis2, database for (treated) biomass, algae, feedstocks
+  for biogas production and biochar (TNO, https://phyllis.nl).
+- data/raw/policy/: values transcribed from ICAO CORSIA documents, the IPCC 2006 Guidelines Vol. 5 and
+  Commission Delegated Regulation (EU) 2023/1185, with their sources in each file.
+- data/validation/: values from the cited publications and from the US EPA Greenhouse Gas Reporting Program.
+
+The code is licensed separately under the MIT licence (LICENSE). The fonts in fonts/ are licensed under the SIL
+Open Font License 1.1 (fonts/OFL.txt).

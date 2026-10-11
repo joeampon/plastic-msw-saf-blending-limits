@@ -1,0 +1,10 @@
+# Source: Textile Exchange, Materials Market Report 2025 (Sept 2025), https://textileexchange.org; fibre shares of 2024 global production. Elemental composition from the fibre formulas.
+fibre,mass_share_2024,formula_or_basis,C_wt,H_wt,O_wt,N_wt,biogenic,source
+polyester,0.59,PET C10H8O4,62.50,4.20,33.30,0.00,0,"Textile Exchange Materials Market Report 2025, p5 (78 Mt)"
+cotton,0.19,cellulose C6H10O5,44.45,6.22,49.34,0.00,1,"MMR 2025 p5 (24.5 Mt)"
+other_plant,0.05,cellulose C6H10O5,44.45,6.22,49.34,0.00,1,"MMR 2025 p11 (6.9 Mt: jute, coir, flax, hemp...)"
+mmcf,0.06,cellulose C6H10O5,44.45,6.22,49.34,0.00,1,"MMR 2025 p6 (8.4 Mt)"
+polyamide,0.05,nylon-6 C6H11NO,63.68,9.80,14.14,12.38,0,"MMR 2025 p6 (7.0 Mt)"
+other_synthetic,0.05,50/50 PP (C3H6) + acrylic (C3H3N),76.77,10.04,0.00,13.20,0,"MMR 2025 p11/p60 (6.3 Mt: PP, acrylic, elastane)"
+wool,0.009,keratin (typical),50.0,7.0,22.0,16.0,1,"MMR 2025 p6 (~1 Mt)"
+mix_result,1.0,"ash-free: C 57.75 H 5.40 O 35.39 N 1.42 S 0.03",57.75,5.40,35.39,1.42,0.239,carbon-weighted biogenic share

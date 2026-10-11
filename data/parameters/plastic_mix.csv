@@ -1,0 +1,2 @@
+region,PE,PP,PS,PET,PVC,ash_wt_pct_dry,moisture_ar,source,verified
+us_residual_2018,0.4740,0.2750,0.0761,0.1463,0.0285,7.6,2.0,"Resin split: US EPA Facts and Figures (F&F) 2018 Table 8 (generation minus recycled, by resin; 'other resins' 9.4% and PLA 0.3% redistributed pro rata). Moisture 2% as received: Tchobanoglous et al. 1993 Table 4-1 typical for plastics in MSW. Ash 7.6% dry: measured on an MRF-reject mixed plastic (Parrillo et al. 2024 Energy Fuels 38:22172 Table 1), used as a proxy",DERIVED

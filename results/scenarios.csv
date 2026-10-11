@@ -1,0 +1,183 @@
+scenario,label,archetype,method,target,x_star,status,x_min,CI_at_0
+base,Central case,us_residual_2018,CI_us_mix,50%,0.2720951037325489,chlorine,0.0,-5.831936405492561
+base,Central case,us_residual_2018,CI_landfill,50%,0.17810945128455788,cross,0.0,8.156638817114949
+base,Central case,us_residual_2018,corsia_actual_landfill,CORSIA 10%,0.05922444594838062,cross,0.0,74.16849107987375
+base,Central case,us_residual_2018_14C,CI_us_mix,50%,0.3014540129488259,chlorine,0.0,-29.742222301190637
+base,Central case,us_residual_2018_14C,CI_landfill,50%,0.2673970132423994,cross,0.0,-20.593153357337382
+base,Central case,us_residual_2018_14C,corsia_actual_landfill,CORSIA 10%,0.16129973798505465,cross,0.0,61.11824051212737
+base,Central case,waw3_HIC,CI_landfill,50%,0.29299271198252363,cross,0.0,-48.20204583549244
+base,Central case,waw3_UMIC,CI_landfill,50%,0.3213986948357906,chlorine,0.0,-77.00029769170675
+base,Central case,waw3_LMIC,CI_landfill,50%,0.33448767611850416,chlorine,0.0,-104.77684081506294
+base,Central case,waw3_LIC,CI_landfill,50%,0.3662093297350547,cross,0.0,-172.29531165191668
+grid_clean,Clean grid (0.10 kg CO2e/kWh),us_residual_2018,CI_us_mix,50%,0.2720951037325489,chlorine,0.0,-5.9289136921478764
+grid_clean,Clean grid (0.10 kg CO2e/kWh),us_residual_2018,CI_landfill,50%,0.1342985362157964,cross,0.0,13.639320170936566
+grid_clean,Clean grid (0.10 kg CO2e/kWh),us_residual_2018,corsia_actual_landfill,CORSIA 10%,0.100037225929914,cross,0.0,69.44790303690858
+grid_clean,Clean grid (0.10 kg CO2e/kWh),us_residual_2018_14C,CI_us_mix,50%,0.3014540129488259,chlorine,0.0,-30.871588518584016
+grid_clean,Clean grid (0.10 kg CO2e/kWh),us_residual_2018_14C,CI_landfill,50%,0.22308097249582023,cross,0.0,-16.325894514315916
+grid_clean,Clean grid (0.10 kg CO2e/kWh),us_residual_2018_14C,corsia_actual_landfill,CORSIA 10%,0.19761931755839068,cross,0.0,55.4018705284806
+grid_coal,Coal-heavy grid (0.70 kg CO2e/kWh),us_residual_2018,CI_us_mix,50%,0.2720951037325489,chlorine,0.0,-5.732999981733115
+grid_coal,Coal-heavy grid (0.70 kg CO2e/kWh),us_residual_2018,CI_landfill,50%,0.23621369493481068,cross,0.0,2.5631962238221773
+grid_coal,Coal-heavy grid (0.70 kg CO2e/kWh),us_residual_2018,corsia_actual_landfill,CORSIA 10%,0.042129310842113465,cross,0.0,75.98552690913489
+grid_coal,Coal-heavy grid (0.70 kg CO2e/kWh),us_residual_2018_14C,CI_us_mix,50%,0.3014540129488259,chlorine,0.0,-28.590040604658007
+grid_coal,Coal-heavy grid (0.70 kg CO2e/kWh),us_residual_2018_14C,CI_landfill,50%,0.3014540129488259,chlorine,0.0,-24.9466194497128
+grid_coal,Coal-heavy grid (0.70 kg CO2e/kWh),us_residual_2018_14C,corsia_actual_landfill,CORSIA 10%,0.15396765620246827,cross,0.0,62.186034514551665
+cl_06,Chlorine cap 0.6 wt%,us_residual_2018,CI_us_mix,50%,0.0,chlorine,0.0,-5.831936405492561
+cl_06,Chlorine cap 0.6 wt%,us_residual_2018,CI_landfill,50%,0.0,chlorine,0.0,8.156638817114949
+cl_06,Chlorine cap 0.6 wt%,us_residual_2018,corsia_actual_landfill,CORSIA 10%,0.0,chlorine,0.0,74.16849107987375
+cl_06,Chlorine cap 0.6 wt%,us_residual_2018_14C,CI_us_mix,50%,0.0,chlorine,0.0,-29.742222301190637
+cl_06,Chlorine cap 0.6 wt%,us_residual_2018_14C,CI_landfill,50%,0.0,chlorine,0.0,-20.593153357337382
+cl_06,Chlorine cap 0.6 wt%,us_residual_2018_14C,corsia_actual_landfill,CORSIA 10%,0.0,chlorine,0.0,61.11824051212737
+cl_15,Chlorine cap 1.5 wt%,us_residual_2018,CI_us_mix,50%,0.31878652071484015,cross,0.0,-5.831936405492561
+cl_15,Chlorine cap 1.5 wt%,us_residual_2018,CI_landfill,50%,0.17810945128455788,cross,0.0,8.156638817114949
+cl_15,Chlorine cap 1.5 wt%,us_residual_2018,corsia_actual_landfill,CORSIA 10%,0.05922444594838062,cross,0.0,74.16849107987375
+cl_15,Chlorine cap 1.5 wt%,us_residual_2018_14C,CI_us_mix,50%,0.39355423491243746,cross,0.0,-29.742222301190637
+cl_15,Chlorine cap 1.5 wt%,us_residual_2018_14C,CI_landfill,50%,0.2673970132423994,cross,0.0,-20.593153357337382
+cl_15,Chlorine cap 1.5 wt%,us_residual_2018_14C,corsia_actual_landfill,CORSIA 10%,0.16129973798505465,cross,0.0,61.11824051212737
+lf_minimal,Landfill: minimal gas collection,us_residual_2018,CI_us_mix,50%,0.2720951037325489,chlorine,0.0,-26.848503822682446
+lf_minimal,Landfill: minimal gas collection,us_residual_2018,CI_landfill,50%,0.2709103433597339,cross,0.0,-17.819838510531742
+lf_minimal,Landfill: minimal gas collection,us_residual_2018,corsia_actual_landfill,CORSIA 10%,0.2125370874791667,cross,0.0,53.37359708578008
+lf_minimal,Landfill: minimal gas collection,us_residual_2018_14C,CI_us_mix,50%,0.3014540129488259,chlorine,0.0,-55.37798799859047
+lf_minimal,Landfill: minimal gas collection,us_residual_2018_14C,CI_landfill,50%,0.3014540129488259,chlorine,0.0,-52.27895975932357
+lf_minimal,Landfill: minimal gas collection,us_residual_2018_14C,corsia_actual_landfill,CORSIA 10%,0.2990083686926642,cross,0.0,35.727120853543326
+lf_minimal,Landfill: minimal gas collection,waw3_HIC,CI_landfill,50%,0.35160987426319157,chlorine,0.0,-89.80577063017255
+lf_minimal,Landfill: minimal gas collection,waw3_UMIC,CI_landfill,50%,0.3213986948357906,chlorine,0.0,-121.35858595328058
+lf_minimal,Landfill: minimal gas collection,waw3_LMIC,CI_landfill,50%,0.33448767611850416,chlorine,0.0,-153.09232951447055
+lf_minimal,Landfill: minimal gas collection,waw3_LIC,CI_landfill,50%,0.3901905698849595,chlorine,0.0,-233.58636454352276
+lf_active,Landfill: active gas collection,us_residual_2018,CI_us_mix,50%,0.18579097293092825,cross,0.0,19.97230304375356
+lf_active,Landfill: active gas collection,us_residual_2018,CI_landfill,50%,0.025858822880809783,cross,0.0,40.05067877638316
+lf_active,Landfill: active gas collection,us_residual_2018,corsia_actual_landfill,CORSIA 10%,0.042129310842113465,cross,0.0,75.98552690913489
+lf_active,Landfill: active gas collection,us_residual_2018_14C,CI_us_mix,50%,0.2773906428661349,cross,0.0,0.5758563046283216
+lf_active,Landfill: active gas collection,us_residual_2018_14C,CI_landfill,50%,0.13420241569686922,cross,0.0,16.87999179945486
+lf_active,Landfill: active gas collection,us_residual_2018_14C,corsia_actual_landfill,CORSIA 10%,0.15396765620246827,cross,0.0,62.186034514551665
+lf_active,Landfill: active gas collection,waw3_HIC,CI_landfill,50%,0.15554648622697856,cross,0.0,3.2665486549093283
+lf_active,Landfill: active gas collection,waw3_UMIC,CI_landfill,50%,0.1837744914517851,cross,0.0,-12.020301023101537
+lf_active,Landfill: active gas collection,waw3_LMIC,CI_landfill,50%,0.2067452759161207,cross,0.0,-28.556760544345448
+lf_active,Landfill: active gas collection,waw3_LIC,CI_landfill,50%,0.2320467478696513,cross,0.0,-69.0301205254953
+lf_ipcc,Landfill: IPCC bulk decay (DOCf 0.5),us_residual_2018,CI_us_mix,50%,0.2720951037325489,chlorine,0.0,-12.72398098060093
+lf_ipcc,Landfill: IPCC bulk decay (DOCf 0.5),us_residual_2018,CI_landfill,50%,0.2111254281298481,cross,0.0,-0.36192827771898783
+lf_ipcc,Landfill: IPCC bulk decay (DOCf 0.5),us_residual_2018,corsia_actual_landfill,CORSIA 10%,0.05922444594838062,cross,0.0,74.16849107987375
+lf_ipcc,Landfill: IPCC bulk decay (DOCf 0.5),us_residual_2018_14C,CI_us_mix,50%,0.3014540129488259,chlorine,0.0,-38.258474283362304
+lf_ipcc,Landfill: IPCC bulk decay (DOCf 0.5),us_residual_2018_14C,CI_landfill,50%,0.29766381599891784,cross,0.0,-31.119240807301544
+lf_ipcc,Landfill: IPCC bulk decay (DOCf 0.5),us_residual_2018_14C,corsia_actual_landfill,CORSIA 10%,0.16129973798505465,cross,0.0,61.11824051212737
+lf_ipcc,Landfill: IPCC bulk decay (DOCf 0.5),waw3_HIC,CI_landfill,50%,0.25173997098051126,cross,0.0,-30.81436814692238
+lf_ipcc,Landfill: IPCC bulk decay (DOCf 0.5),waw3_UMIC,CI_landfill,50%,0.23240532885513945,cross,0.0,-31.51235618897278
+lf_ipcc,Landfill: IPCC bulk decay (DOCf 0.5),waw3_LMIC,CI_landfill,50%,0.241165192770707,cross,0.0,-44.55332447764712
+lf_ipcc,Landfill: IPCC bulk decay (DOCf 0.5),waw3_LIC,CI_landfill,50%,0.244589490403768,cross,0.0,-77.15289345697131
+lf_nostorage,Landfill carbon storage not counted,us_residual_2018,CI_us_mix,50%,0.2720951037325489,chlorine,0.0,-48.96076640959866
+lf_nostorage,Landfill carbon storage not counted,us_residual_2018,CI_landfill,50%,0.2720951037325489,chlorine,0.0,-45.15059506796019
+lf_nostorage,Landfill carbon storage not counted,us_residual_2018,corsia_actual_landfill,CORSIA 10%,0.05922444594838062,cross,0.0,74.16849107987375
+lf_nostorage,Landfill carbon storage not counted,us_residual_2018_14C,CI_us_mix,50%,0.3014540129488259,chlorine,0.0,-81.68466426627741
+lf_nostorage,Landfill carbon storage not counted,us_residual_2018_14C,CI_landfill,50%,0.3014540129488259,chlorine,0.0,-84.79401162618463
+lf_nostorage,Landfill carbon storage not counted,us_residual_2018_14C,corsia_actual_landfill,CORSIA 10%,0.16129973798505465,cross,0.0,61.11824051212737
+lf_nostorage,Landfill carbon storage not counted,waw3_HIC,CI_landfill,50%,0.35160987426319157,chlorine,0.0,-107.05835874746012
+lf_nostorage,Landfill carbon storage not counted,waw3_UMIC,CI_landfill,50%,0.3213986948357906,chlorine,0.0,-124.19639921008849
+lf_nostorage,Landfill carbon storage not counted,waw3_LMIC,CI_landfill,50%,0.33448767611850416,chlorine,0.0,-151.19812934541244
+lf_nostorage,Landfill carbon storage not counted,waw3_LIC,CI_landfill,50%,0.3901905698849595,chlorine,0.0,-220.10757052934312
+lf_storage_allC,Landfill: all undecomposed biogenic carbon counted as stored,us_residual_2018,CI_us_mix,50%,0.2720951037325489,chlorine,0.0,1.5558888426624842
+lf_storage_allC,Landfill: all undecomposed biogenic carbon counted as stored,us_residual_2018,CI_landfill,50%,0.139720933676722,cross,0.0,17.287990823834583
+lf_storage_allC,Landfill: all undecomposed biogenic carbon counted as stored,us_residual_2018,corsia_actual_landfill,CORSIA 10%,0.05922444594838062,cross,0.0,74.16849107987375
+lf_storage_allC,Landfill: all undecomposed biogenic carbon counted as stored,us_residual_2018_14C,CI_us_mix,50%,0.3014540129488259,chlorine,0.0,-13.9897490496908
+lf_storage_allC,Landfill: all undecomposed biogenic carbon counted as stored,us_residual_2018_14C,CI_landfill,50%,0.2036797718365671,cross,0.0,-1.1230964184835721
+lf_storage_allC,Landfill: all undecomposed biogenic carbon counted as stored,us_residual_2018_14C,corsia_actual_landfill,CORSIA 10%,0.16129973798505465,cross,0.0,61.11824051212737
+lf_storage_allC,Landfill: all undecomposed biogenic carbon counted as stored,waw3_HIC,CI_landfill,50%,0.2769182289937023,cross,0.0,-41.21988362847395
+lf_storage_allC,Landfill: all undecomposed biogenic carbon counted as stored,waw3_UMIC,CI_landfill,50%,0.31693519629593153,cross,0.0,-71.97213974281613
+lf_storage_allC,Landfill: all undecomposed biogenic carbon counted as stored,waw3_LMIC,CI_landfill,50%,0.33448767611850416,chlorine,0.0,-99.52661473429137
+lf_storage_allC,Landfill: all undecomposed biogenic carbon counted as stored,waw3_LIC,CI_landfill,50%,0.36198925858025294,cross,0.0,-168.36717646608608
+lf_nopower,No power from landfill gas,us_residual_2018,CI_us_mix,50%,0.2720951037325489,chlorine,0.0,-11.611618929332844
+lf_nopower,No power from landfill gas,us_residual_2018,CI_landfill,50%,0.20594692151177335,cross,0.0,1.0129512176483815
+lf_nopower,No power from landfill gas,us_residual_2018,corsia_actual_landfill,CORSIA 10%,0.11299988490249865,cross,0.0,67.85847945341862
+lf_nopower,No power from landfill gas,us_residual_2018_14C,CI_us_mix,50%,0.3014540129488259,chlorine,0.0,-36.73399946755012
+lf_nopower,No power from landfill gas,us_residual_2018_14C,CI_landfill,50%,0.2924990473882847,cross,0.0,-29.234989934957678
+lf_nopower,No power from landfill gas,us_residual_2018_14C,corsia_actual_landfill,CORSIA 10%,0.2091258953199397,cross,0.0,53.47716683028304
+lf_nopower,No power from landfill gas,waw3_HIC,CI_landfill,50%,0.3176413466237311,cross,0.0,-59.62453665388756
+lf_nopower,No power from landfill gas,waw3_UMIC,CI_landfill,50%,0.3213986948357906,chlorine,0.0,-89.66421488514038
+lf_nopower,No power from landfill gas,waw3_LMIC,CI_landfill,50%,0.33448767611850416,chlorine,0.0,-118.84644999232273
+lf_nopower,No power from landfill gas,waw3_LIC,CI_landfill,50%,0.38511515606146146,cross,0.0,-190.46467866831486
+lf_dumpsite,"Unmanaged dumpsite (MCF 0.8, no gas capture)",us_residual_2018,CI_us_mix,50%,0.2720951037325489,chlorine,0.0,-97.44505515701037
+lf_dumpsite,"Unmanaged dumpsite (MCF 0.8, no gas capture)",us_residual_2018,CI_landfill,50%,0.2720951037325489,chlorine,0.0,-105.07717595976106
+lf_dumpsite,"Unmanaged dumpsite (MCF 0.8, no gas capture)",us_residual_2018,corsia_actual_landfill,CORSIA 10%,0.2720951037325489,chlorine,0.0,0.0
+lf_dumpsite,"Unmanaged dumpsite (MCF 0.8, no gas capture)",us_residual_2018_14C,CI_us_mix,50%,0.3014540129488259,chlorine,0.0,-140.72446208700393
+lf_dumpsite,"Unmanaged dumpsite (MCF 0.8, no gas capture)",us_residual_2018_14C,CI_landfill,50%,0.3014540129488259,chlorine,0.0,-157.7672017326026
+lf_dumpsite,"Unmanaged dumpsite (MCF 0.8, no gas capture)",us_residual_2018_14C,corsia_actual_landfill,CORSIA 10%,0.3014540129488259,chlorine,0.0,0.0
+lf_dumpsite,"Unmanaged dumpsite (MCF 0.8, no gas capture)",waw3_HIC,CI_landfill,50%,0.35160987426319157,chlorine,0.0,-229.33546505216708
+lf_dumpsite,"Unmanaged dumpsite (MCF 0.8, no gas capture)",waw3_UMIC,CI_landfill,50%,0.3213986948357906,chlorine,0.0,-276.55018922515046
+lf_dumpsite,"Unmanaged dumpsite (MCF 0.8, no gas capture)",waw3_LMIC,CI_landfill,50%,0.33448767611850416,chlorine,0.0,-325.79910363118535
+lf_dumpsite,"Unmanaged dumpsite (MCF 0.8, no gas capture)",waw3_LIC,CI_landfill,50%,0.3901905698849595,chlorine,0.0,-456.9461509697157
+wgs_m100,WGS approach −100 K,us_residual_2018,CI_us_mix,50%,0.2720951037325489,chlorine,0.0,-5.777019658698263
+wgs_m100,WGS approach −100 K,us_residual_2018,CI_landfill,50%,0.17858749933625678,cross,0.0,8.171931447805193
+wgs_m100,WGS approach −100 K,us_residual_2018,corsia_actual_landfill,CORSIA 10%,0.06029493643631117,cross,0.0,74.06992466105842
+wgs_m100,WGS approach −100 K,us_residual_2018_14C,CI_us_mix,50%,0.3014540129488259,chlorine,0.0,-29.614798920128152
+wgs_m100,WGS approach −100 K,us_residual_2018_14C,CI_landfill,50%,0.2678206943597388,cross,0.0,-20.492671796622087
+wgs_m100,WGS approach −100 K,us_residual_2018_14C,corsia_actual_landfill,CORSIA 10%,0.16228657522339654,cross,0.0,61.02809350173737
+wgs_p100,WGS approach +100 K,us_residual_2018,CI_us_mix,50%,0.2720951037325489,chlorine,0.0,-5.876455796771934
+wgs_p100,WGS approach +100 K,us_residual_2018,CI_landfill,50%,0.17772506030286608,cross,0.0,8.144241531257041
+wgs_p100,WGS approach +100 K,us_residual_2018,corsia_actual_landfill,CORSIA 10%,0.05835539925283835,cross,0.0,74.2486807618073
+wgs_p100,WGS approach +100 K,us_residual_2018_14C,CI_us_mix,50%,0.3014540129488259,chlorine,0.0,-29.845624623717594
+wgs_p100,WGS approach +100 K,us_residual_2018_14C,CI_landfill,50%,0.2670567868933644,cross,0.0,-20.6746927629143
+wgs_p100,WGS approach +100 K,us_residual_2018_14C,corsia_actual_landfill,CORSIA 10%,0.16050010011361027,cross,0.0,61.19166542966469
+ref_t22,Refinery: de Klerk Table 22 design,us_residual_2018,CI_us_mix,50%,0.2720951037325489,chlorine,0.0,-9.637881201879345
+ref_t22,Refinery: de Klerk Table 22 design,us_residual_2018,CI_landfill,50%,0.17201674981332302,cross,0.0,5.716792394747762
+ref_t22,Refinery: de Klerk Table 22 design,us_residual_2018,corsia_actual_landfill,CORSIA 10%,0.006694123296462247,cross,0.0,79.35560471752024
+ref_t22,Refinery: de Klerk Table 22 design,us_residual_2018_14C,CI_us_mix,50%,0.3014540129488259,chlorine,0.0,-35.88040425094953
+ref_t22,Refinery: de Klerk Table 22 design,us_residual_2018_14C,CI_landfill,50%,0.2616455988659438,cross,0.0,-25.837854162012118
+ref_t22,Refinery: de Klerk Table 22 design,us_residual_2018_14C,corsia_actual_landfill,CORSIA 10%,0.11150090002732507,cross,0.0,65.34006769721586
+ref_diesel,Refinery keeps 12 % diesel,us_residual_2018,CI_us_mix,50%,0.2720951037325489,chlorine,0.0,-5.173428173408958
+ref_diesel,Refinery keeps 12 % diesel,us_residual_2018,CI_landfill,50%,0.1798385844833642,cross,0.0,8.55913050319236
+ref_diesel,Refinery keeps 12 % diesel,us_residual_2018,corsia_actual_landfill,CORSIA 10%,0.0715686206690902,cross,0.0,73.11123097535344
+ref_diesel,Refinery keeps 12 % diesel,us_residual_2018_14C,CI_us_mix,50%,0.3014540129488259,chlorine,0.0,-28.63695893780012
+ref_diesel,Refinery keeps 12 % diesel,us_residual_2018_14C,CI_landfill,50%,0.26898118163950807,cross,0.0,-19.655334711718574
+ref_diesel,Refinery keeps 12 % diesel,us_residual_2018_14C,corsia_actual_landfill,CORSIA 10%,0.17291836676533826,cross,0.0,60.258409261613295
+agr_090,AGR removes 90 % of CO2,us_residual_2018,CI_us_mix,50%,0.2720951037325489,chlorine,0.0,-0.8823949867308796
+agr_090,AGR removes 90 % of CO2,us_residual_2018,CI_landfill,50%,0.1517408401752408,cross,0.0,13.106180235876627
+agr_090,AGR removes 90 % of CO2,us_residual_2018,corsia_actual_landfill,CORSIA 10%,0.03253945478430537,cross,0.0,76.7046327418535
+agr_090,AGR removes 90 % of CO2,us_residual_2018_14C,CI_us_mix,50%,0.3014540129488259,chlorine,0.0,-24.62196822685474
+agr_090,AGR removes 90 % of CO2,us_residual_2018_14C,CI_landfill,50%,0.24323426829447684,cross,0.0,-15.472899283001485
+agr_090,AGR removes 90 % of CO2,us_residual_2018_14C,corsia_actual_landfill,CORSIA 10%,0.1374005002333162,cross,0.0,63.2026481871197
+ftconv_060,FT CO conversion 60 %,us_residual_2018,CI_us_mix,50%,0.2720951037325489,chlorine,0.0,-12.916518316706881
+ftconv_060,FT CO conversion 60 %,us_residual_2018,CI_landfill,50%,0.1713949418880218,cross,0.0,3.403486109668553
+ftconv_060,FT CO conversion 60 %,us_residual_2018,corsia_actual_landfill,CORSIA 10%,0.0,none,,82.62624412550976
+ftconv_060,FT CO conversion 60 %,us_residual_2018_14C,CI_us_mix,50%,0.3014540129488259,chlorine,0.0,-40.807446530042235
+ftconv_060,FT CO conversion 60 %,us_residual_2018_14C,CI_landfill,50%,0.2610417264934852,cross,0.0,-30.13353276221345
+ftconv_060,FT CO conversion 60 %,us_residual_2018_14C,corsia_actual_landfill,CORSIA 10%,0.08544911267202679,cross,0.0,67.99662000896518
+ftconv_085,FT CO conversion 85 %,us_residual_2018,CI_us_mix,50%,0.2720951037325489,chlorine,0.0,1.6693856181461577
+ftconv_085,FT CO conversion 85 %,us_residual_2018,CI_landfill,50%,0.18848384052712086,cross,0.0,13.18938874264646
+ftconv_085,FT CO conversion 85 %,us_residual_2018,corsia_actual_landfill,CORSIA 10%,0.2163724441348602,cross,0.0,63.93004655480764
+ftconv_085,FT CO conversion 85 %,us_residual_2018_14C,CI_us_mix,50%,0.3014540129488259,chlorine,0.0,-18.02610252946538
+ftconv_085,FT CO conversion 85 %,us_residual_2018_14C,CI_landfill,50%,0.27703259636638056,cross,0.0,-10.491575163939164
+ftconv_085,FT CO conversion 85 %,us_residual_2018_14C,corsia_actual_landfill,CORSIA 10%,0.3014540129488259,chlorine,0.0,52.7934770055195
+bio_ccs_credit,CORSIA: stored biogenic CO2 credited,us_residual_2018,CI_us_mix,50%,0.2720951037325489,chlorine,0.0,-5.831936405492561
+bio_ccs_credit,CORSIA: stored biogenic CO2 credited,us_residual_2018,CI_landfill,50%,0.17810945128455788,cross,0.0,8.156638817114949
+bio_ccs_credit,CORSIA: stored biogenic CO2 credited,us_residual_2018,corsia_actual_landfill,CORSIA 10%,0.2720951037325489,chlorine,0.0,35.17449923596079
+bio_ccs_credit,CORSIA: stored biogenic CO2 credited,us_residual_2018_14C,CI_us_mix,50%,0.3014540129488259,chlorine,0.0,-29.742222301190637
+bio_ccs_credit,CORSIA: stored biogenic CO2 credited,us_residual_2018_14C,CI_landfill,50%,0.2673970132423994,cross,0.0,-20.593153357337382
+bio_ccs_credit,CORSIA: stored biogenic CO2 credited,us_residual_2018_14C,corsia_actual_landfill,CORSIA 10%,0.3014540129488259,chlorine,0.0,10.132122394529347
+cl_org_low,Chlorine of non-plastic MSW 0.24 wt% (30 % of MSW chlorine),us_residual_2018,CI_us_mix,50%,0.3197585489727082,cross,0.0,-5.983006744518788
+cl_org_low,Chlorine of non-plastic MSW 0.24 wt% (30 % of MSW chlorine),us_residual_2018,CI_landfill,50%,0.1790933448922787,cross,0.0,7.972763686860983
+cl_org_low,Chlorine of non-plastic MSW 0.24 wt% (30 % of MSW chlorine),us_residual_2018,corsia_actual_landfill,CORSIA 10%,0.060450504672013995,cross,0.0,74.0464260712505
+cl_org_low,Chlorine of non-plastic MSW 0.24 wt% (30 % of MSW chlorine),us_residual_2018_14C,CI_us_mix,50%,0.39421661904266414,cross,0.0,-29.770968096780535
+cl_org_low,Chlorine of non-plastic MSW 0.24 wt% (30 % of MSW chlorine),us_residual_2018_14C,CI_landfill,50%,0.26799487904591296,cross,0.0,-20.636417191894704
+cl_org_low,Chlorine of non-plastic MSW 0.24 wt% (30 % of MSW chlorine),us_residual_2018_14C,corsia_actual_landfill,CORSIA 10%,0.16211367320373574,cross,0.0,61.0429320668669
+cl_org_high,Chlorine of non-plastic MSW 0.83 wt% (60 % of MSW chlorine),us_residual_2018,CI_us_mix,50%,0.07992897207054472,chlorine,0.0,-5.653340140246166
+cl_org_high,Chlorine of non-plastic MSW 0.83 wt% (60 % of MSW chlorine),us_residual_2018,CI_landfill,50%,0.07992897207054472,chlorine,0.0,8.374017262298203
+cl_org_high,Chlorine of non-plastic MSW 0.83 wt% (60 % of MSW chlorine),us_residual_2018,corsia_actual_landfill,CORSIA 10%,0.05777128100437544,cross,0.0,74.31281170899705
+cl_org_high,Chlorine of non-plastic MSW 0.83 wt% (60 % of MSW chlorine),us_residual_2018_14C,CI_us_mix,50%,0.11756843472368615,chlorine,0.0,-29.70813857667108
+cl_org_high,Chlorine of non-plastic MSW 0.83 wt% (60 % of MSW chlorine),us_residual_2018_14C,CI_landfill,50%,0.11756843472368615,chlorine,0.0,-20.541854916578664
+cl_org_high,Chlorine of non-plastic MSW 0.83 wt% (60 % of MSW chlorine),us_residual_2018_14C,corsia_actual_landfill,CORSIA 10%,0.11756843472368615,chlorine,0.0,61.20755743153224
+gas_commercial,Gasifier calibrated to the commercial MSW gasifier (heat loss raised to match its CO2 share),us_residual_2018,CI_us_mix,50%,0.2720951037325489,chlorine,0.0,-26.330421949374
+gas_commercial,Gasifier calibrated to the commercial MSW gasifier (heat loss raised to match its CO2 share),us_residual_2018,CI_landfill,50%,0.21293057275565866,cross,0.0,-8.624607946315507
+gas_commercial,Gasifier calibrated to the commercial MSW gasifier (heat loss raised to match its CO2 share),us_residual_2018,corsia_actual_landfill,CORSIA 10%,0.004404576224496191,cross,0.0,79.61925994109414
+gas_commercial,Gasifier calibrated to the commercial MSW gasifier (heat loss raised to match its CO2 share),us_residual_2018_14C,CI_us_mix,50%,0.3014540129488259,chlorine,0.0,-56.89083548622625
+gas_commercial,Gasifier calibrated to the commercial MSW gasifier (heat loss raised to match its CO2 share),us_residual_2018_14C,CI_landfill,50%,0.29992999536283554,cross,0.0,-45.28343278956071
+gas_commercial,Gasifier calibrated to the commercial MSW gasifier (heat loss raised to match its CO2 share),us_residual_2018_14C,corsia_actual_landfill,CORSIA 10%,0.10764144813106413,cross,0.0,66.09775738282661
+hv_inert,MSW heating value at GHGRP default (more fines),us_residual_2018,CI_us_mix,50%,0.27339500790213916,cross,0.0,-13.89048144586044
+hv_inert,MSW heating value at GHGRP default (more fines),us_residual_2018,CI_landfill,50%,0.1500692146318767,cross,0.0,1.7950564531097202
+hv_inert,MSW heating value at GHGRP default (more fines),us_residual_2018,corsia_actual_landfill,CORSIA 10%,0.02251536576703924,cross,0.0,77.2628552542897
+hv_inert,MSW heating value at GHGRP default (more fines),us_residual_2018_14C,CI_us_mix,50%,0.33800598394700326,cross,0.0,-41.425507225409724
+hv_inert,MSW heating value at GHGRP default (more fines),us_residual_2018_14C,CI_landfill,50%,0.22305444408987424,cross,0.0,-30.888295644776708
+hv_inert,MSW heating value at GHGRP default (more fines),us_residual_2018_14C,corsia_actual_landfill,CORSIA 10%,0.10724871348572546,cross,0.0,64.41118522917715
+hv_wet,"MSW heating value at GHGRP default (wetter, more fines)",us_residual_2018,CI_us_mix,50%,0.2308967631745954,cross,0.0,-1.8258115219825153
+hv_wet,"MSW heating value at GHGRP default (wetter, more fines)",us_residual_2018,CI_landfill,50%,0.10539265655616313,cross,0.0,16.224713246366544
+hv_wet,"MSW heating value at GHGRP default (wetter, more fines)",us_residual_2018,corsia_actual_landfill,CORSIA 10%,0.0,none,,81.20288003971233
+hv_wet,"MSW heating value at GHGRP default (wetter, more fines)",us_residual_2018_14C,CI_us_mix,50%,0.30822846536631004,cross,0.0,-31.835843465817206
+hv_wet,"MSW heating value at GHGRP default (wetter, more fines)",us_residual_2018_14C,CI_landfill,50%,0.1926415809116473,cross,0.0,-19.194739323565166
+hv_wet,"MSW heating value at GHGRP default (wetter, more fines)",us_residual_2018_14C,corsia_actual_landfill,CORSIA 10%,0.09608186484073353,cross,0.0,66.01498743715979

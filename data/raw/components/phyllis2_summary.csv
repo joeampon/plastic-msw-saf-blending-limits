@@ -1,0 +1,9 @@
+# Source: Phyllis2, database for (treated) biomass, algae, feedstocks for biogas production and biochar. TNO, https://phyllis.nl (accessed 2 Oct 2026). Records summarised by the authors; IDs as in Phyllis2.
+group,n_records,C_mean,C_sd,H_mean,H_sd,O_mean,O_sd,N_mean,S_mean,ash_mean,ash_sd,LHV_dry_MJ_kg,phyllis_ids,note
+tyre_rubber,9,76.16,7.58,7.44,1.48,4.81,2.33,0.50,1.69,11.73,8.09,33.03,1183 1876 2154 3630 1495 1687 918 2917 1775,"dry basis wt%; #1183 remark: 14% natural rubber, 27% synthetic rubber, 28% carbon black, 14% oils, 4% organic fabrics, 10% steel, 3% oxides"
+leather,2,49.84,0.75,8.14,0.54,22.47,0.49,12.01,1.84,5.56,0.34,18.90,2930 2755,
+paper_cardboard_plain,21,44.70,3.88,6.04,0.64,42.59,4.96,0.20,0.10,7.26,4.08,16.86,709 1410 1333 2216 2217 2740 1506 1328 1329 1330 1332 634 636 637 638 1108 2167 1811 1812 1809 1810,excludes glossy and waxed paper
+paper_glossy,3,28.28,3.40,3.30,0.51,35.79,7.03,0.08,0.03,32.55,8.79,11.14,2219 2742 2743,
+rdf,31,47.35,6.54,7.14,2.08,28.57,5.95,0.75,0.34,15.85,6.83,19.33,879 1419 2192 1412 2758-2767 849 959 1386 1390 1441 1803-1807 1813 1910 2902 3284 3656 3622 3623,validation target for blended RDF composition
+msw_mixed,6,38.68,7.81,4.95,2.36,23.98,4.50,1.10,0.34,33.50,11.77,15.06,1411 1776 1324 1325 1518 2920,
+food,0,,,,,,,,,,,,1587 1588 1589 1590 1591,no ultimate analysis in these Phyllis records

@@ -1,0 +1,49 @@
+scenario,label,archetype,method,target,x_star,status,x_min,CI_at_0
+base,Central case,us_residual_2018,CI_landfill,50%,0.17810945128455788,cross,0.0,8.156638817114949
+base,Central case,us_residual_2018_14C,CI_landfill,50%,0.2673970132423994,cross,0.0,-20.593153357337382
+base,Central case,waw3_HIC,CI_landfill,50%,0.29299271198252363,cross,0.0,-48.20204583549244
+base,Central case,waw3_UMIC,CI_landfill,50%,0.3213986948357906,chlorine,0.0,-77.00029769170675
+base,Central case,waw3_LMIC,CI_landfill,50%,0.33448767611850416,chlorine,0.0,-104.77684081506294
+base,Central case,waw3_LIC,CI_landfill,50%,0.3662093297350547,cross,0.0,-172.29531165191668
+lf_minimal,Landfill: minimal gas collection,us_residual_2018,CI_landfill,50%,0.2709103433597339,cross,0.0,-17.819838510531742
+lf_minimal,Landfill: minimal gas collection,us_residual_2018_14C,CI_landfill,50%,0.3014540129488259,chlorine,0.0,-52.27895975932357
+lf_minimal,Landfill: minimal gas collection,waw3_HIC,CI_landfill,50%,0.35160987426319157,chlorine,0.0,-89.80577063017255
+lf_minimal,Landfill: minimal gas collection,waw3_UMIC,CI_landfill,50%,0.3213986948357906,chlorine,0.0,-121.35858595328058
+lf_minimal,Landfill: minimal gas collection,waw3_LMIC,CI_landfill,50%,0.33448767611850416,chlorine,0.0,-153.09232951447055
+lf_minimal,Landfill: minimal gas collection,waw3_LIC,CI_landfill,50%,0.3901905698849595,chlorine,0.0,-233.58636454352276
+lf_active,Landfill: active gas collection,us_residual_2018,CI_landfill,50%,0.025858822880809783,cross,0.0,40.05067877638316
+lf_active,Landfill: active gas collection,us_residual_2018_14C,CI_landfill,50%,0.13420241569686922,cross,0.0,16.87999179945486
+lf_active,Landfill: active gas collection,waw3_HIC,CI_landfill,50%,0.15554648622697856,cross,0.0,3.2665486549093283
+lf_active,Landfill: active gas collection,waw3_UMIC,CI_landfill,50%,0.1837744914517851,cross,0.0,-12.020301023101537
+lf_active,Landfill: active gas collection,waw3_LMIC,CI_landfill,50%,0.2067452759161207,cross,0.0,-28.556760544345448
+lf_active,Landfill: active gas collection,waw3_LIC,CI_landfill,50%,0.2320467478696513,cross,0.0,-69.0301205254953
+lf_ipcc,Landfill: IPCC bulk decay (DOCf 0.5),us_residual_2018,CI_landfill,50%,0.2111254281298481,cross,0.0,-0.36192827771898783
+lf_ipcc,Landfill: IPCC bulk decay (DOCf 0.5),us_residual_2018_14C,CI_landfill,50%,0.29766381599891784,cross,0.0,-31.119240807301544
+lf_ipcc,Landfill: IPCC bulk decay (DOCf 0.5),waw3_HIC,CI_landfill,50%,0.25173997098051126,cross,0.0,-30.81436814692238
+lf_ipcc,Landfill: IPCC bulk decay (DOCf 0.5),waw3_UMIC,CI_landfill,50%,0.23240532885513945,cross,0.0,-31.51235618897278
+lf_ipcc,Landfill: IPCC bulk decay (DOCf 0.5),waw3_LMIC,CI_landfill,50%,0.241165192770707,cross,0.0,-44.55332447764712
+lf_ipcc,Landfill: IPCC bulk decay (DOCf 0.5),waw3_LIC,CI_landfill,50%,0.244589490403768,cross,0.0,-77.15289345697131
+lf_nostorage,Landfill carbon storage not counted,us_residual_2018,CI_landfill,50%,0.2720951037325489,chlorine,0.0,-45.15059506796019
+lf_nostorage,Landfill carbon storage not counted,us_residual_2018_14C,CI_landfill,50%,0.3014540129488259,chlorine,0.0,-84.79401162618463
+lf_nostorage,Landfill carbon storage not counted,waw3_HIC,CI_landfill,50%,0.35160987426319157,chlorine,0.0,-107.05835874746012
+lf_nostorage,Landfill carbon storage not counted,waw3_UMIC,CI_landfill,50%,0.3213986948357906,chlorine,0.0,-124.19639921008849
+lf_nostorage,Landfill carbon storage not counted,waw3_LMIC,CI_landfill,50%,0.33448767611850416,chlorine,0.0,-151.19812934541244
+lf_nostorage,Landfill carbon storage not counted,waw3_LIC,CI_landfill,50%,0.3901905698849595,chlorine,0.0,-220.10757052934312
+lf_storage_allC,Landfill: all undecomposed biogenic carbon counted as stored,us_residual_2018,CI_landfill,50%,0.139720933676722,cross,0.0,17.287990823834583
+lf_storage_allC,Landfill: all undecomposed biogenic carbon counted as stored,us_residual_2018_14C,CI_landfill,50%,0.2036797718365671,cross,0.0,-1.1230964184835721
+lf_storage_allC,Landfill: all undecomposed biogenic carbon counted as stored,waw3_HIC,CI_landfill,50%,0.2769182289937023,cross,0.0,-41.21988362847395
+lf_storage_allC,Landfill: all undecomposed biogenic carbon counted as stored,waw3_UMIC,CI_landfill,50%,0.31693519629593153,cross,0.0,-71.97213974281613
+lf_storage_allC,Landfill: all undecomposed biogenic carbon counted as stored,waw3_LMIC,CI_landfill,50%,0.33448767611850416,chlorine,0.0,-99.52661473429137
+lf_storage_allC,Landfill: all undecomposed biogenic carbon counted as stored,waw3_LIC,CI_landfill,50%,0.36198925858025294,cross,0.0,-168.36717646608608
+lf_nopower,No power from landfill gas,us_residual_2018,CI_landfill,50%,0.20594692151177335,cross,0.0,1.0129512176483815
+lf_nopower,No power from landfill gas,us_residual_2018_14C,CI_landfill,50%,0.2924990473882847,cross,0.0,-29.234989934957678
+lf_nopower,No power from landfill gas,waw3_HIC,CI_landfill,50%,0.3176413466237311,cross,0.0,-59.62453665388756
+lf_nopower,No power from landfill gas,waw3_UMIC,CI_landfill,50%,0.3213986948357906,chlorine,0.0,-89.66421488514038
+lf_nopower,No power from landfill gas,waw3_LMIC,CI_landfill,50%,0.33448767611850416,chlorine,0.0,-118.84644999232273
+lf_nopower,No power from landfill gas,waw3_LIC,CI_landfill,50%,0.38511515606146146,cross,0.0,-190.46467866831486
+lf_dumpsite,"Unmanaged dumpsite (MCF 0.8, no gas capture)",us_residual_2018,CI_landfill,50%,0.2720951037325489,chlorine,0.0,-105.07717595976106
+lf_dumpsite,"Unmanaged dumpsite (MCF 0.8, no gas capture)",us_residual_2018_14C,CI_landfill,50%,0.3014540129488259,chlorine,0.0,-157.7672017326026
+lf_dumpsite,"Unmanaged dumpsite (MCF 0.8, no gas capture)",waw3_HIC,CI_landfill,50%,0.35160987426319157,chlorine,0.0,-229.33546505216708
+lf_dumpsite,"Unmanaged dumpsite (MCF 0.8, no gas capture)",waw3_UMIC,CI_landfill,50%,0.3213986948357906,chlorine,0.0,-276.55018922515046
+lf_dumpsite,"Unmanaged dumpsite (MCF 0.8, no gas capture)",waw3_LMIC,CI_landfill,50%,0.33448767611850416,chlorine,0.0,-325.79910363118535
+lf_dumpsite,"Unmanaged dumpsite (MCF 0.8, no gas capture)",waw3_LIC,CI_landfill,50%,0.3901905698849595,chlorine,0.0,-456.9461509697157

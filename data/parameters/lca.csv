@@ -1,0 +1,30 @@
+name,value,unit,low,high,dist,source,verified,note
+baseline_corsia,89.0,g CO2e/MJ,,,,"ICAO, CORSIA Sustainability Criteria for CORSIA Eligible Fuels (Nov 2022), Principle 1.1: >=10% reduction against the baseline life cycle emissions value of 89 gCO2e/MJ for aviation fuel; same value in ICAO Doc 06 (Nov 2025) Sec. 3.1.1",TRUE,accessed 2 Oct 2026
+baseline_eu,94.0,g CO2e/MJ,,,,"Dir. (EU) 2018/2001 consolidated 16 Jul 2024, Annex V C.2 (EF(t) = 94); same value in Del. Reg. (EU) 2023/1185 Annex A",TRUE,accessed 2 Oct 2026
+grid_EF,0.397,kg CO2e/kWh,0.33,0.45,tri,"R&D GREET1 2025 Rev1, sheet Electric row 222 (Stationary U.S. Mix, target year 2025): 12210 + 104064 = 116274 g CO2e/mmBtu at user site / 293.07 kWh/mmBtu",TRUE,"range = uncertainty of the US-average 2025-2030 grid (assumed); cleaner (0.10) and coal-heavy (0.70) grids are run as scenarios, not sampled"
+msw_collection,20.0,kg CO2e/t wet MSW,10,40,tri,"assumption: MSW collection and haul, 10-40 kg CO2e/t wet (diesel trucks)",ASSUMPTION,
+mpw_collection_sorting,60.0,kg CO2e/t wet plastic,30,120,tri,assumption: separate plastic collection + MRF sorting,ASSUMPTION,
+chemicals_catalysts,1.5,g CO2e/MJ liquids,0.5,3.0,tri,"assumption: FT catalyst, AGR solvent, caustic",ASSUMPTION,
+fuel_td,1.0,g CO2e/MJ,0.5,1.5,tri,assumption: jet transport and distribution,ASSUMPTION,
+ccs_transport_storage,2.5,kg CO2e/t CO2,1,10,tri,"Derived from R&D GREET1 2025 Rev1 sheet BECCS (2.2): pipeline 145 km, re-compression 0.752 kWh/t CO2 x 0.397 = 0.30 kg; 100-yr storage leakage 0.2% = 2.0 kg; sum 2.3 kg, central value set at 2.5",DERIVED,pipeline embodied emissions excluded (small); high value covers longer pipelines
+ash_landfill,5.0,kg CO2e/t ash,2,10,tri,assumption: ash handling and landfill,ASSUMPTION,
+h2_import_EF,11.0,kg CO2e/kg H2,,,,assumption: SMR hydrogen; not used in any run (no H2 import needed),ASSUMPTION,not used: no run imports hydrogen
+wte_net_elec_eff,0.16,LHV basis,0.14,0.22,tri,"derived so that the model reproduces US EPA's ""a typical waste-to-energy plant generates about 550 kWh per ton of waste"" (short ton; = 606 kWh/t = 2.18 MJ/kg as received) for EPA combusted MSW: 2.18 MJ/kg over the model LHV of that MSW (13.8 MJ/kg as received)",DERIVED,"calibrated to electricity per kg of waste, which is what the counterfactual needs; equivalent to ~0.19-0.21 on a typical 10-12 MJ/kg LHV"
+wte_bottom_ash_C,0.01,frac of C unburned,0.0,0.03,tri,assumption: unburned carbon in WtE bottom ash,ASSUMPTION,
+lf_operation,5.0,kg CO2e/t wet waste landfilled,2,10,tri,assumption: landfill operation,ASSUMPTION,
+lf_DOCf,0.5,frac,,,,"IPCC 2006 Vol. 5 Ch. 3 Sec. 3.2.3: recommended default DOCf = 0.5 (anaerobic SWDS, DOC incl. lignin); long-term stored DOC = W x DOC x (1-DOCf) x MCF (Annex 3A.1 Eq. 3A1.19)",TRUE,used only in the IPCC bulk-decay scenario; the base case uses material-specific DOC/DOCf (landfill_doc.csv)
+lf_F,0.5,CH4 fraction in LFG,,,,IPCC 2006 Vol. 5 Ch. 3 (F = 0.5) and ICAO Doc 07 Sec. 6.1 Eq. 1,TRUE,
+lf_MCF,1.0,managed anaerobic,,,,"ICAO Doc 07 CORSIA Methodology for Actual Life Cycle Emissions Values, Nov 2025, Table 3 (anaerobic managed SWDS = 1.0; from IPCC 2006)",TRUE,
+lf_OX,0.1,oxidation in cover,,,,"ICAO Doc 07 CORSIA Methodology for Actual Life Cycle Emissions Values, Nov 2025, Sec. 6.1 Step 6 (10% for modern sanitary landfills, 0% otherwise)",TRUE,
+lf_capture,1.0,scale on Doc 07 Table 4 collection efficiencies,0.85,1.15,tri,"assumption: +-15% uncertainty on the ICAO Doc 07 Table 4 lifetime landfill-gas collection efficiencies (category-specific, temperate wet, moderate collection by default); minimal and active collection regimes are run as scenarios",ASSUMPTION,capped at 0.99
+lf_capture_energy_eff,0.255,captured CH4 LHV to power,,,,"ICAO Doc 07 CORSIA Methodology for Actual Life Cycle Emissions Values, Nov 2025, Sec. 6.1 Eq. 4 example values: net electric efficiency 30% x capacity factor 85%",TRUE,applies only where captured gas makes power rather than being flared
+gwp_ch4_bio,28,kg CO2e/kg,,,,"ICAO Doc 07 CORSIA Methodology for Actual Life Cycle Emissions Values, Nov 2025, Sec. 2.2.1: AR5 GWP100 (CH4 28, N2O 265)",TRUE,"used in physical and CORSIA accounting; the EU calculation in this model has no methane term (RED Annex V C.4 would use CH4 25)"
+us_plastic_fate_landfill,0.756,frac of plastic generated,,,,US EPA Facts and Figures (F&F) 2018 Table 8: 26970 of 35680 thousand short tons landfilled,TRUE,
+us_plastic_fate_wte,0.158,frac of plastic generated,,,,US EPA Facts and Figures (F&F) 2018 Table 8: 5620 of 35680 thousand short tons combusted with energy recovery,TRUE,
+us_plastic_fate_recycled,0.087,frac of plastic generated,,,,US EPA Facts and Figures (F&F) 2018 Table 8: 3090 of 35680 thousand short tons recycled,TRUE,
+us_msw_fate_landfill,0.500,frac of MSW generated,,,,US EPA Facts and Figures (F&F) 2018: 146120 of 292360 thousand short tons landfilled (Tables 1 and 4),TRUE,
+us_msw_fate_wte,0.118,frac of MSW generated,,,,US EPA Facts and Figures (F&F) 2018: 34550 of 292360 thousand short tons combusted (Table 3),TRUE,
+lf_collection,2,1 minimal / 2 moderate / 3 active,,,,ICAO Doc 07 (Nov 2025) Table 4 collection categories; US managed landfills taken as moderate collection (scenario),ASSUMPTION,"scenario switch, not sampled"
+lf_climate_wet,1,1 wet / 0 dry,,,,ICAO Doc 07 Table 4 climate categories; temperate wet for the US (scenario),ASSUMPTION,"scenario switch, not sampled"
+lf_docf_scale,1.0,scale on material DOCf,0.75,1.25,tri,assumption: +-25% uncertainty on the US EPA WARM material decomposition fractions reproduced in ICAO Doc 07 Table 2 (capped at 1),ASSUMPTION,
+lf_storage_all_bioC,0,0 DOC basis / 1 all biogenic carbon,,,,"ICAO Doc 07 Eq. 3 and IPCC 2006 Vol. 5 Ch. 3 count as stored only the degradable organic carbon that does not decompose, DOC x (1 - DOCf); 1 = all undecomposed biogenic carbon (scenario lf_storage_allC)",TRUE,

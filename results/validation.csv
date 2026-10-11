@@ -1,0 +1,23 @@
+test,quantity,model,reference,unit,abs_diff,source,note
+V1 closure,"max relative carbon closure error, 224 cases",4.130312805043014e-16,0.0,-,4.130312805043014e-16,mass balance,target < 1e-4
+V2 thermo,K_WGS at 1000 K,1.438464021336381,1.438,-,0.0004640213363811263,"NIST-JANAF 1000 K: dfG CO -200.275, H2O -192.590, CO2 -395.886 kJ/mol -> dG -3.021 kJ/mol",
+"V3 Swanson HT (1300 C, O2 0.35, steam 0.48 kg/kg)",H2 wet mol frac,0.2808610352178843,0.31,mol/mol,-0.029138964782115695,Swanson et al. 2010 NREL/TP-6A20-46587 Table 6,equilibrium check; same O2 and steam as reference
+"V3 Swanson HT (1300 C, O2 0.35, steam 0.48 kg/kg)",CO wet mol frac,0.2920760680431053,0.264,mol/mol,0.028076068043105307,Swanson et al. 2010 NREL/TP-6A20-46587 Table 6,equilibrium check; same O2 and steam as reference
+"V3 Swanson HT (1300 C, O2 0.35, steam 0.48 kg/kg)",CO2 wet mol frac,0.11022199645262312,0.137,mol/mol,-0.02677800354737689,Swanson et al. 2010 NREL/TP-6A20-46587 Table 6,equilibrium check; same O2 and steam as reference
+"V3 Swanson HT (1300 C, O2 0.35, steam 0.48 kg/kg)",H2O wet mol frac,0.30587880774028725,0.28,mol/mol,0.025878807740287224,Swanson et al. 2010 NREL/TP-6A20-46587 Table 6,equilibrium check; same O2 and steam as reference
+"V4 Swindon pilot (fixed O2, steam)",H2/CO,1.9393945700880448,2.536585365853659,mol/mol,-0.5971907957656142,Sebastiani et al. 2021 Fuel Process. Technol. 216:106783 Fig. 5 (digitised),"raw BFB, no reformer; tests WGS-equilibrium assumption"
+"V4 Swindon pilot (fixed O2, steam)",CO2/CO,2.5238556014314315,2.5731707317073176,mol/mol,-0.04931513027588608,same,
+"V4 Swindon pilot (fixed O2, steam)",H2O share of H2+CO+CO2+CH4+H2O,0.3847943278549529,0.3411371237458194,mol/mol,0.043657204109133485,same,
+V4 Swindon pilot (energy balance),"O2 demand, kg per kg as received",0.25771698031746026,0.28,kg/kg,-0.022283019682539762,Sebastiani 2021 Table 4 / Sec. 3.1 (0.28),"adiabatic + 2% heat loss at 780 C, same steam"
+V5 commercial MSW O2/steam gasifier (900 C),H2 dry vol% (of H2+CO+CO2+CH4),45.41440725998771,35.63895781637717,%,9.77544944361054,Zhang et al. 2025 Nat. Sustain. SI (RunTsing),different feed (US residual MSW vs Chinese RDF); plausibility only
+V5 commercial MSW O2/steam gasifier (900 C),CO dry vol% (of H2+CO+CO2+CH4),40.40835768007195,38.36848635235732,%,2.0398713277146285,Zhang et al. 2025 Nat. Sustain. SI (RunTsing),different feed (US residual MSW vs Chinese RDF); plausibility only
+V5 commercial MSW O2/steam gasifier (900 C),CO2 dry vol% (of H2+CO+CO2+CH4),13.083335405831868,23.314722911497107,%,-10.23138750566524,Zhang et al. 2025 Nat. Sustain. SI (RunTsing),different feed (US residual MSW vs Chinese RDF); plausibility only
+V5 commercial MSW O2/steam gasifier (900 C),CH4 dry vol% (of H2+CO+CO2+CH4),1.0938996541084627,2.6778329197684037,%,-1.583933265659941,Zhang et al. 2025 Nat. Sustain. SI (RunTsing),different feed (US residual MSW vs Chinese RDF); plausibility only
+V6 fossil C share of US combusted MSW,EPA material-flow composition,0.5504300271576222,0.4,frac,0.15043002715762221,"US EPA GHGRP Subpart C, 79 WtE plants, 7105 samples (median biogenic 0.60, IQR 0.58-0.63)",independent
+V6 fossil C share of US combusted MSW,14C-anchored (calibrated),0.3999999999948406,0.4,frac,-5.1594284400380275e-12,"US EPA GHGRP Subpart C, 79 WtE plants, 7105 samples (median biogenic 0.60, IQR 0.58-0.63)",calibrated by construction
+"V7 CORSIA (same plant, NBC 0 vs 1)","intercept, us_residual_2018",5.277921395260264,5.2,g/MJ,0.07792139526026354,ICAO Doc 06 Nov 2025 Table 1 row 1.3,
+"V7 CORSIA (same plant, NBC 0 vs 1)","slope, us_residual_2018",210.27660605507972,170.5,g/MJ per unit NBC,39.776606055079725,ICAO Doc 06 Nov 2025 Table 1 row 1.4,slope = feed carbon per MJ of products; higher means a less carbon-efficient plant than ICAO's reference
+"V7 CORSIA (same plant, NBC 0 vs 1)","intercept, waw3_HIC",6.407273781720169,5.2,g/MJ,1.2072737817201684,ICAO Doc 06 Nov 2025 Table 1 row 1.3,
+"V7 CORSIA (same plant, NBC 0 vs 1)","slope, waw3_HIC",222.3620030860152,170.5,g/MJ per unit NBC,51.86200308601519,ICAO Doc 06 Nov 2025 Table 1 row 1.4,slope = feed carbon per MJ of products; higher means a less carbon-efficient plant than ICAO's reference
+"V7 CORSIA (same plant, NBC 0 vs 1)","intercept, waw3_LMIC",7.591449382922382,5.2,g/MJ,2.3914493829223815,ICAO Doc 06 Nov 2025 Table 1 row 1.3,
+"V7 CORSIA (same plant, NBC 0 vs 1)","slope, waw3_LMIC",228.85871205488212,170.5,g/MJ per unit NBC,58.35871205488212,ICAO Doc 06 Nov 2025 Table 1 row 1.4,slope = feed carbon per MJ of products; higher means a less carbon-efficient plant than ICAO's reference

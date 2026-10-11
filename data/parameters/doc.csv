@@ -1,0 +1,15 @@
+component,DOC_wet,source,verified
+food,0.15,"IPCC 2006 Vol. 5 Ch. 2 Table 2.4 (DOC % of wet waste, default)",TRUE
+paper_cardboard,0.40,"IPCC 2006 Vol. 5 Ch. 2 Table 2.4 (DOC % of wet waste, default)",TRUE
+yard_green,0.20,"IPCC 2006 Vol. 5 Ch. 2 Table 2.4 (DOC % of wet waste, default) - garden and park waste",TRUE
+wood,0.43,"IPCC 2006 Vol. 5 Ch. 2 Table 2.4 (DOC % of wet waste, default)",TRUE
+textiles,0.24,"IPCC 2006 Vol. 5 Ch. 2 Table 2.4 (DOC % of wet waste, default)",TRUE
+rubber_leather,0.39,"IPCC 2006 Vol. 5 Ch. 2 Table 2.4 (DOC % of wet waste, default) - rubber & leather value in parentheses: natural rubber unlikely to degrade (footnote 5)",TRUE
+plastic,0.0,"IPCC 2006 Vol. 5 Ch. 2 Table 2.4 (DOC % of wet waste, default) - plastics: no DOC",TRUE
+glass,0.0,inert,TRUE
+metal,0.0,inert,TRUE
+other,0.0,"IPCC 2006 Vol. 5 Ch. 2 Table 2.4 (DOC % of wet waste, default) - other, inert waste: no DOC",TRUE
+misc_inorganic,0.0,inert,TRUE
+textiles_14C,0.24,"IPCC 2006 Vol. 5 Ch. 2 Table 2.4 (DOC % of wet waste, default)",TRUE
+rubber_leather_14C,0.39,"IPCC 2006 Vol. 5 Ch. 2 Table 2.4 (DOC % of wet waste, default) - rubber & leather value in parentheses: natural rubber unlikely to degrade (footnote 5)",TRUE
+nappies,0.24,"IPCC 2006 Vol. 5 Ch. 2 Table 2.4 (DOC % of wet waste, default) - disposable nappies",TRUE

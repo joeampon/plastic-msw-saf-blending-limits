@@ -1,0 +1,15 @@
+# Sebastiani, Macri, Gallucci, Materazzi (2021) Fuel Processing Technology 216, 106783. Swindon (UK) steam-O2 bubbling fluidised bed, UK MSW-derived RDF, no tar reformer.
+# Conditions (text + Table 4): bed 750 C (freeboard ~780 C), O2/fuel 0.28 kg/kg as received, steam/O2 2.7 mol/mol, ~300 kW thermal input, 40-60 kg/h.
+# Feed (Table 5, wt% as received): C 41.76, H 5.05, O 23.39, N 3.02, S 0.13, Cl 0.25, ash 11.80, moisture 14.60; GCV 21.34, NCV 19.89 MJ/kg.
+# Gas composition: experimental bars of Fig. 5 (wet mol%), digitised from the figure at 150 dpi; read error about +/-0.5 points. Error bars in the paper are about +/-1.5-3 points.
+quantity,value,unit,basis,how_obtained
+H2,20.8,mol%,wet,digitised Fig. 5 (experimental)
+H2O,30.6,mol%,wet,digitised Fig. 5 (experimental)
+CO,8.2,mol%,wet,digitised Fig. 5 (experimental)
+CO2,21.1,mol%,wet,digitised Fig. 5 (experimental)
+CH4,9.0,mol%,wet,digitised Fig. 5 (experimental)
+GHV,8.3,MJ/Nm3,dry gas,digitised Fig. 5 (experimental)
+tars,9900,ppmv,wet,digitised Fig. 6 (experimental)
+benzene,8450,ppmv,wet,digitised Fig. 6 (experimental)
+H2_to_CO,2.54,mol/mol,,derived from digitised values
+CH4_share_of_gas_C,0.235,mol C/mol C,CO+CO2+CH4 only,derived; C2+ and tars excluded so true hydrocarbon carbon share is higher

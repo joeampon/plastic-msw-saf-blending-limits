@@ -1,0 +1,6 @@
+polymer,formula_C,formula_H,formula_O,formula_Cl,biogenic_C_fraction,source,verified
+PE,2,4,0,0,0.0,repeat unit (C2H4)n; stoichiometry,TRUE
+PP,3,6,0,0,0.0,repeat unit (C3H6)n; stoichiometry,TRUE
+PS,8,8,0,0,0.0,repeat unit (C8H8)n; stoichiometry,TRUE
+PET,10,8,4,0,0.0,repeat unit (C10H8O4)n; stoichiometry,TRUE
+PVC,2,3,0,1,0.0,repeat unit (C2H3Cl)n; stoichiometry,TRUE

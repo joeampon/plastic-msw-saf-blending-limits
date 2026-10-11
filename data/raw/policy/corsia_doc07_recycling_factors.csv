@@ -1,0 +1,10 @@
+# ICAO Doc 07 (Nov 2025) Sec. 6.2 Recycling Emissions Credit (REC), Tables 5-6 (from UNFCCC AMS-III.AJ v7.0), pp. 31-33. SEC: specific electricity consumption; SFC: specific fuel consumption. Source PDF: https://www.icao.int/sites/default/files/environmental-protection/CORSIA/Documents/CORSIA%20Eligible%20Fuels/ICAO-document-07-Methodology-for-Actual-Life-Cycle-Emissions-November-2025.pdf (accessed 2 Oct 2026)
+table,material,SEC_virgin_MWh_per_t,SFC_virgin_GJ_per_t,SEC_recycling_MWh_per_t,CI_virgin_gCO2e_per_t,note
+T5,PET,1.11,15.0,0.83,,
+T5,HDPE,0.83,15.0,0.83,,
+T5,LDPE,1.67,15.0,0.83,,
+T5,PP,0.56,11.6,0.83,,
+T6,Aluminium,,,0.66,8.40e6,
+T6,Steel,,,0.9,1.27e6,
+CONST,quality/loss factor L,,,,,0.75 for all materials
+CONST,CI coal / NG / fuel oil / diesel (US stationary),,,,,"100.7 / 69.4 / 95.6 / 93.4 gCO2e/MJ (Step 1b)"

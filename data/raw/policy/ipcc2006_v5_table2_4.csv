@@ -1,0 +1,14 @@
+# IPCC 2006 Guidelines Vol. 5 Ch. 2 Table 2.4, p. 2.14: default dry matter, DOC, total carbon and fossil carbon fraction of MSW components.
+# Source PDF: https://www.ipcc-nggip.iges.or.jp/public/2006gl/pdf/5_Volume5/V5_2_Ch2_Waste_Data.pdf (text extracted 2 Oct 2026)
+component,dry_matter_pct_wet,DOC_pct_wet,DOC_pct_wet_range,DOC_pct_dry,DOC_pct_dry_range,total_C_pct_dry,total_C_pct_dry_range,fossil_C_pct_of_total,fossil_C_range,footnote
+paper_cardboard,90,40,36-45,44,40-50,46,42-50,1,0-5,
+textiles,80,24,20-40,30,25-50,50,25-50,20,0-50,40% of textiles assumed synthetic (expert judgement)
+food,40,15,8-20,38,20-50,38,20-50,,,
+wood,85,43,39-46,50,46-54,50,46-54,,,dry matter is for wood products at end of life; 40% at harvest
+garden_park,40,20,18-22,49,45-55,49,45-55,0,0,
+nappies,40,24,18-32,60,44-80,70,54-90,10,10,
+rubber_leather,84,(39),(39),(47),(47),67,67,20,20,"values in parentheses: natural rubber unlikely to degrade anaerobically at SWDS (footnote 5)"
+plastics,100,,,,,75,67-85,100,95-100,
+metal,100,,,,,NA,,NA,,
+glass,100,,,,,NA,,NA,,
+other_inert,90,,,,,3,0-5,100,50-100,

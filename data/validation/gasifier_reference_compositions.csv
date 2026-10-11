@@ -1,0 +1,5 @@
+case,feed,agent,T_C,basis,H2,CO,CO2,CH4,H2O,C2plus,other,source,note
+Swanson2010_HT,corn stover,O2/steam (O2 0.35 kg/kg; steam 0.48),1300,wet mole fraction,0.310,0.264,0.137,6e-6,0.280,0,Ar 0.006,NREL/TP-6A20-46587 Table 6,equilibrium entrained flow; used for equilibrium check
+Swanson2010_LT,corn stover,O2/steam (O2 0.26 kg/kg),870,wet mole fraction,0.200,0.240,0.274,0.055,0.194,C2H6 0.0061; C2H4 0.013,tar 0.0005,NREL/TP-6A20-46587 Table 6,fluidised bed raw gas before SMR
+RunTsing_MSW,MSW (RDF <20% moisture; C 0.32; H 0.028; LHV 14 MJ/kg),O2/steam,900,dry vol%,34.47,37.11,22.55,2.59,,,others 3.28,Zhang et al. 2025 Nat. Sustain. SI Tables 2-5 & 9,commercial gasifier; syngas 1.1 Nm3/kg; tar 0.99 g/Nm3
+Parrillo2024_850C,MPW Blu-C,O2-enriched air/steam (xO2~0.5),850,dry N2-free vol% (read from Fig 6),~15,~16,~39.5,~10.5,,CnHm ~17.5; BTX ~1,,Energy Fuels 38:22172 Fig 6,pilot BFB 400 kWth; values read from figure +-1-2 points

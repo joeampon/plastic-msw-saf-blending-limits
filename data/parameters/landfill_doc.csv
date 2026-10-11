@@ -1,0 +1,8 @@
+component,DOC_dry,DOCf,lfg_category,source,verified,note
+paper_cardboard,0.405,0.4375,Paper/textiles,"ICAO Doc 07 (Nov 2025) Table 2 (from US EPA WARM): equal-weight mean of corrugated containers (0.47/0.45), newspaper (0.49/0.16), office paper (0.32/0.88) and coated paper (0.34/0.26)",DERIVED,equal weighting is a modelling choice; covered by lf_docf_scale
+food,0.50,0.84,Food waste/sewage sludge,ICAO Doc 07 Table 2 food waste,TRUE,
+yard_green,0.4667,0.28,Other organic putrescible/garden,"ICAO Doc 07 Table 2: equal-weight mean of grass (0.45/0.46), leaves (0.46/0.15) and branches (0.49/0.23)",DERIVED,
+wood,0.4633,0.11,Wood/straw,"ICAO Doc 07 Table 2: equal-weight mean of dimensional lumber (0.49/0.12), medium-density fibreboard (0.44/0.16) and wood flooring (0.46/0.05)",DERIVED,
+textiles,0.30,0.4375,Paper/textiles,"DOC: IPCC 2006 Vol. 5 Table 2.4 textiles (24% of wet waste at 80% dry matter = 0.30 dry); DOCf: paper mean (no textile value in Doc 07 Table 2)",ASSUMPTION,DOC is further capped at the biogenic carbon of the component (0.14 kg/kg dry for the EPA baseline)
+textiles_14C,0.30,0.4375,Paper/textiles,as textiles,ASSUMPTION,cap at biogenic carbon (0.31 kg/kg dry) does not bind at the central value
+nappies,0.60,0.50,Paper/textiles,"IPCC 2006 Vol. 5 Table 2.4 disposable nappies: DOC 24% of wet waste at 40% dry matter = 0.60 dry; DOCf: IPCC default 0.5",DERIVED,

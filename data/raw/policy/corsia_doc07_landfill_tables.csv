@@ -1,0 +1,87 @@
+# ICAO Doc 07 "CORSIA Methodology for Calculating Actual Life Cycle Emissions Values" (Nov 2025), Section 6.1 Avoided Landfill Emissions Credit (LEC), pp. 27-30 (pdf pages 30-33). Accessed 2 Oct 2026.
+# Source PDF: https://www.icao.int/sites/default/files/environmental-protection/CORSIA/Documents/CORSIA%20Eligible%20Fuels/ICAO-document-07-Methodology-for-Actual-Life-Cycle-Emissions-November-2025.pdf
+table,item,climate,collection,value,unit,note
+T2_DOC,Corrugated containers,,,0.47,frac of dry matter,DOCf 0.45 (Table 2; DOC from EPA WARM 2016)
+T2_DOC,Newspaper,,,0.49,frac of dry matter,DOCf 0.16
+T2_DOC,Office paper,,,0.32,frac of dry matter,DOCf 0.88
+T2_DOC,Coated paper,,,0.34,frac of dry matter,DOCf 0.26
+T2_DOC,Food waste,,,0.50,frac of dry matter,DOCf 0.84
+T2_DOC,Grass,,,0.45,frac of dry matter,DOCf 0.46
+T2_DOC,Leaves,,,0.46,frac of dry matter,DOCf 0.15
+T2_DOC,Branches,,,0.49,frac of dry matter,DOCf 0.23
+T2_DOC,Gypsum board,,,0.05,frac of dry matter,DOCf 0.45
+T2_DOC,Dimensional lumber,,,0.49,frac of dry matter,DOCf 0.12
+T2_DOC,Medium-density fiberboard,,,0.44,frac of dry matter,DOCf 0.16
+T2_DOC,Wood flooring,,,0.46,frac of dry matter,DOCf 0.05
+T2_DOCF,Corrugated containers,,,0.45,frac,
+T2_DOCF,Newspaper,,,0.16,frac,
+T2_DOCF,Office paper,,,0.88,frac,
+T2_DOCF,Coated paper,,,0.26,frac,
+T2_DOCF,Food waste,,,0.84,frac,
+T2_DOCF,Grass,,,0.46,frac,
+T2_DOCF,Leaves,,,0.15,frac,
+T2_DOCF,Branches,,,0.23,frac,
+T2_DOCF,Gypsum board,,,0.45,frac,
+T2_DOCF,Dimensional lumber,,,0.12,frac,
+T2_DOCF,Medium-density fiberboard,,,0.16,frac,
+T2_DOCF,Wood flooring,,,0.05,frac,
+T3_MCF,Anaerobic managed SWDS,,,1.0,,from IPCC 2006
+T3_MCF,Unmanaged SWDS - deep,,,0.8,,
+T3_MCF,Semi-aerobic managed SWDS,,,0.5,,
+T3_MCF,Unmanaged SWDS - shallow,,,0.4,,
+T4_LFGCE,Paper/textiles,temperate_dry,active,0.78,frac,
+T4_LFGCE,Paper/textiles,temperate_dry,moderate,0.70,frac,
+T4_LFGCE,Paper/textiles,temperate_dry,minimal,0.56,frac,
+T4_LFGCE,Paper/textiles,temperate_wet,active,0.82,frac,
+T4_LFGCE,Paper/textiles,temperate_wet,moderate,0.71,frac,
+T4_LFGCE,Paper/textiles,temperate_wet,minimal,0.56,frac,
+T4_LFGCE,Paper/textiles,tropical_dry,active,0.79,frac,
+T4_LFGCE,Paper/textiles,tropical_dry,moderate,0.70,frac,
+T4_LFGCE,Paper/textiles,tropical_dry,minimal,0.56,frac,
+T4_LFGCE,Paper/textiles,tropical_wet,active,0.83,frac,
+T4_LFGCE,Paper/textiles,tropical_wet,moderate,0.71,frac,
+T4_LFGCE,Paper/textiles,tropical_wet,minimal,0.56,frac,
+T4_LFGCE,Wood/straw,temperate_dry,active,0.68,frac,
+T4_LFGCE,Wood/straw,temperate_dry,moderate,0.63,frac,
+T4_LFGCE,Wood/straw,temperate_dry,minimal,0.51,frac,
+T4_LFGCE,Wood/straw,temperate_wet,active,0.74,frac,
+T4_LFGCE,Wood/straw,temperate_wet,moderate,0.67,frac,
+T4_LFGCE,Wood/straw,temperate_wet,minimal,0.54,frac,
+T4_LFGCE,Wood/straw,tropical_dry,active,0.71,frac,
+T4_LFGCE,Wood/straw,tropical_dry,moderate,0.65,frac,
+T4_LFGCE,Wood/straw,tropical_dry,minimal,0.53,frac,
+T4_LFGCE,Wood/straw,tropical_wet,active,0.76,frac,
+T4_LFGCE,Wood/straw,tropical_wet,moderate,0.68,frac,
+T4_LFGCE,Wood/straw,tropical_wet,minimal,0.55,frac,
+T4_LFGCE,Other organic putrescible/garden,temperate_dry,active,0.80,frac,
+T4_LFGCE,Other organic putrescible/garden,temperate_dry,moderate,0.71,frac,
+T4_LFGCE,Other organic putrescible/garden,temperate_dry,minimal,0.56,frac,
+T4_LFGCE,Other organic putrescible/garden,temperate_wet,active,0.83,frac,
+T4_LFGCE,Other organic putrescible/garden,temperate_wet,moderate,0.69,frac,
+T4_LFGCE,Other organic putrescible/garden,temperate_wet,minimal,0.54,frac,
+T4_LFGCE,Other organic putrescible/garden,tropical_dry,active,0.83,frac,
+T4_LFGCE,Other organic putrescible/garden,tropical_dry,moderate,0.71,frac,
+T4_LFGCE,Other organic putrescible/garden,tropical_dry,minimal,0.56,frac,
+T4_LFGCE,Other organic putrescible/garden,tropical_wet,active,0.80,frac,
+T4_LFGCE,Other organic putrescible/garden,tropical_wet,moderate,0.61,frac,
+T4_LFGCE,Other organic putrescible/garden,tropical_wet,minimal,0.55,frac,
+T4_LFGCE,Food waste/sewage sludge,temperate_dry,active,0.82,frac,
+T4_LFGCE,Food waste/sewage sludge,temperate_dry,moderate,0.71,frac,
+T4_LFGCE,Food waste/sewage sludge,temperate_dry,minimal,0.56,frac,
+T4_LFGCE,Food waste/sewage sludge,temperate_wet,active,0.79,frac,
+T4_LFGCE,Food waste/sewage sludge,temperate_wet,moderate,0.59,frac,
+T4_LFGCE,Food waste/sewage sludge,temperate_wet,minimal,0.49,frac,
+T4_LFGCE,Food waste/sewage sludge,tropical_dry,active,0.84,frac,
+T4_LFGCE,Food waste/sewage sludge,tropical_dry,moderate,0.70,frac,
+T4_LFGCE,Food waste/sewage sludge,tropical_dry,minimal,0.55,frac,
+T4_LFGCE,Food waste/sewage sludge,tropical_wet,active,0.72,frac,
+T4_LFGCE,Food waste/sewage sludge,tropical_wet,moderate,0.46,frac,
+T4_LFGCE,Food waste/sewage sludge,tropical_wet,minimal,0.43,frac,
+STEP,F (CH4 fraction in LFG),,,0.50,frac,Eq. 1
+STEP,oxidation rate,,,0.10,frac,Step 6: 10% modern sanitary well-managed; 0% otherwise
+STEP,GWP CH4,,,28,g CO2e/g,Eq. 5 (AR5)
+STEP,LHV CH4,,,0.0139,MWh/kg,Eq. 4
+STEP,net electric efficiency (example),,,0.30,frac,Eq. 4 example
+STEP,capacity factor (example),,,0.85,frac,Eq. 4 example
+STEP,LEC formula,,,,,LEC = [CH4n x GWP - CO2n - CO2s - avoided electricity] / Y; CO2s = sum Wj x DOC x (1-DOCf) x 44/12 (biogenic C left stored in landfill); Y = all energy products from the MSW
+STEP,floor,,,0,g CO2e/MJ,after subtracting LEC and REC the total LCEF cannot be below 0 (Sec. 6)

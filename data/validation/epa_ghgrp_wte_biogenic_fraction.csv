@@ -1,0 +1,22 @@
+statistic,value,note
+source,"US EPA GHGRP Subpart C via Envirofacts table C_BIOGENIC_CO2_DETAILS (https://data.epa.gov/efservice/C_BIOGENIC_CO2_DETAILS), field msw_sample_analysis_result",biogenic fraction of CO2 from MSW combustion units (ASTM D6866 / D7459 sampling); retrieved 2 Oct 2026
+filter,"the 79 dedicated MSW waste-to-energy facilities listed under facility_ids; values in (0.05, 0.99); default-looking 0.25 values excluded; values >1 treated as percent",
+n_samples,7105,
+n_facilities,79,
+years,2010-2023,
+median_biogenic_fraction,0.600,=> fossil carbon share 0.40
+p25,0.580,
+p75,0.630,
+p5,0.520,
+p95,0.690,
+mean,0.604,
+facility_mean_min,0.500,
+facility_mean_max,0.729,
+median_2019_2023,0.600,n=2571
+all_rows_unfiltered_median,0.600,"7895 samples, 113 facilities incl. non-WtE"
+n_exactly_0.60,832,11.7 % of samples; 40 CFR 98.33(e)(3)(iv)(B) default biogenic fraction for MSW is 0.60
+median_without_0.60,0.610,IQR 0.570-0.630; mean 0.605
+plant_median_of_medians,0.600,0.595 with exact 0.60 values removed; 1 of 79 plants reports only 0.60
+reproduced,3 Oct 2026,"re-extracted from Envirofacts with the same facility list and filter: n, median, quartiles, P5/P95, mean and facility-mean range identical; see scripts/fetch_ghgrp_14c.py"
+facility_ids,1000047 1000211 1000219 1000293 1000362 1000564 1000623 1001245 1001646 1001813 1001869 1001884 1002268 1002269 1002277 1002398 1002400 1002561 1002744 1002765 1003110 1003182 1003200 1003242 1003243 1003244 1003340 1003387 1003410 1004053 1004094 1004101 1004125 1004185 1004216 1004218 1004244 1004279 1004283 1004287 1004475 1004531 1004540 1004572 1004618 1004795 1004797 1004865 1004931 1004963 1004968 1004969 1005171 1005172 1005179 1005260 1005528 1005673 1005710 1005870 1005920 1005922 1006038 1006177 1006267 1006282 1006340 1006369 1006647 1006772 1006774 1006910 1007282 1007677 1007820 1007884 1007911 1007914 1009077,
+swiss_comparison,"Mohn et al. 2012 Waste Manag. 32:1516: 5 Swiss plants, fossil 43.4-54.5%, mean 48+-4%",
