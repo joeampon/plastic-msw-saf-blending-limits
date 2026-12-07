@@ -99,7 +99,7 @@ def fig1_process_flow(out):
         used.append((sid, key, c[key]))
         return fmt(key)
 
-    e = PFD(183, 159, ybot=-17)
+    e = PFD(183, 159, ybot=-20.5)
     y1 = 128
     cv = e.conveyor(13, y1 - 3.2, 15, 6.4)
     e.tag(20.5, y1 + 5.2, "M-101", "Materials\nrecovery")
@@ -125,7 +125,7 @@ def fig1_process_flow(out):
     e.text(94, y1 + 1.4, f"S7  {v('S7', 'dried_feed')}", ha="center", va="bottom")
     e.flag(88.6, 140, "O$_2$", "r", "proc", w=8.4)
     e.stream([(97.0, 140), (100, 140)], "proc")
-    e.text(92.8, 142.4, f"S8  {v('S8', 'oxidant')}", ha="center", va="bottom")
+    e.text(98.6, 142.4, f"S8  oxidant {v('S8', 'oxidant')}", ha="right", va="bottom")
     e.flag(88.6, 116, "Steam", "r", "proc", w=10.2)
     e.stream([(98.8, 116), (100, 116)], "proc")
     e.text(93.7, 113.4, f"S9  {v('S9', 'steam')}", ha="center", va="top")
@@ -215,8 +215,9 @@ def fig1_process_flow(out):
     e.text(111.6, y3 - 4.4, f"{c['jet_MW']:.0f} MW (LHV)", va="center", color=GREY)
     used.append(("S14", "jet_MW", c["jet_MW"]))
     e.boiler(132, y3 - 18, 16, 30)
-    e.tag(130.4, y3 + 9.5, "B-301", "Boiler", ha="right", va="bottom")
+    e.tag(130.4, y3 + 11.0, "B-301", "Boiler", ha="right", va="bottom")
     e.flag(120.6, y3 + 4, "FG", "r", "fuel", w=8.0)
+    e.text(120.8, y3 + 6.4, f"S22  {v('S22', 'fuel_gas')}", ha="left", va="bottom")
     e.stream([(128.6, y3 + 4), (132, y3 + 4)], "fuel")
     e.flag(114.0, y3 - 10, "Char, ash", "r", "solid", w=14.0)
     e.stream([(128.0, y3 - 10), (132, y3 - 10)], "solid")
@@ -247,13 +248,19 @@ def fig1_process_flow(out):
         2,
         -11.8,
         "Flags join streams across the sheet. S8, oxidant (95 mol% O$_2$, rest N$_2$ and Ar); FG, fuel-gas header "
-        "to B-301; WW, water to treatment: S11 quench and scrubber",
+        "to B-301 (S22, FT tail gas and refinery light ends);",
         color=GREY,
     )
     e.text(
         2,
         -15.0,
-        "water (condensate with the HCl and NH$_3$ removed), S20 shift knock-out water, S21 FT reaction water. "
+        "WW, water to treatment: S11 quench and scrubber water (condensate with the HCl and NH$_3$ removed), "
+        "S20 shift knock-out water, S21 FT reaction water.",
+        color=GREY,
+    )
+    e.text(
+        2,
+        -18.2,
         f"Tar ({c['tar']:.1f}) goes to B-301 and H$_2$S ({c['h2s']:.1f}) to sulfur recovery.",
         color=GREY,
     )

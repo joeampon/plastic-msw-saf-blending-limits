@@ -88,6 +88,9 @@ def streams(x):
         "co2_agr_bio_share": c["biogenic"]["agr"] / c["agr"],
         "clean_syngas": t(clean_kg),
         "H2_CO_clean": clean["H2"] / clean["CO"],
+        # FT tail gas and refinery light ends burned in B-301, by mass balance over FT and the refinery
+        # (clean syngas in; liquid fuels and FT reaction water out; refinery hydrogen comes from the same gas)
+        "fuel_gas": t(clean_kg - sum(fuels.values()) - sr["ft_water_mol"] * MW["H2O"] / 1000),
         "jet": t(fuels["jet"]),
         "naphtha": t(fuels["naphtha"]),
         "diesel": t(fuels["diesel"]),

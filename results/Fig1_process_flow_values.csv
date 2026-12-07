@@ -22,6 +22,7 @@ S21,ft_water,27.3889499634,t/h
 S14,jet,13.5044323092,t/h
 S15,naphtha,4.72310588388,t/h
 S14,jet_MW,166.218533558,MW
+S22,fuel_gas,31.9290785756,t/h
 S16,flue_co2,50.7069833682,t/h
 power,net_power_MW,32.0025677631,MW
 S17,ash,10.7518483924,t/h
