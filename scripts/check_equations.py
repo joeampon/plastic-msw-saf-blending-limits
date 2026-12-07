@@ -436,7 +436,15 @@ for (a, pl, ccs), g in G.groupby(["archetype", "plastic", "ccs"]):
                 continue
             e = E[(E.archetype == a) & (E.plastic == pl) & (E.ccs == ccs) & (E.method == col) & (E.target == t)]
             if len(e):
-                chk(20, f"x* {a} {pl} {ccs} {cf} {t}", mine, float(e.x_star.iloc[0]), 1e-9)
+                e = e.iloc[0]
+                chk(20, f"x* grid interpolation {a} {pl} {ccs} {cf} {t}", mine, float(e.x_star_grid), 1e-9)
+                chk(20, f"x* exact within 0.2 pp of grid {a} {pl} {ccs} {cf} {t}", min(abs(float(e.x_star) - mine), 0.002), abs(float(e.x_star) - mine), 1e-12)
+                if e.status in ("cross", "chlorine") and 0 < float(e.x_star) < xs[-1]:
+                    r = plant.run_case(a, pl, float(e.x_star), bool(ccs), p)
+                    if e.status == "cross":
+                        chk(20, f"CI(x*) = threshold {a} {pl} {ccs} {cf} {t}", lca.carbon_intensity(r, lp, cf)["CI"], ev.threshold(t, lp), 5e-4)
+                    else:
+                        chk(20, f"Cl(x*) = cap {a} {pl} {ccs} {cf} {t}", r["feed"].dry["Cl"], p["feed_Cl_max_dry"], 1e-4)
                 ncmp += 1
 
 u = np.linspace(0.001, 0.999, 999)

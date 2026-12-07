@@ -1,0 +1,181 @@
+analysis,case,N,p5,p50,p95,param,ST
+Monte Carlo,us_residual_2018|us_residual_2018|True|CI_landfill|50%,250,0.0677831504283317,0.16351339428241768,0.272962387871104,,
+Monte Carlo,us_residual_2018|us_residual_2018|True|CI_landfill|50%,500,0.07032570201315395,0.16507673630288963,0.27155059768657064,,
+Monte Carlo,us_residual_2018|us_residual_2018|True|CI_landfill|50%,1000,0.07238438513362598,0.16717850366310671,0.2655235986923706,,
+Monte Carlo,us_residual_2018|us_residual_2018|True|CI_landfill|50%,1500,0.0678023578795631,0.1666271809960404,0.26525229364166614,,
+Monte Carlo,us_residual_2018|us_residual_2018|True|CI_landfill|50%,2000,0.06843997016448397,0.1677828310808746,0.2651116094701661,,
+Monte Carlo,us_residual_2018|us_residual_2018|True|CI_us_mix|50%,250,0.14928052534017103,0.25493754238859345,0.33881859677702325,,
+Monte Carlo,us_residual_2018|us_residual_2018|True|CI_us_mix|50%,500,0.14257799091900084,0.2540845932550787,0.33717685377940493,,
+Monte Carlo,us_residual_2018|us_residual_2018|True|CI_us_mix|50%,1000,0.1373340864877536,0.25102944870146005,0.3378146127830764,,
+Monte Carlo,us_residual_2018|us_residual_2018|True|CI_us_mix|50%,1500,0.13870292790389852,0.2480566738104023,0.3371175824412087,,
+Monte Carlo,us_residual_2018|us_residual_2018|True|CI_us_mix|50%,2000,0.13972905946597394,0.24797405346537227,0.3365018238284241,,
+Monte Carlo,us_residual_2018_14C|us_residual_2018|True|corsia_actual_lec|CORSIA 10%,250,0.07567870850458434,0.15116670058180873,0.2342117044687285,,
+Monte Carlo,us_residual_2018_14C|us_residual_2018|True|corsia_actual_lec|CORSIA 10%,500,0.07239867611766983,0.14643783785580763,0.23673268655574603,,
+Monte Carlo,us_residual_2018_14C|us_residual_2018|True|corsia_actual_lec|CORSIA 10%,1000,0.07229345148689917,0.14800682653173572,0.23669759504326834,,
+Monte Carlo,us_residual_2018_14C|us_residual_2018|True|corsia_actual_lec|CORSIA 10%,1500,0.07229594215588862,0.14706244922117115,0.2328719673483072,,
+Monte Carlo,us_residual_2018_14C|us_residual_2018|True|corsia_actual_lec|CORSIA 10%,2000,0.07475162316893585,0.14711765520621703,0.23588545164074826,,
+Monte Carlo,us_residual_2018|us_residual_2018|True|CI_none|50%,250,0.06617921149095383,0.11405537254497358,0.16399119802233814,,
+Monte Carlo,us_residual_2018|us_residual_2018|True|CI_none|50%,500,0.0655355790517638,0.11294600645147154,0.15957937186853047,,
+Monte Carlo,us_residual_2018|us_residual_2018|True|CI_none|50%,1000,0.06389778336794857,0.11218668107079499,0.15972650634605282,,
+Monte Carlo,us_residual_2018|us_residual_2018|True|CI_none|50%,1500,0.06333781088661208,0.11182697459815223,0.15975864715471022,,
+Monte Carlo,us_residual_2018|us_residual_2018|True|CI_none|50%,2000,0.0646048767199388,0.1119083662607325,0.15975864715471022,,
+Sobol,us_residual_2018|CI_landfill|50%,128,,,,lca:lf_docf_scale,0.39152313823565166
+Sobol,us_residual_2018|CI_landfill|50%,128,,,,lca:lf_capture,0.16028650205707187
+Sobol,us_residual_2018|CI_landfill|50%,128,,,,feed:msw.organic_Cl,0.15344170176956065
+Sobol,us_residual_2018|CI_landfill|50%,128,,,,feed:food.moisture_ar,0.11702417726714304
+Sobol,us_residual_2018|CI_landfill|50%,128,,,,feed:msw.plastic_factor,0.046863189070294936
+Sobol,us_residual_2018|CI_landfill|50%,256,,,,lca:lf_docf_scale,0.38935127660957924
+Sobol,us_residual_2018|CI_landfill|50%,256,,,,lca:lf_capture,0.2392540179795424
+Sobol,us_residual_2018|CI_landfill|50%,256,,,,feed:msw.organic_Cl,0.13075000102489323
+Sobol,us_residual_2018|CI_landfill|50%,256,,,,feed:food.moisture_ar,0.12515416303778606
+Sobol,us_residual_2018|CI_landfill|50%,256,,,,feed:msw.plastic_factor,0.05095862180403278
+Sobol,us_residual_2018|CI_landfill|50%,512,,,,lca:lf_docf_scale,0.40723871243173543
+Sobol,us_residual_2018|CI_landfill|50%,512,,,,lca:lf_capture,0.24789248627612423
+Sobol,us_residual_2018|CI_landfill|50%,512,,,,feed:msw.organic_Cl,0.13576905685782165
+Sobol,us_residual_2018|CI_landfill|50%,512,,,,feed:food.moisture_ar,0.13266231167705006
+Sobol,us_residual_2018|CI_landfill|50%,512,,,,feed:msw.plastic_factor,0.05299744236086687
+Sobol,us_residual_2018|CI_landfill|50%,1024,,,,lca:lf_docf_scale,0.4090847920809887
+Sobol,us_residual_2018|CI_landfill|50%,1024,,,,lca:lf_capture,0.24372408304702348
+Sobol,us_residual_2018|CI_landfill|50%,1024,,,,feed:msw.organic_Cl,0.1358189648393852
+Sobol,us_residual_2018|CI_landfill|50%,1024,,,,feed:food.moisture_ar,0.1315074499570574
+Sobol,us_residual_2018|CI_landfill|50%,1024,,,,feed:msw.plastic_factor,0.05243519502519051
+Sobol,us_residual_2018|CI_us_mix|50%,128,,,,feed:msw.organic_Cl,0.7383960792922399
+Sobol,us_residual_2018|CI_us_mix|50%,128,,,,lca:lf_docf_scale,0.10312133666980225
+Sobol,us_residual_2018|CI_us_mix|50%,128,,,,feed:plastic.ash,0.0831016637608256
+Sobol,us_residual_2018|CI_us_mix|50%,128,,,,lca:lf_capture,0.07641968040664637
+Sobol,us_residual_2018|CI_us_mix|50%,128,,,,feed:msw.plastic_factor,0.04716173984510743
+Sobol,us_residual_2018|CI_us_mix|50%,256,,,,feed:msw.organic_Cl,0.7057001084579445
+Sobol,us_residual_2018|CI_us_mix|50%,256,,,,lca:lf_docf_scale,0.11007286706512395
+Sobol,us_residual_2018|CI_us_mix|50%,256,,,,feed:plastic.ash,0.08499984461013743
+Sobol,us_residual_2018|CI_us_mix|50%,256,,,,lca:lf_capture,0.07383809418729284
+Sobol,us_residual_2018|CI_us_mix|50%,256,,,,feed:msw.plastic_factor,0.04727788200406548
+Sobol,us_residual_2018|CI_us_mix|50%,512,,,,feed:msw.organic_Cl,0.716485186264903
+Sobol,us_residual_2018|CI_us_mix|50%,512,,,,lca:lf_docf_scale,0.1008098100773512
+Sobol,us_residual_2018|CI_us_mix|50%,512,,,,feed:plastic.ash,0.08290634647034582
+Sobol,us_residual_2018|CI_us_mix|50%,512,,,,lca:lf_capture,0.07106891571985081
+Sobol,us_residual_2018|CI_us_mix|50%,512,,,,feed:msw.plastic_factor,0.048295370859012456
+Sobol,us_residual_2018|CI_us_mix|50%,1024,,,,feed:msw.organic_Cl,0.7201061548078402
+Sobol,us_residual_2018|CI_us_mix|50%,1024,,,,lca:lf_docf_scale,0.11366165238640318
+Sobol,us_residual_2018|CI_us_mix|50%,1024,,,,feed:plastic.ash,0.08364444550503794
+Sobol,us_residual_2018|CI_us_mix|50%,1024,,,,lca:lf_capture,0.06884488780975549
+Sobol,us_residual_2018|CI_us_mix|50%,1024,,,,feed:msw.plastic_factor,0.048421786681297256
+Sobol,us_residual_2018_14C|CI_us_mix|50%,128,,,,feed:msw.organic_Cl,0.9039148214938952
+Sobol,us_residual_2018_14C|CI_us_mix|50%,128,,,,feed:plastic.ash,0.07183629431424549
+Sobol,us_residual_2018_14C|CI_us_mix|50%,128,,,,lca:lf_docf_scale,0.02864422705997934
+Sobol,us_residual_2018_14C|CI_us_mix|50%,128,,,,lca:lf_capture,0.025922213178673666
+Sobol,us_residual_2018_14C|CI_us_mix|50%,128,,,,feed:food.moisture_ar,0.006525379678912094
+Sobol,us_residual_2018_14C|CI_us_mix|50%,256,,,,feed:msw.organic_Cl,0.8729524618138499
+Sobol,us_residual_2018_14C|CI_us_mix|50%,256,,,,feed:plastic.ash,0.07249335060719315
+Sobol,us_residual_2018_14C|CI_us_mix|50%,256,,,,lca:lf_docf_scale,0.03579946249792423
+Sobol,us_residual_2018_14C|CI_us_mix|50%,256,,,,lca:lf_capture,0.020764520035889338
+Sobol,us_residual_2018_14C|CI_us_mix|50%,256,,,,feed:food.moisture_ar,0.006242545559847425
+Sobol,us_residual_2018_14C|CI_us_mix|50%,512,,,,feed:msw.organic_Cl,0.8964736824680054
+Sobol,us_residual_2018_14C|CI_us_mix|50%,512,,,,feed:plastic.ash,0.07301485701092311
+Sobol,us_residual_2018_14C|CI_us_mix|50%,512,,,,lca:lf_docf_scale,0.030292936268832973
+Sobol,us_residual_2018_14C|CI_us_mix|50%,512,,,,lca:lf_capture,0.02138755264854393
+Sobol,us_residual_2018_14C|CI_us_mix|50%,512,,,,feed:food.moisture_ar,0.009883849674685885
+Sobol,us_residual_2018_14C|CI_us_mix|50%,1024,,,,feed:msw.organic_Cl,0.8927106148276273
+Sobol,us_residual_2018_14C|CI_us_mix|50%,1024,,,,feed:plastic.ash,0.0726814345095785
+Sobol,us_residual_2018_14C|CI_us_mix|50%,1024,,,,lca:lf_docf_scale,0.03642506410540786
+Sobol,us_residual_2018_14C|CI_us_mix|50%,1024,,,,lca:lf_capture,0.023627013995161095
+Sobol,us_residual_2018_14C|CI_us_mix|50%,1024,,,,feed:food.moisture_ar,0.009002571741323266
+Sobol,us_residual_2018_14C|corsia_actual_lec|CORSIA 10%,128,,,,process:ft_CO_conv,0.5627584714078493
+Sobol,us_residual_2018_14C|corsia_actual_lec|CORSIA 10%,128,,,,feed:food.moisture_ar,0.15470023909371977
+Sobol,us_residual_2018_14C|corsia_actual_lec|CORSIA 10%,128,,,,feed:msw.organic_Cl,0.04712408634870714
+Sobol,us_residual_2018_14C|corsia_actual_lec|CORSIA 10%,128,,,,process:ref_lpg_fuelgas,0.03457440862889
+Sobol,us_residual_2018_14C|corsia_actual_lec|CORSIA 10%,128,,,,process:agr_CO2_removal,0.028733671741732147
+Sobol,us_residual_2018_14C|corsia_actual_lec|CORSIA 10%,256,,,,process:ft_CO_conv,0.619219909680857
+Sobol,us_residual_2018_14C|corsia_actual_lec|CORSIA 10%,256,,,,feed:food.moisture_ar,0.16837253565616034
+Sobol,us_residual_2018_14C|corsia_actual_lec|CORSIA 10%,256,,,,feed:msw.organic_Cl,0.036938419414536926
+Sobol,us_residual_2018_14C|corsia_actual_lec|CORSIA 10%,256,,,,process:ref_lpg_fuelgas,0.0348543126750583
+Sobol,us_residual_2018_14C|corsia_actual_lec|CORSIA 10%,256,,,,process:agr_CO2_removal,0.03252865268231288
+Sobol,us_residual_2018_14C|corsia_actual_lec|CORSIA 10%,512,,,,process:ft_CO_conv,0.6199418111576355
+Sobol,us_residual_2018_14C|corsia_actual_lec|CORSIA 10%,512,,,,feed:food.moisture_ar,0.1694214269702882
+Sobol,us_residual_2018_14C|corsia_actual_lec|CORSIA 10%,512,,,,feed:msw.organic_Cl,0.034903419528285254
+Sobol,us_residual_2018_14C|corsia_actual_lec|CORSIA 10%,512,,,,process:ref_lpg_fuelgas,0.03433444013082728
+Sobol,us_residual_2018_14C|corsia_actual_lec|CORSIA 10%,512,,,,process:agr_CO2_removal,0.032258632472186716
+Sobol,us_residual_2018_14C|corsia_actual_lec|CORSIA 10%,1024,,,,process:ft_CO_conv,0.6314088445721481
+Sobol,us_residual_2018_14C|corsia_actual_lec|CORSIA 10%,1024,,,,feed:food.moisture_ar,0.16869387802405642
+Sobol,us_residual_2018_14C|corsia_actual_lec|CORSIA 10%,1024,,,,feed:msw.organic_Cl,0.03479520619508111
+Sobol,us_residual_2018_14C|corsia_actual_lec|CORSIA 10%,1024,,,,process:ref_lpg_fuelgas,0.03445265104517991
+Sobol,us_residual_2018_14C|corsia_actual_lec|CORSIA 10%,1024,,,,process:agr_CO2_removal,0.031620640358802236
+Sobol,us_residual_2018|CI_landfill|CI@x=0.2,128,,,,lca:lf_docf_scale,0.3891842095304203
+Sobol,us_residual_2018|CI_landfill|CI@x=0.2,128,,,,lca:lf_capture,0.17389694696021626
+Sobol,us_residual_2018|CI_landfill|CI@x=0.2,128,,,,feed:food.moisture_ar,0.12049837976215089
+Sobol,us_residual_2018|CI_landfill|CI@x=0.2,128,,,,feed:msw.plastic_factor,0.03860350634625096
+Sobol,us_residual_2018|CI_landfill|CI@x=0.2,128,,,,process:eta_HP,0.02797348289066855
+Sobol,us_residual_2018|CI_landfill|CI@x=0.2,256,,,,lca:lf_docf_scale,0.4539243326640374
+Sobol,us_residual_2018|CI_landfill|CI@x=0.2,256,,,,lca:lf_capture,0.25005476268391486
+Sobol,us_residual_2018|CI_landfill|CI@x=0.2,256,,,,feed:food.moisture_ar,0.13827216110659346
+Sobol,us_residual_2018|CI_landfill|CI@x=0.2,256,,,,feed:msw.plastic_factor,0.041586539299885546
+Sobol,us_residual_2018|CI_landfill|CI@x=0.2,256,,,,process:eta_HP,0.0315847131389467
+Sobol,us_residual_2018|CI_landfill|CI@x=0.2,512,,,,lca:lf_docf_scale,0.4362855175283565
+Sobol,us_residual_2018|CI_landfill|CI@x=0.2,512,,,,lca:lf_capture,0.2570430045316881
+Sobol,us_residual_2018|CI_landfill|CI@x=0.2,512,,,,feed:food.moisture_ar,0.13779208208988983
+Sobol,us_residual_2018|CI_landfill|CI@x=0.2,512,,,,feed:msw.plastic_factor,0.04224363869986412
+Sobol,us_residual_2018|CI_landfill|CI@x=0.2,512,,,,process:eta_HP,0.03290217894337542
+Sobol,us_residual_2018|CI_landfill|CI@x=0.2,1024,,,,lca:lf_docf_scale,0.4289246842201676
+Sobol,us_residual_2018|CI_landfill|CI@x=0.2,1024,,,,lca:lf_capture,0.2553772574753312
+Sobol,us_residual_2018|CI_landfill|CI@x=0.2,1024,,,,feed:food.moisture_ar,0.13720750739082843
+Sobol,us_residual_2018|CI_landfill|CI@x=0.2,1024,,,,feed:msw.plastic_factor,0.04186072096039067
+Sobol,us_residual_2018|CI_landfill|CI@x=0.2,1024,,,,process:eta_HP,0.03222407604377922
+Sobol,us_residual_2018|CI_us_mix|CI@x=0.2,128,,,,lca:lf_docf_scale,0.3734607985842117
+Sobol,us_residual_2018|CI_us_mix|CI@x=0.2,128,,,,lca:lf_capture,0.16687134547796292
+Sobol,us_residual_2018|CI_us_mix|CI@x=0.2,128,,,,feed:food.moisture_ar,0.12016526403977291
+Sobol,us_residual_2018|CI_us_mix|CI@x=0.2,128,,,,process:eta_HP,0.041008444304677684
+Sobol,us_residual_2018|CI_us_mix|CI@x=0.2,128,,,,feed:msw.plastic_factor,0.04139239591845617
+Sobol,us_residual_2018|CI_us_mix|CI@x=0.2,256,,,,lca:lf_docf_scale,0.42658689118181314
+Sobol,us_residual_2018|CI_us_mix|CI@x=0.2,256,,,,lca:lf_capture,0.2349952980323858
+Sobol,us_residual_2018|CI_us_mix|CI@x=0.2,256,,,,feed:food.moisture_ar,0.1350153472331252
+Sobol,us_residual_2018|CI_us_mix|CI@x=0.2,256,,,,process:eta_HP,0.04534588896341416
+Sobol,us_residual_2018|CI_us_mix|CI@x=0.2,256,,,,feed:msw.plastic_factor,0.043749001186539405
+Sobol,us_residual_2018|CI_us_mix|CI@x=0.2,512,,,,lca:lf_docf_scale,0.4089334363645916
+Sobol,us_residual_2018|CI_us_mix|CI@x=0.2,512,,,,lca:lf_capture,0.2409281878805217
+Sobol,us_residual_2018|CI_us_mix|CI@x=0.2,512,,,,feed:food.moisture_ar,0.13427186846244607
+Sobol,us_residual_2018|CI_us_mix|CI@x=0.2,512,,,,process:eta_HP,0.047113289335127255
+Sobol,us_residual_2018|CI_us_mix|CI@x=0.2,512,,,,feed:msw.plastic_factor,0.04431112635179379
+Sobol,us_residual_2018|CI_us_mix|CI@x=0.2,1024,,,,lca:lf_docf_scale,0.4003861802631603
+Sobol,us_residual_2018|CI_us_mix|CI@x=0.2,1024,,,,lca:lf_capture,0.238385731594185
+Sobol,us_residual_2018|CI_us_mix|CI@x=0.2,1024,,,,feed:food.moisture_ar,0.13314189488884695
+Sobol,us_residual_2018|CI_us_mix|CI@x=0.2,1024,,,,process:eta_HP,0.04595316769140844
+Sobol,us_residual_2018|CI_us_mix|CI@x=0.2,1024,,,,feed:msw.plastic_factor,0.04373174461275704
+Sobol,us_residual_2018_14C|CI_us_mix|CI@x=0.2,128,,,,lca:lf_docf_scale,0.43775963752913755
+Sobol,us_residual_2018_14C|CI_us_mix|CI@x=0.2,128,,,,lca:lf_capture,0.20207280312426631
+Sobol,us_residual_2018_14C|CI_us_mix|CI@x=0.2,128,,,,feed:food.moisture_ar,0.0779405485934828
+Sobol,us_residual_2018_14C|CI_us_mix|CI@x=0.2,128,,,,process:eta_HP,0.03747339656037371
+Sobol,us_residual_2018_14C|CI_us_mix|CI@x=0.2,128,,,,process:agr_CO2_removal,0.02666647330004641
+Sobol,us_residual_2018_14C|CI_us_mix|CI@x=0.2,256,,,,lca:lf_docf_scale,0.48468971289930496
+Sobol,us_residual_2018_14C|CI_us_mix|CI@x=0.2,256,,,,lca:lf_capture,0.2775466647834019
+Sobol,us_residual_2018_14C|CI_us_mix|CI@x=0.2,256,,,,feed:food.moisture_ar,0.08522231704408942
+Sobol,us_residual_2018_14C|CI_us_mix|CI@x=0.2,256,,,,process:eta_HP,0.04037074330813526
+Sobol,us_residual_2018_14C|CI_us_mix|CI@x=0.2,256,,,,process:agr_CO2_removal,0.029238699536287285
+Sobol,us_residual_2018_14C|CI_us_mix|CI@x=0.2,512,,,,lca:lf_docf_scale,0.46793910609118783
+Sobol,us_residual_2018_14C|CI_us_mix|CI@x=0.2,512,,,,lca:lf_capture,0.28517487129063696
+Sobol,us_residual_2018_14C|CI_us_mix|CI@x=0.2,512,,,,feed:food.moisture_ar,0.08528327492558913
+Sobol,us_residual_2018_14C|CI_us_mix|CI@x=0.2,512,,,,process:eta_HP,0.042001105435171535
+Sobol,us_residual_2018_14C|CI_us_mix|CI@x=0.2,512,,,,process:agr_CO2_removal,0.029611756824561238
+Sobol,us_residual_2018_14C|CI_us_mix|CI@x=0.2,1024,,,,lca:lf_docf_scale,0.4611998248730969
+Sobol,us_residual_2018_14C|CI_us_mix|CI@x=0.2,1024,,,,lca:lf_capture,0.28360082981674684
+Sobol,us_residual_2018_14C|CI_us_mix|CI@x=0.2,1024,,,,feed:food.moisture_ar,0.08512253591031568
+Sobol,us_residual_2018_14C|CI_us_mix|CI@x=0.2,1024,,,,process:eta_HP,0.041210568127033206
+Sobol,us_residual_2018_14C|CI_us_mix|CI@x=0.2,1024,,,,process:agr_CO2_removal,0.02943823448818086
+Sobol,us_residual_2018_14C|corsia_actual_lec|CI@x=0.2,128,,,,process:ft_CO_conv,0.6012384396906402
+Sobol,us_residual_2018_14C|corsia_actual_lec|CI@x=0.2,128,,,,feed:food.moisture_ar,0.1280608229607789
+Sobol,us_residual_2018_14C|corsia_actual_lec|CI@x=0.2,128,,,,process:ref_lpg_fuelgas,0.03246999100347795
+Sobol,us_residual_2018_14C|corsia_actual_lec|CI@x=0.2,128,,,,process:agr_CO2_removal,0.028190364074529458
+Sobol,us_residual_2018_14C|corsia_actual_lec|CI@x=0.2,128,,,,process:ch4_C_frac,0.026567425435462033
+Sobol,us_residual_2018_14C|corsia_actual_lec|CI@x=0.2,256,,,,process:ft_CO_conv,0.6655968391418297
+Sobol,us_residual_2018_14C|corsia_actual_lec|CI@x=0.2,256,,,,feed:food.moisture_ar,0.1381541558388224
+Sobol,us_residual_2018_14C|corsia_actual_lec|CI@x=0.2,256,,,,process:ref_lpg_fuelgas,0.036626370218566635
+Sobol,us_residual_2018_14C|corsia_actual_lec|CI@x=0.2,256,,,,process:agr_CO2_removal,0.03175546730667332
+Sobol,us_residual_2018_14C|corsia_actual_lec|CI@x=0.2,256,,,,process:ch4_C_frac,0.029824886148811684
+Sobol,us_residual_2018_14C|corsia_actual_lec|CI@x=0.2,512,,,,process:ft_CO_conv,0.6606318068191527
+Sobol,us_residual_2018_14C|corsia_actual_lec|CI@x=0.2,512,,,,feed:food.moisture_ar,0.13948074809646627
+Sobol,us_residual_2018_14C|corsia_actual_lec|CI@x=0.2,512,,,,process:ref_lpg_fuelgas,0.03603585568344039
+Sobol,us_residual_2018_14C|corsia_actual_lec|CI@x=0.2,512,,,,process:agr_CO2_removal,0.03138415612053399
+Sobol,us_residual_2018_14C|corsia_actual_lec|CI@x=0.2,512,,,,process:ch4_C_frac,0.029454900382280574
+Sobol,us_residual_2018_14C|corsia_actual_lec|CI@x=0.2,1024,,,,process:ft_CO_conv,0.6673205545229878
+Sobol,us_residual_2018_14C|corsia_actual_lec|CI@x=0.2,1024,,,,feed:food.moisture_ar,0.13923026274882816
+Sobol,us_residual_2018_14C|corsia_actual_lec|CI@x=0.2,1024,,,,process:ref_lpg_fuelgas,0.03614319054967082
+Sobol,us_residual_2018_14C|corsia_actual_lec|CI@x=0.2,1024,,,,process:agr_CO2_removal,0.03162641485691574
+Sobol,us_residual_2018_14C|corsia_actual_lec|CI@x=0.2,1024,,,,process:ch4_C_frac,0.029590675539162087

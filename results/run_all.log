@@ -32,3 +32,58 @@ Monte Carlo N=2000 D=84  223s
   sobol block 22/22  2936s
 Sobol N=1024 D=84 runs=88064  2938s
 input check passed; assumptions and derived values in use: 64
+run_all.py --only grid,envelope,scenarios,mc,sobol --mc 2000 --sobol 1024 --jobs 2 (2026-12-07 14:07)
+grid 2664 rows  4s
+envelope 2016 rows  7s
+scenarios 206 rows  10s
+run_all.py --only grid,envelope,scenarios,mc --mc 2000 --jobs 2 (2026-12-07 14:18)
+grid 2664 rows  4s
+envelope 2016 rows  7s
+scenarios 206 rows  11s
+Monte Carlo N=2000 D=84  333s
+input check passed; assumptions and derived values in use: 64
+run_all.py --only sobol --sobol 1024 --jobs 2 (2026-12-07 14:31)
+  sobol block 1/22  222s
+run_all.py --only sobol --sobol 1024 --jobs 2 (2026-12-07 14:39)
+  resuming the Sobol step: 1 saved block(s) found
+  sobol block 2/22  230s
+  sobol block 3/22  455s
+run_all.py --only sobol --sobol 1024 --jobs 2 (2026-12-07 14:49)
+  resuming the Sobol step: 3 saved block(s) found
+  sobol block 4/22  220s
+  sobol block 5/22  425s
+run_all.py --only sobol --sobol 1024 --jobs 2 (2026-12-07 14:59)
+  resuming the Sobol step: 5 saved block(s) found
+  sobol block 6/22  207s
+  sobol block 7/22  415s
+run_all.py --only sobol --sobol 1024 --jobs 2 (2026-12-07 15:09)
+  resuming the Sobol step: 7 saved block(s) found
+  sobol block 8/22  214s
+  sobol block 9/22  430s
+run_all.py --only sobol --sobol 1024 --jobs 2 (2026-12-07 15:19)
+  resuming the Sobol step: 9 saved block(s) found
+  sobol block 10/22  219s
+  sobol block 11/22  458s
+run_all.py --only sobol --sobol 1024 --jobs 2 (2026-12-07 15:29)
+  resuming the Sobol step: 11 saved block(s) found
+  sobol block 12/22  215s
+  sobol block 13/22  437s
+run_all.py --only sobol --sobol 1024 --jobs 2 (2026-12-07 15:39)
+  resuming the Sobol step: 13 saved block(s) found
+  sobol block 14/22  246s
+  sobol block 15/22  479s
+run_all.py --only sobol --sobol 1024 --jobs 2 (2026-12-07 15:49)
+  resuming the Sobol step: 15 saved block(s) found
+  sobol block 16/22  215s
+  sobol block 17/22  431s
+run_all.py --only sobol --sobol 1024 --jobs 2 (2026-12-07 15:59)
+  resuming the Sobol step: 17 saved block(s) found
+  sobol block 18/22  210s
+  sobol block 19/22  407s
+run_all.py --only sobol --sobol 1024 --jobs 2 (2026-12-07 16:08)
+  resuming the Sobol step: 19 saved block(s) found
+  sobol block 20/22  202s
+  sobol block 21/22  410s
+  sobol block 22/22  511s
+Sobol N=1024 D=84 runs=88064  514s
+input check passed; assumptions and derived values in use: 64

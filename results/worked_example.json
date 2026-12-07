@@ -1,0 +1,264 @@
+{
+ "case": "us_residual_2018 + US resin mix, capture=True, CI_landfill, target 50 % below 89 (<= 44.5 g CO2e/MJ)",
+ "x_star": 0.1780365642846304,
+ "x_cl": 0.27207010373241286,
+ "threshold": 44.5,
+ "points": [
+  {
+   "x": 0.0,
+   "feed": {
+    "dry_composition_wt_pct": {
+     "C": 52.82916353828505,
+     "H": 7.026364336696616,
+     "O": 23.699163328712174,
+     "N": 0.8157637915133418,
+     "S": 0.16417382201283998,
+     "Cl": 0.7470810978238734,
+     "ash": 14.718290084956093
+    },
+    "moisture_ar": 0.2846960818108698,
+    "LHV_dry_MJ_kg": 22.43168308373482,
+    "fossil_share_of_C": 0.55359728391892,
+    "kg_raw_MSW_per_kg_dry_feed": 1.6063508687948675,
+    "kg_plastic_ar_per_kg_dry_feed": 0.0
+   },
+   "carbon_mol_per_kg_dry": {
+    "feed": 43.98398429629927,
+    "fuels fossil": 7.32092425507179,
+    "fuels biogenic": 5.664834180663131,
+    "AGR fossil": 10.615258719202858,
+    "AGR biogenic": 8.213946536526896,
+    "flue fossil": 6.413231268089059,
+    "flue biogenic": 5.755789336745528,
+    "closure": 7.105427357601002e-15
+   },
+   "products_MJ_per_kg_dry": {
+    "jet": 6.06064942830917,
+    "all liquids": 8.194878983462878,
+    "net power": 1.0754612928800027
+   },
+   "jet_share_of_liquid_energy": 0.7395654579572748,
+   "jet_share_of_fuel_carbon": 0.7420118343195267,
+   "landfill_counterfactual_kg_CO2e_per_kg_dry": {
+    "MSW collection credited back": 0.032127017375897356,
+    "plastic: MSW collection credited back": 0.0,
+    "landfill CH4 emitted x GWP": 0.5692134545410374,
+    "power from landfill gas (credit to landfill)": -0.05854165537329292,
+    "biogenic carbon stored in landfill": -0.4368463306313424,
+    "landfill operation (MSW)": 0.008031754343974339,
+    "landfill operation (plastic)": 0.0
+   },
+   "landfill_counterfactual_total": 0.1139842402562738,
+   "landfill_counterfactual_total_model": 0.11398424025627366,
+   "CI_items_g_per_MJ_jet": {
+    "agr_vent_fossil": 0.0,
+    "ccs_biogenic_removal": -44.11139857653637,
+    "ccs_transport_storage": 0.2527964402438465,
+    "flue_fossil": 34.441008274421925,
+    "fuel_combustion_fossil": 39.44564685654496,
+    "msw_collection": 3.920377279607071,
+    "plastic_collection_sorting": 0.0,
+    "chemicals": 1.4999999999999998,
+    "h2_import": 0.0,
+    "ash": 0.08980175372117967,
+    "power": -14.47238961114059,
+    "counterfactual_credit": -13.909203599747093,
+    "fuel_td": 1.0
+   },
+   "CI_sum_of_items": 8.156638817114933,
+   "CI_model": 8.156638817114949
+  },
+  {
+   "x": 0.15,
+   "feed": {
+    "dry_composition_wt_pct": {
+     "C": 57.18805795919144,
+     "H": 7.836427426575717,
+     "O": 19.96152207913063,
+     "N": 0.6569347130589636,
+     "S": 0.132209205382505,
+     "Cl": 0.8924884615770172,
+     "ash": 13.33236015508371
+    },
+    "moisture_ar": 0.24499166953923934,
+    "LHV_dry_MJ_kg": 25.146001696729506,
+    "fossil_share_of_C": 0.6679121394374634,
+    "kg_raw_MSW_per_kg_dry_feed": 1.2935946140807772,
+    "kg_plastic_ar_per_kg_dry_feed": 0.1986733045825589
+   },
+   "carbon_mol_per_kg_dry": {
+    "feed": 47.61306965214507,
+    "fuels fossil": 10.031035711582431,
+    "fuels biogenic": 4.785946622292386,
+    "AGR fossil": 13.108235721965515,
+    "AGR biogenic": 6.254121536554327,
+    "flue fossil": 8.66207578300123,
+    "flue biogenic": 4.77165427674918,
+    "closure": 0.0
+   },
+   "products_MJ_per_kg_dry": {
+    "jet": 6.915309256327103,
+    "all liquids": 9.350503301530082,
+    "net power": 1.3097133060616173
+   },
+   "jet_share_of_liquid_energy": 0.7395654579572746,
+   "jet_share_of_fuel_carbon": 0.7420118343195267,
+   "landfill_counterfactual_kg_CO2e_per_kg_dry": {
+    "MSW collection credited back": 0.025871892281615544,
+    "plastic: MSW collection credited back": 0.003973466091651178,
+    "landfill CH4 emitted x GWP": 0.4583876868750457,
+    "power from landfill gas (credit to landfill)": -0.04714360452712241,
+    "biogenic carbon stored in landfill": -0.35179242061207433,
+    "landfill operation (MSW)": 0.006467973070403886,
+    "landfill operation (plastic)": 0.0009933665229127945
+   },
+   "landfill_counterfactual_total": 0.09675835970243238,
+   "landfill_counterfactual_total_model": 0.09675835970243231,
+   "CI_items_g_per_MJ_jet": {
+    "agr_vent_fossil": 0.0,
+    "ccs_biogenic_removal": -29.435595692178467,
+    "ccs_transport_storage": 0.22782676854698353,
+    "flue_fossil": 40.7688528457844,
+    "fuel_combustion_fossil": 47.368158582078635,
+    "msw_collection": 2.7668983633621047,
+    "plastic_collection_sorting": 1.274840282982727,
+    "chemicals": 1.5,
+    "h2_import": 0.0,
+    "ash": 0.07129220601901747,
+    "power": -15.446470447727378,
+    "counterfactual_credit": -10.347930649529754,
+    "fuel_td": 1.0
+   },
+   "CI_sum_of_items": 39.74787225933827,
+   "CI_model": 39.74787225933827
+  },
+  {
+   "x": 0.1780365642846304,
+   "feed": {
+    "dry_composition_wt_pct": {
+     "C": 57.952422964841254,
+     "H": 7.978478097796924,
+     "O": 19.30609850173202,
+     "N": 0.629082836475798,
+     "S": 0.12660396882204727,
+     "Cl": 0.917986739278725,
+     "ash": 13.08932689105323
+    },
+    "moisture_ar": 0.2375705008256591,
+    "LHV_dry_MJ_kg": 25.621977933273822,
+    "fossil_share_of_C": 0.6861859556976937,
+    "kg_raw_MSW_per_kg_dry_feed": 1.2387504464278623,
+    "kg_plastic_ar_per_kg_dry_feed": 0.2335121666690912
+   },
+   "carbon_mol_per_kg_dry": {
+    "feed": 48.24945713499397,
+    "fuels fossil": 10.521009526022002,
+    "fuels biogenic": 4.617175424584289,
+    "AGR fossil": 13.521684487933795,
+    "AGR biogenic": 5.934030300253523,
+    "flue fossil": 9.065405842114943,
+    "flue biogenic": 4.590151554085413,
+    "closure": 0.0
+   },
+   "products_MJ_per_kg_dry": {
+    "jet": 7.0652193647816075,
+    "all liquids": 9.553203558608834,
+    "net power": 1.3508395487957738
+   },
+   "jet_share_of_liquid_energy": 0.7395654579572746,
+   "jet_share_of_fuel_carbon": 0.7420118343195267,
+   "landfill_counterfactual_kg_CO2e_per_kg_dry": {
+    "MSW collection credited back": 0.024775008928557246,
+    "plastic: MSW collection credited back": 0.004670243333381824,
+    "landfill CH4 emitted x GWP": 0.438953552815303,
+    "power from landfill gas (credit to landfill)": -0.0451448703624123,
+    "biogenic carbon stored in landfill": -0.3368775761275188,
+    "landfill operation (MSW)": 0.0061937522321393115,
+    "landfill operation (plastic)": 0.001167560833345456
+   },
+   "landfill_counterfactual_total": 0.09373767165279577,
+   "landfill_counterfactual_total_model": 0.09373767165279569,
+   "CI_items_g_per_MJ_jet": {
+    "agr_vent_fossil": 0.0,
+    "ccs_biogenic_removal": -27.336457124743493,
+    "ccs_transport_storage": 0.22406791262752646,
+    "flue_fossil": 41.761849128203245,
+    "fuel_combustion_fossil": 48.62774106290962,
+    "msw_collection": 2.593371823029076,
+    "plastic_collection_sorting": 1.4666001738777725,
+    "chemicals": 1.5,
+    "h2_import": 0.0,
+    "ash": 0.06850752635359596,
+    "power": -15.593469003525248,
+    "counterfactual_credit": -9.812171495950627,
+    "fuel_td": 1.0
+   },
+   "CI_sum_of_items": 44.50004000278147,
+   "CI_model": 44.50004000278148
+  },
+  {
+   "x": 0.2,
+   "feed": {
+    "dry_composition_wt_pct": {
+     "C": 58.54089975194331,
+     "H": 8.087841454292926,
+     "O": 18.801494604160098,
+     "N": 0.6076399620306361,
+     "S": 0.1222885546185399,
+     "Cl": 0.9376176020571441,
+     "ash": 12.902218070897343
+    },
+    "moisture_ar": 0.23175686544869586,
+    "LHV_dry_MJ_kg": 25.988427161519713,
+    "fossil_share_of_C": 0.6999296583329286,
+    "kg_raw_MSW_per_kg_dry_feed": 1.196526483618057,
+    "kg_plastic_ar_per_kg_dry_feed": 0.26033424967319874
+   },
+   "carbon_mol_per_kg_dry": {
+    "feed": 48.73940533839257,
+    "fuels fossil": 10.900924589049277,
+    "fuels biogenic": 4.484566024471281,
+    "AGR fossil": 13.835666662783675,
+    "AGR biogenic": 5.691898896737624,
+    "flue fossil": 9.37756407401828,
+    "flue biogenic": 4.448785091332439,
+    "closure": -7.105427357601002e-15
+   },
+   "products_MJ_per_kg_dry": {
+    "jet": 7.18064064972053,
+    "all liquids": 9.709269913110738,
+    "net power": 1.382510927366924
+   },
+   "jet_share_of_liquid_energy": 0.7395654579572746,
+   "jet_share_of_fuel_carbon": 0.7420118343195267,
+   "landfill_counterfactual_kg_CO2e_per_kg_dry": {
+    "MSW collection credited back": 0.023930529672361138,
+    "plastic: MSW collection credited back": 0.005206684993463975,
+    "landfill CH4 emitted x GWP": 0.42399141210104363,
+    "power from landfill gas (credit to landfill)": -0.04360606540558439,
+    "biogenic carbon stored in landfill": -0.32539479015808986,
+    "landfill operation (MSW)": 0.0059826324180902845,
+    "landfill operation (plastic)": 0.0013016712483659937
+   },
+   "landfill_counterfactual_total": 0.09141207486965076,
+   "landfill_counterfactual_total_model": 0.09141207486965075,
+   "CI_items_g_per_MJ_jet": {
+    "agr_vent_fossil": 0.0,
+    "ccs_biogenic_removal": -25.799548347942718,
+    "ccs_transport_storage": 0.22128044652165677,
+    "flue_fossil": 42.505484040174046,
+    "fuel_combustion_fossil": 49.573830122479926,
+    "msw_collection": 2.464709487584332,
+    "plastic_collection_sorting": 1.608777500283483,
+    "chemicals": 1.5,
+    "h2_import": 0.0,
+    "ash": 0.0664427819308796,
+    "power": -15.702543464946542,
+    "counterfactual_credit": -9.414927763643083,
+    "fuel_td": 1.0
+   },
+   "CI_sum_of_items": 48.02350480244198,
+   "CI_model": 48.02350480244199
+  }
+ ]
+}

@@ -61,7 +61,7 @@
 | CO₂ transport and storage | USD t⁻¹ CO₂ | 10 (10–16.5) | NETL 2024 |
 | Fossil jet price, *P*<sub>fossil</sub> | USD GJ⁻¹ | 20.6 (17.8–20.6) | US EIA spot prices |
 
-Ranges are sampled from triangular distributions with the central value as mode (Methods); inputs without a range are fixed. All 84 sampled inputs are listed in Supplementary Table 7, and every input with its source, derivation or basis in Supplementary Table 8. Refinery products are mass shares of the total low-temperature FT product (4.3% is not recovered; de Klerk's shares sum to 100.2% and are normalised). Assumption, an engineering assumption; derived, a value derived from published data; both are documented with the sources that inform them in Supplementary Table 8. Symbols are those of equations (1)–(22).
+Ranges are sampled from triangular distributions with the central value as mode (Methods); inputs without a range are fixed. All 84 sampled inputs are listed in Supplementary Table 7, and every input with its source, derivation or basis in Supplementary Table 8. Refinery products are mass shares of the total low-temperature FT product (4.3% is not recovered; de Klerk’s shares sum to 100.2% and are normalised). Assumption, an engineering assumption; derived, a value derived from published data; both are documented with the sources that inform them in Supplementary Table 8. Symbols are those of equations (1)–(22).
 
 
 **Table 3 | Blending limits for US residual MSW with added plastic (US resin mix), with capture of the AGR CO₂.**
@@ -69,20 +69,20 @@ Ranges are sampled from triangular distributions with the central value as mode 
 | Accounting and counterfactual | CI at 0% plastic (g CO₂e MJ⁻¹) | 10% below 89 (≤ 80.1) | 50% below 89 (≤ 44.5) | 65% below 94 (≤ 32.9) | 70% below 94 (≤ 28.2) |
 |:------------------------|----------:|----------------:|----------------:|----------------:|----------------:|
 | ***EPA composition*** | | | | | |
-| Physical, no counterfactual | 22.1 | 27.2<sup>Cl</sup> (14.3–35.6) | 11.6 (6.5–16.0) | 5.2 (0.5–9.7) | 2.8 (0.0–7.4) |
-| Physical, landfill | 8.2 | 27.2<sup>Cl</sup> (14.3–36.3) | 17.8 (6.9–26.6) | 11.3 (0.8–21.6) | 8.9 (0.0–19.6) |
-| Physical, incineration | −65.1 | 27.2<sup>Cl</sup> (14.3–36.4) | 27.2<sup>Cl</sup> (14.3–36.4) | 27.2<sup>Cl</sup> (14.3–36.4) | 27.2<sup>Cl</sup> (14.3–36.4) |
-| Physical, US fate mix | −5.8 | 27.2<sup>Cl</sup> (14.3–36.4) | 27.2<sup>Cl</sup> (14.0–33.7) | 22.3 (10.9–28.9) | 18.9 (8.2–26.6) |
+| Physical, no counterfactual | 22.1 | 27.2<sup>Cl</sup> (14.3–35.6) | 11.5 (6.5–16.0) | 5.2 (0.5–9.7) | 2.8 (0.0–7.3) |
+| Physical, landfill | 8.2 | 27.2<sup>Cl</sup> (14.3–36.3) | 17.8 (6.8–26.5) | 11.3 (0.8–21.5) | 8.9 (0.0–19.5) |
+| Physical, incineration | −65.1 | 27.2<sup>Cl</sup> (14.3–36.3) | 27.2<sup>Cl</sup> (14.3–36.3) | 27.2<sup>Cl</sup> (14.3–36.3) | 27.2<sup>Cl</sup> (14.3–36.3) |
+| Physical, US fate mix | −5.8 | 27.2<sup>Cl</sup> (14.3–36.3) | 27.2<sup>Cl</sup> (14.0–33.7) | 22.3 (10.8–28.8) | 18.9 (8.1–26.5) |
 | CORSIA default value with LEC | 97.8 | 0 | – | – | – |
-| CORSIA actual value with LEC (central reading) | 74.2 | 5.9 (0.0–15.7) | – | – | – |
+| CORSIA actual value with LEC (central reading) | 74.2 | 5.9 (0.0–15.6) | – | – | – |
 | CORSIA actual value with LEC, stored biogenic CO₂ credited | 35.2 | 27.2<sup>Cl</sup> (14.2–32.3) | – | – | – |
 | ***¹⁴C-anchored composition*** | | | | | |
-| Physical, no counterfactual | −5.9 | 30.1<sup>Cl</sup> (18.1–38.2) | 21.6 (16.8–24.1) | 15.5 (12.0–17.9) | 13.2 (9.9–15.6) |
-| Physical, landfill | −20.6 | 30.1<sup>Cl</sup> (18.1–38.2) | 26.7 (15.7–32.2) | 20.5 (11.0–27.8) | 18.2 (8.9–26.1) |
-| Physical, incineration | −68.5 | 30.1<sup>Cl</sup> (18.1–38.2) | 30.1<sup>Cl</sup> (18.1–38.2) | 30.1<sup>Cl</sup> (18.1–38.2) | 30.1<sup>Cl</sup> (18.1–38.2) |
-| Physical, US fate mix | −29.7 | 30.1<sup>Cl</sup> (18.1–38.2) | 30.1<sup>Cl</sup> (18.1–37.1) | 30.1<sup>Cl</sup> (17.3–33.6) | 27.2 (16.2–32.1) |
+| Physical, no counterfactual | −5.9 | 30.1<sup>Cl</sup> (18.0–38.2) | 21.6 (16.8–24.0) | 15.5 (11.9–17.8) | 13.2 (9.8–15.6) |
+| Physical, landfill | −20.6 | 30.1<sup>Cl</sup> (18.0–38.2) | 26.7 (15.7–32.1) | 20.5 (11.0–27.7) | 18.2 (8.8–26.0) |
+| Physical, incineration | −68.5 | 30.1<sup>Cl</sup> (18.0–38.2) | 30.1<sup>Cl</sup> (18.0–38.2) | 30.1<sup>Cl</sup> (18.0–38.2) | 30.1<sup>Cl</sup> (18.0–38.2) |
+| Physical, US fate mix | −29.7 | 30.1<sup>Cl</sup> (18.0–38.2) | 30.1<sup>Cl</sup> (18.0–37.1) | 30.1<sup>Cl</sup> (17.2–33.6) | 27.2 (16.2–32.0) |
 | CORSIA default value with LEC | 79.0 | 0.6 (0.0–4.3) | – | – | – |
 | CORSIA actual value with LEC (central reading) | 61.1 | 16.1 (7.5–23.6) | – | – | – |
-| CORSIA actual value with LEC, stored biogenic CO₂ credited | 10.1 | 30.1<sup>Cl</sup> (18.1–36.6) | – | – | – |
+| CORSIA actual value with LEC, stored biogenic CO₂ credited | 10.1 | 30.1<sup>Cl</sup> (18.0–36.6) | – | – | – |
 
 Limits are the plastic share of the as-received plant feed (%) up to which the fuel meets each target at every smaller share (equation (20)); central case, with Monte Carlo 5th–95th percentiles (2,000 draws) in parentheses where the 95th percentile is above zero. Column headings give the target as a reduction below the fossil comparator and the threshold in g CO₂e MJ⁻¹. Physical rows apply each target to the physical carbon intensity (equations (8)–(12)); CORSIA rows test eligibility only (equations (13) and (14)), with the landfill emissions credit (LEC). <sup>Cl</sup> The 1 wt% chlorine cap binds; the limit set by carbon intensity lies higher. 0, MSW alone misses the target and no larger share meets it. Without capture, MSW alone has a carbon intensity of 118.5, 104.6, 31.3 and 90.6 g CO₂e MJ⁻¹ with no counterfactual, landfill, incineration and the US fate mix on the EPA composition (93.9, 79.2, 31.3 and 70.0 on the ¹⁴C-anchored composition). The limits for incineration then reach the chlorine cap (27.2% and 30.1%) for every target except 70% below 94, and on the ¹⁴C-anchored composition the 10% threshold admits 0.4% plastic with landfill and 5.1% with the US fate mix; all other physical and CORSIA actual-value limits without capture are zero (the CORSIA default value does not depend on capture).

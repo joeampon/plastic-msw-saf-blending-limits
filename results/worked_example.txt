@@ -1,0 +1,27 @@
+us_residual_2018 + US resin mix, capture=True, CI_landfill, target 50 % below 89 (<= 44.5 g CO2e/MJ)
+
+1. Feed (per kg dry plant feed)
+  x =  0.00 %: C 52.83  H 7.03  O 23.70  Cl 0.747  ash 14.72 wt% dry; moisture 28.5 %; LHV 22.43 MJ/kg dry; fossil share of C 0.554; raw MSW 1.606 kg; plastic 0.000 kg
+  x = 15.00 %: C 57.19  H 7.84  O 19.96  Cl 0.892  ash 13.33 wt% dry; moisture 24.5 %; LHV 25.15 MJ/kg dry; fossil share of C 0.668; raw MSW 1.294 kg; plastic 0.199 kg
+  x = 17.80 %: C 57.95  H 7.98  O 19.31  Cl 0.918  ash 13.09 wt% dry; moisture 23.8 %; LHV 25.62 MJ/kg dry; fossil share of C 0.686; raw MSW 1.239 kg; plastic 0.234 kg
+  x = 20.00 %: C 58.54  H 8.09  O 18.80  Cl 0.938  ash 12.90 wt% dry; moisture 23.2 %; LHV 25.99 MJ/kg dry; fossil share of C 0.700; raw MSW 1.197 kg; plastic 0.260 kg
+
+2. Carbon (mol C per kg dry feed) and products
+  x =  0.00 %: feed 43.98 = fuels 7.32f+5.66b, AGR 10.62f+8.21b, flue 6.41f+5.76b (closure 7.1e-15); jet 6.061 MJ, liquids 8.195 MJ, net power 1.075 MJ
+  x = 15.00 %: feed 47.61 = fuels 10.03f+4.79b, AGR 13.11f+6.25b, flue 8.66f+4.77b (closure 0.0e+00); jet 6.915 MJ, liquids 9.351 MJ, net power 1.310 MJ
+  x = 17.80 %: feed 48.25 = fuels 10.52f+4.62b, AGR 13.52f+5.93b, flue 9.07f+4.59b (closure 0.0e+00); jet 7.065 MJ, liquids 9.553 MJ, net power 1.351 MJ
+  x = 20.00 %: feed 48.74 = fuels 10.90f+4.48b, AGR 13.84f+5.69b, flue 9.38f+4.45b (closure -7.1e-15); jet 7.181 MJ, liquids 9.709 MJ, net power 1.383 MJ
+
+3. Landfill counterfactual, eq. (10)-(11) (kg CO2e per kg dry feed; enters eq. (9) with a minus sign)
+  x =  0.00 %: MSW collection credited back +0.0321; plastic: MSW collection credited back +0.0000; landfill CH4 emitted x GWP +0.5692; power from landfill gas (credit to landfill) -0.0585; biogenic carbon stored in landfill -0.4368; landfill operation (MSW) +0.0080; landfill operation (plastic) +0.0000; total +0.1140 (model +0.1140)
+  x = 15.00 %: MSW collection credited back +0.0259; plastic: MSW collection credited back +0.0040; landfill CH4 emitted x GWP +0.4584; power from landfill gas (credit to landfill) -0.0471; biogenic carbon stored in landfill -0.3518; landfill operation (MSW) +0.0065; landfill operation (plastic) +0.0010; total +0.0968 (model +0.0968)
+  x = 17.80 %: MSW collection credited back +0.0248; plastic: MSW collection credited back +0.0047; landfill CH4 emitted x GWP +0.4390; power from landfill gas (credit to landfill) -0.0451; biogenic carbon stored in landfill -0.3369; landfill operation (MSW) +0.0062; landfill operation (plastic) +0.0012; total +0.0937 (model +0.0937)
+  x = 20.00 %: MSW collection credited back +0.0239; plastic: MSW collection credited back +0.0052; landfill CH4 emitted x GWP +0.4240; power from landfill gas (credit to landfill) -0.0436; biogenic carbon stored in landfill -0.3254; landfill operation (MSW) +0.0060; landfill operation (plastic) +0.0013; total +0.0914 (model +0.0914)
+
+4. Jet carbon intensity, eq. (8)-(9) (g CO2e per MJ jet)
+  x =  0.00 %: ccs_biogenic_removal -44.11; ccs_transport_storage +0.25; flue_fossil +34.44; fuel_combustion_fossil +39.45; msw_collection +3.92; chemicals +1.50; ash +0.09; power -14.47; counterfactual_credit -13.91; fuel_td +1.00; sum 8.16 (model 8.16)
+  x = 15.00 %: ccs_biogenic_removal -29.44; ccs_transport_storage +0.23; flue_fossil +40.77; fuel_combustion_fossil +47.37; msw_collection +2.77; plastic_collection_sorting +1.27; chemicals +1.50; ash +0.07; power -15.45; counterfactual_credit -10.35; fuel_td +1.00; sum 39.75 (model 39.75)
+  x = 17.80 %: ccs_biogenic_removal -27.34; ccs_transport_storage +0.22; flue_fossil +41.76; fuel_combustion_fossil +48.63; msw_collection +2.59; plastic_collection_sorting +1.47; chemicals +1.50; ash +0.07; power -15.59; counterfactual_credit -9.81; fuel_td +1.00; sum 44.50 (model 44.50)
+  x = 20.00 %: ccs_biogenic_removal -25.80; ccs_transport_storage +0.22; flue_fossil +42.51; fuel_combustion_fossil +49.57; msw_collection +2.46; plastic_collection_sorting +1.61; chemicals +1.50; ash +0.07; power -15.70; counterfactual_credit -9.41; fuel_td +1.00; sum 48.02 (model 48.02)
+
+5. Blending limit, eq. (20): CI(0) = 8.16 <= 44.5; CI rises with x and crosses 44.5 at x* = 17.80 % (root-finding to 0.005 pp); the chlorine cap lies at 27.21 %, above x*, so carbon sets the limit.

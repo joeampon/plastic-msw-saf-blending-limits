@@ -1,0 +1,10 @@
+# Chlorine of non-plastic combustible MSW components measured by the National Bureau of Standards (Churney et al. 1985, NBSIR 85-3213; doi:10.6028/NBS.IR.85-3213), total chlorine, mass % on a dry basis ("All values mentioned above in mass % are on a dry basis", abstract).
+# low = Baltimore County, MD (Table 9 averages); high = Brooklyn, NY (Table 21 averages; paper = mass-weighted mean of unbleached 0.49 (43 % of dry waste) and bleached 0.30 (5 %)).
+# NBS reports a combined wood/vegetable fraction; it is applied here to food and yard waste. Wood keeps its own component value (0.10 wt %, Phyllis2 waste-wood mean). Rubber/leather and nappies were not sorted by NBS and keep the central common value (msw.organic_Cl) in every setting.
+# central = mean of the two sites.
+component,Cl_low,Cl_central,Cl_high,source
+food,0.35,0.565,0.78,NBS wood/vegetable fraction: Baltimore 0.35 (Table 9); Brooklyn 0.78 (Table 21)
+yard_green,0.35,0.565,0.78,NBS wood/vegetable fraction: Baltimore 0.35 (Table 9); Brooklyn 0.78 (Table 21)
+paper_cardboard,0.43,0.45,0.47,NBS paper: Baltimore 0.43 (Table 9); Brooklyn 0.47 (Table 21; mass-weighted unbleached/bleached)
+textiles,0.46,0.60,0.74,NBS textiles: Baltimore 0.46 (Table 9); Brooklyn 0.74 (Table 21)
+wood,0.10,0.10,0.10,Phyllis2 mean of 78 waste-wood records (msw_components.csv); NBS does not separate wood

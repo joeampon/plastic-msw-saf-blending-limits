@@ -266,19 +266,19 @@
    "CI_at_0": 104.60657025623016
   },
   "us_residual_2018|False|CI_incineration|CORSIA 10%": {
-   "x_star": 0.2720951037325521,
+   "x_star": 0.2720701037324128,
    "status": "chlorine",
    "x_min": 0.0,
    "CI_at_0": 31.344371209014543
   },
   "us_residual_2018|False|CI_incineration|50%": {
-   "x_star": 0.2720951037325521,
+   "x_star": 0.2720701037324128,
    "status": "chlorine",
    "x_min": 0.0,
    "CI_at_0": 31.344371209014543
   },
   "us_residual_2018|False|CI_incineration|EU 65%": {
-   "x_star": 0.2720951037325521,
+   "x_star": 0.2720701037324128,
    "status": "chlorine",
    "x_min": 0.0,
    "CI_at_0": 31.344371209014543
@@ -386,103 +386,103 @@
    "CI_at_0": 123.22557128191605
   },
   "us_residual_2018|True|CI_none|CORSIA 10%": {
-   "x_star": 0.2720951037325521,
+   "x_star": 0.2720701037324128,
    "status": "chlorine",
    "x_min": 0.0,
    "CI_at_0": 22.06584241686204
   },
   "us_residual_2018|True|CI_none|50%": {
-   "x_star": 0.1155234260822244,
+   "x_star": 0.1153489819981879,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": 22.06584241686204
   },
   "us_residual_2018|True|CI_none|EU 65%": {
-   "x_star": 0.0515655296248353,
+   "x_star": 0.0515201882729582,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": 22.06584241686204
   },
   "us_residual_2018|True|CI_none|EU 70%": {
-   "x_star": 0.02840240195017,
+   "x_star": 0.0283086969508583,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": 22.06584241686204
   },
   "us_residual_2018|True|CI_landfill|CORSIA 10%": {
-   "x_star": 0.2720951037325521,
+   "x_star": 0.2720701037324128,
    "status": "chlorine",
    "x_min": 0.0,
    "CI_at_0": 8.156638817114949
   },
   "us_residual_2018|True|CI_landfill|50%": {
-   "x_star": 0.1781094512845578,
+   "x_star": 0.1780365642846304,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": 8.156638817114949
   },
   "us_residual_2018|True|CI_landfill|EU 65%": {
-   "x_star": 0.1126869882292259,
+   "x_star": 0.1125023743977219,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": 8.156638817114949
   },
   "us_residual_2018|True|CI_landfill|EU 70%": {
-   "x_star": 0.0887435369152792,
+   "x_star": 0.0885549136680216,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": 8.156638817114949
   },
   "us_residual_2018|True|CI_incineration|CORSIA 10%": {
-   "x_star": 0.2720951037325521,
+   "x_star": 0.2720701037324128,
    "status": "chlorine",
    "x_min": 0.0,
    "CI_at_0": -65.10556023010068
   },
   "us_residual_2018|True|CI_incineration|50%": {
-   "x_star": 0.2720951037325521,
+   "x_star": 0.2720701037324128,
    "status": "chlorine",
    "x_min": 0.0,
    "CI_at_0": -65.10556023010068
   },
   "us_residual_2018|True|CI_incineration|EU 65%": {
-   "x_star": 0.2720951037325521,
+   "x_star": 0.2720701037324128,
    "status": "chlorine",
    "x_min": 0.0,
    "CI_at_0": -65.10556023010068
   },
   "us_residual_2018|True|CI_incineration|EU 70%": {
-   "x_star": 0.2720951037325521,
+   "x_star": 0.2720701037324128,
    "status": "chlorine",
    "x_min": 0.0,
    "CI_at_0": -65.10556023010068
   },
   "us_residual_2018|True|CI_us_mix|CORSIA 10%": {
-   "x_star": 0.2720951037325521,
+   "x_star": 0.2720701037324128,
    "status": "chlorine",
    "x_min": 0.0,
    "CI_at_0": -5.831936405492561
   },
   "us_residual_2018|True|CI_us_mix|50%": {
-   "x_star": 0.2720951037325521,
+   "x_star": 0.2720701037324128,
    "status": "chlorine",
    "x_min": 0.0,
    "CI_at_0": -5.831936405492561
   },
   "us_residual_2018|True|CI_us_mix|EU 65%": {
-   "x_star": 0.2229738865015188,
+   "x_star": 0.2229241501110493,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": -5.831936405492561
   },
   "us_residual_2018|True|CI_us_mix|EU 70%": {
-   "x_star": 0.1890788973701398,
+   "x_star": 0.1889117197827577,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": -5.831936405492561
   },
   "us_residual_2018|True|corsia_actual_landfill|CORSIA 10%": {
-   "x_star": 0.0592244459483806,
+   "x_star": 0.0590819047064669,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": 74.16849107987375
@@ -506,7 +506,7 @@
    "CI_at_0": 97.77130107891472
   },
   "us_residual_2018|True|corsia_actual_none|CORSIA 10%": {
-   "x_star": 0.0421293108421134,
+   "x_star": 0.0419932553838363,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": 75.98552690913489
@@ -530,25 +530,25 @@
    "CI_at_0": 99.58833690817588
   },
   "us_residual_2018|True|corsia_actual_biocredit_landfill|CORSIA 10%": {
-   "x_star": 0.2720951037325521,
+   "x_star": 0.2720701037324128,
    "status": "chlorine",
    "x_min": 0.0,
    "CI_at_0": 35.17449923596079
   },
   "us_residual_2018|True|corsia_actual_biocredit_landfill|50%": {
-   "x_star": 0.0457220680219934,
+   "x_star": 0.0456034055923823,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": 35.17449923596079
   },
   "us_residual_2018|True|corsia_actual_biocredit_none|CORSIA 10%": {
-   "x_star": 0.2720951037325521,
+   "x_star": 0.2720701037324128,
    "status": "chlorine",
    "x_min": 0.0,
    "CI_at_0": 36.99153506522194
   },
   "us_residual_2018|True|corsia_actual_biocredit_none|50%": {
-   "x_star": 0.0372631444495877,
+   "x_star": 0.0370598146278767,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": 36.99153506522194
@@ -578,7 +578,7 @@
    "CI_at_0": 93.86897821648446
   },
   "us_residual_2018_14C|False|CI_landfill|CORSIA 10%": {
-   "x_star": 0.0037694823387664,
+   "x_star": 0.0036527637332842,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": 79.18339413220865
@@ -602,19 +602,19 @@
    "CI_at_0": 79.18339413220865
   },
   "us_residual_2018_14C|False|CI_incineration|CORSIA 10%": {
-   "x_star": 0.3014540129488343,
+   "x_star": 0.3014540129488259,
    "status": "chlorine",
    "x_min": 0.0,
    "CI_at_0": 31.26708390084154
   },
   "us_residual_2018_14C|False|CI_incineration|50%": {
-   "x_star": 0.3014540129488343,
+   "x_star": 0.3014540129488259,
    "status": "chlorine",
    "x_min": 0.0,
    "CI_at_0": 31.26708390084154
   },
   "us_residual_2018_14C|False|CI_incineration|EU 65%": {
-   "x_star": 0.3014540129488343,
+   "x_star": 0.3014540129488259,
    "status": "chlorine",
    "x_min": 0.0,
    "CI_at_0": 31.26708390084154
@@ -626,7 +626,7 @@
    "CI_at_0": 31.26708390084154
   },
   "us_residual_2018_14C|False|CI_us_mix|CORSIA 10%": {
-   "x_star": 0.0513737645008773,
+   "x_star": 0.0513296303988374,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": 70.03432518835538
@@ -662,7 +662,7 @@
    "CI_at_0": 99.98886215294048
   },
   "us_residual_2018_14C|False|corsia_default_landfill|CORSIA 10%": {
-   "x_star": 0.0056264272350016,
+   "x_star": 0.0055160819322847,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": 79.01980902807114
@@ -722,103 +722,103 @@
    "CI_at_0": 101.01889953034818
   },
   "us_residual_2018_14C|True|CI_none|CORSIA 10%": {
-   "x_star": 0.3014540129488343,
+   "x_star": 0.3014540129488259,
    "status": "chlorine",
    "x_min": 0.0,
    "CI_at_0": -5.907569273061557
   },
   "us_residual_2018_14C|True|CI_none|50%": {
-   "x_star": 0.2161229503772161,
+   "x_star": 0.2159583703864676,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": -5.907569273061557
   },
   "us_residual_2018_14C|True|CI_none|EU 65%": {
-   "x_star": 0.1547531110224914,
+   "x_star": 0.1546380017073536,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": -5.907569273061557
   },
   "us_residual_2018_14C|True|CI_none|EU 70%": {
-   "x_star": 0.1323267607250295,
+   "x_star": 0.1321671150766161,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": -5.907569273061557
   },
   "us_residual_2018_14C|True|CI_landfill|CORSIA 10%": {
-   "x_star": 0.3014540129488343,
+   "x_star": 0.3014540129488259,
    "status": "chlorine",
    "x_min": 0.0,
    "CI_at_0": -20.593153357337386
   },
   "us_residual_2018_14C|True|CI_landfill|50%": {
-   "x_star": 0.2673970132423994,
+   "x_star": 0.2672529771409906,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": -20.593153357337386
   },
   "us_residual_2018_14C|True|CI_landfill|EU 65%": {
-   "x_star": 0.204981357339269,
+   "x_star": 0.204868800882132,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": -20.593153357337386
   },
   "us_residual_2018_14C|True|CI_landfill|EU 70%": {
-   "x_star": 0.1820638328624732,
+   "x_star": 0.1819166819187439,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": -20.593153357337386
   },
   "us_residual_2018_14C|True|CI_incineration|CORSIA 10%": {
-   "x_star": 0.3014540129488343,
+   "x_star": 0.3014540129488259,
    "status": "chlorine",
    "x_min": 0.0,
    "CI_at_0": -68.50946358870448
   },
   "us_residual_2018_14C|True|CI_incineration|50%": {
-   "x_star": 0.3014540129488343,
+   "x_star": 0.3014540129488259,
    "status": "chlorine",
    "x_min": 0.0,
    "CI_at_0": -68.50946358870448
   },
   "us_residual_2018_14C|True|CI_incineration|EU 65%": {
-   "x_star": 0.3014540129488343,
+   "x_star": 0.3014540129488259,
    "status": "chlorine",
    "x_min": 0.0,
    "CI_at_0": -68.50946358870448
   },
   "us_residual_2018_14C|True|CI_incineration|EU 70%": {
-   "x_star": 0.3014540129488343,
+   "x_star": 0.3014540129488259,
    "status": "chlorine",
    "x_min": 0.0,
    "CI_at_0": -68.50946358870448
   },
   "us_residual_2018_14C|True|CI_us_mix|CORSIA 10%": {
-   "x_star": 0.3014540129488343,
+   "x_star": 0.3014540129488259,
    "status": "chlorine",
    "x_min": 0.0,
    "CI_at_0": -29.74222230119064
   },
   "us_residual_2018_14C|True|CI_us_mix|50%": {
-   "x_star": 0.3014540129488343,
+   "x_star": 0.3014540129488259,
    "status": "chlorine",
    "x_min": 0.0,
    "CI_at_0": -29.74222230119064
   },
   "us_residual_2018_14C|True|CI_us_mix|EU 65%": {
-   "x_star": 0.3014540129488343,
+   "x_star": 0.3014540129488259,
    "status": "chlorine",
    "x_min": 0.0,
    "CI_at_0": -29.74222230119064
   },
   "us_residual_2018_14C|True|CI_us_mix|EU 70%": {
-   "x_star": 0.2716529366085938,
+   "x_star": 0.2715736606943864,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": -29.74222230119064
   },
   "us_residual_2018_14C|True|corsia_actual_landfill|CORSIA 10%": {
-   "x_star": 0.1612997379850546,
+   "x_star": 0.1611517656983446,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": 61.11824051212737
@@ -830,7 +830,7 @@
    "CI_at_0": 61.11824051212737
   },
   "us_residual_2018_14C|True|corsia_default_landfill|CORSIA 10%": {
-   "x_star": 0.005819284979727,
+   "x_star": 0.0057062088204906,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": 78.98205240305455
@@ -842,7 +842,7 @@
    "CI_at_0": 78.98205240305455
   },
   "us_residual_2018_14C|True|corsia_actual_none|CORSIA 10%": {
-   "x_star": 0.1539676562024682,
+   "x_star": 0.153888309520363,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": 62.18603451455167
@@ -866,25 +866,25 @@
    "CI_at_0": 80.04984640547885
   },
   "us_residual_2018_14C|True|corsia_actual_biocredit_landfill|CORSIA 10%": {
-   "x_star": 0.3014540129488343,
+   "x_star": 0.3014540129488259,
    "status": "chlorine",
    "x_min": 0.0,
    "CI_at_0": 10.132122394529349
   },
   "us_residual_2018_14C|True|corsia_actual_biocredit_landfill|50%": {
-   "x_star": 0.142241727218799,
+   "x_star": 0.142070363883901,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": 10.132122394529349
   },
   "us_residual_2018_14C|True|corsia_actual_biocredit_none|CORSIA 10%": {
-   "x_star": 0.3014540129488343,
+   "x_star": 0.3014540129488259,
    "status": "chlorine",
    "x_min": 0.0,
    "CI_at_0": 11.199916396953643
   },
   "us_residual_2018_14C|True|corsia_actual_biocredit_none|50%": {
-   "x_star": 0.1384806301362241,
+   "x_star": 0.1382826753418925,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": 11.199916396953643
@@ -914,7 +914,7 @@
    "CI_at_0": 105.11726975834156
   },
   "waw3_HIC|False|CI_landfill|CORSIA 10%": {
-   "x_star": 0.0643252575127183,
+   "x_star": 0.064034288130956,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": 58.73298998717112
@@ -938,21 +938,21 @@
    "CI_at_0": 58.73298998717112
   },
   "waw3_HIC|False|CI_incineration|CORSIA 10%": {
-   "x_star": 0.351609874263197,
+   "x_star": 0.3515848742630157,
    "status": "chlorine",
    "x_min": 0.0,
    "CI_at_0": 32.930683889353915
   },
   "waw3_HIC|False|CI_incineration|50%": {
-   "x_star": 0.351609874263197,
+   "x_star": 0.3515848742630157,
    "status": "chlorine",
    "x_min": 0.0,
    "CI_at_0": 32.930683889353915
   },
   "waw3_HIC|False|CI_incineration|EU 65%": {
-   "x_star": 0.351609874263197,
+   "x_star": 0.3515848742630157,
    "status": "min",
-   "x_min": 0.0126617914796938,
+   "x_min": 0.0122943445650707,
    "CI_at_0": 32.930683889353915
   },
   "waw3_HIC|False|CI_incineration|EU 70%": {
@@ -962,7 +962,7 @@
    "CI_at_0": 32.930683889353915
   },
   "waw3_HIC|False|CI_us_mix|CORSIA 10%": {
-   "x_star": 0.1017133542933235,
+   "x_star": 0.1016458154814422,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": 53.80633607205392
@@ -998,7 +998,7 @@
    "CI_at_0": 85.4412663266746
   },
   "waw3_HIC|False|corsia_default_landfill|CORSIA 10%": {
-   "x_star": 0.0787824431109784,
+   "x_star": 0.0786694361885013,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": 58.69604840215649
@@ -1058,115 +1058,115 @@
    "CI_at_0": 110.5030476229718
   },
   "waw3_HIC|True|CI_none|CORSIA 10%": {
-   "x_star": 0.351609874263197,
+   "x_star": 0.3515848742630157,
    "status": "chlorine",
    "x_min": 0.0,
    "CI_at_0": -1.817766064322
   },
   "waw3_HIC|True|CI_none|50%": {
-   "x_star": 0.1679574560459408,
+   "x_star": 0.1677544482952737,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": -1.817766064322
   },
   "waw3_HIC|True|CI_none|EU 65%": {
-   "x_star": 0.1154517653342279,
+   "x_star": 0.1151954019516948,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": -1.817766064322
   },
   "waw3_HIC|True|CI_none|EU 70%": {
-   "x_star": 0.0964404493931556,
+   "x_star": 0.0963003311247839,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": -1.817766064322
   },
   "waw3_HIC|True|CI_landfill|CORSIA 10%": {
-   "x_star": 0.351609874263197,
+   "x_star": 0.3515848742630157,
    "status": "chlorine",
    "x_min": 0.0,
    "CI_at_0": -48.20204583549244
   },
   "waw3_HIC|True|CI_landfill|50%": {
-   "x_star": 0.2929927119825236,
+   "x_star": 0.2928241167034844,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": -48.20204583549244
   },
   "waw3_HIC|True|CI_landfill|EU 65%": {
-   "x_star": 0.237623889497266,
+   "x_star": 0.2374017153625985,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": -48.20204583549244
   },
   "waw3_HIC|True|CI_landfill|EU 70%": {
-   "x_star": 0.217380996179575,
+   "x_star": 0.2171843763168439,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": -48.20204583549244
   },
   "waw3_HIC|True|CI_incineration|CORSIA 10%": {
-   "x_star": 0.351609874263197,
+   "x_star": 0.3515848742630157,
    "status": "chlorine",
    "x_min": 0.0,
    "CI_at_0": -74.00435193330966
   },
   "waw3_HIC|True|CI_incineration|50%": {
-   "x_star": 0.351609874263197,
+   "x_star": 0.3515848742630157,
    "status": "chlorine",
    "x_min": 0.0,
    "CI_at_0": -74.00435193330966
   },
   "waw3_HIC|True|CI_incineration|EU 65%": {
-   "x_star": 0.351609874263197,
+   "x_star": 0.3515848742630157,
    "status": "chlorine",
    "x_min": 0.0,
    "CI_at_0": -74.00435193330966
   },
   "waw3_HIC|True|CI_incineration|EU 70%": {
-   "x_star": 0.351609874263197,
+   "x_star": 0.3515848742630157,
    "status": "chlorine",
    "x_min": 0.0,
    "CI_at_0": -74.00435193330966
   },
   "waw3_HIC|True|CI_us_mix|CORSIA 10%": {
-   "x_star": 0.351609874263197,
+   "x_star": 0.3515848742630157,
    "status": "chlorine",
    "x_min": 0.0,
    "CI_at_0": -53.12869975060967
   },
   "waw3_HIC|True|CI_us_mix|50%": {
-   "x_star": 0.351609874263197,
+   "x_star": 0.3515848742630157,
    "status": "chlorine",
    "x_min": 0.0,
    "CI_at_0": -53.12869975060967
   },
   "waw3_HIC|True|CI_us_mix|EU 65%": {
-   "x_star": 0.3232094930645375,
+   "x_star": 0.3231553644308087,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": -53.12869975060967
   },
   "waw3_HIC|True|CI_us_mix|EU 70%": {
-   "x_star": 0.294430728523712,
+   "x_star": 0.2942857578186088,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": -53.12869975060967
   },
   "waw3_HIC|True|corsia_actual_landfill|CORSIA 10%": {
-   "x_star": 0.2365912333088728,
+   "x_star": 0.2363995283864261,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": 40.39431808206638
   },
   "waw3_HIC|True|corsia_actual_landfill|50%": {
-   "x_star": 0.0178443357688152,
+   "x_star": 0.0176110965553784,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": 40.39431808206638
   },
   "waw3_HIC|True|corsia_default_landfill|CORSIA 10%": {
-   "x_star": 0.0817653345168377,
+   "x_star": 0.0815899510471157,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": 57.69840710456859
@@ -1178,7 +1178,7 @@
    "CI_at_0": 57.69840710456859
   },
   "waw3_HIC|True|corsia_actual_none|CORSIA 10%": {
-   "x_star": 0.1026509773231601,
+   "x_star": 0.1025719731537956,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": 66.4537406759515
@@ -1202,25 +1202,25 @@
    "CI_at_0": 83.7578296984537
   },
   "waw3_HIC|True|corsia_actual_biocredit_landfill|CORSIA 10%": {
-   "x_star": 0.351609874263197,
+   "x_star": 0.3515848742630157,
    "status": "chlorine",
    "x_min": 0.0,
    "CI_at_0": 0.0
   },
   "waw3_HIC|True|corsia_actual_biocredit_landfill|50%": {
-   "x_star": 0.1786456682409347,
+   "x_star": 0.1785259531972019,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": 0.0
   },
   "waw3_HIC|True|corsia_actual_biocredit_none|CORSIA 10%": {
-   "x_star": 0.3114155208181434,
+   "x_star": 0.3112165587449546,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": 13.2780621613914
   },
   "waw3_HIC|True|corsia_actual_biocredit_none|50%": {
-   "x_star": 0.1063394193144518,
+   "x_star": 0.1061343128645385,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": 13.2780621613914
@@ -1250,19 +1250,19 @@
    "CI_at_0": 109.22799198431709
   },
   "waw3_UMIC|False|CI_landfill|CORSIA 10%": {
-   "x_star": 0.1284452163054524,
+   "x_star": 0.128308922634398,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": 28.407066046844648
   },
   "waw3_UMIC|False|CI_landfill|50%": {
-   "x_star": 0.0329484180898531,
+   "x_star": 0.0326419307973437,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": 28.407066046844648
   },
   "waw3_UMIC|False|CI_landfill|EU 65%": {
-   "x_star": 0.0089478399071342,
+   "x_star": 0.0086035283868859,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": 28.407066046844648
@@ -1274,21 +1274,21 @@
    "CI_at_0": 28.407066046844648
   },
   "waw3_UMIC|False|CI_incineration|CORSIA 10%": {
-   "x_star": 0.3213986948357987,
+   "x_star": 0.321358461198539,
    "status": "chlorine",
    "x_min": 0.0,
    "CI_at_0": 33.503493882627644
   },
   "waw3_UMIC|False|CI_incineration|50%": {
-   "x_star": 0.3213986948357987,
+   "x_star": 0.321358461198539,
    "status": "chlorine",
    "x_min": 0.0,
    "CI_at_0": 33.503493882627644
   },
   "waw3_UMIC|False|CI_incineration|EU 65%": {
-   "x_star": 0.3213986948357987,
+   "x_star": 0.321358461198539,
    "status": "min",
-   "x_min": 0.1947758596064364,
+   "x_min": 0.1946011808558685,
    "CI_at_0": 33.503493882627644
   },
   "waw3_UMIC|False|CI_incineration|EU 70%": {
@@ -1298,19 +1298,19 @@
    "CI_at_0": 33.503493882627644
   },
   "waw3_UMIC|False|CI_us_mix|CORSIA 10%": {
-   "x_star": 0.1628593574187531,
+   "x_star": 0.1625788900871658,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": 29.38017039089382
   },
   "waw3_UMIC|False|CI_us_mix|50%": {
-   "x_star": 0.0379677829088264,
+   "x_star": 0.0376040216252719,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": 29.38017039089382
   },
   "waw3_UMIC|False|CI_us_mix|EU 65%": {
-   "x_star": 0.0084974174408105,
+   "x_star": 0.0081613013091032,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": 29.38017039089382
@@ -1322,7 +1322,7 @@
    "CI_at_0": 29.38017039089382
   },
   "waw3_UMIC|False|corsia_actual_landfill|CORSIA 10%": {
-   "x_star": 0.050657518292004,
+   "x_star": 0.0506233311989758,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": 60.6955624449999
@@ -1334,13 +1334,13 @@
    "CI_at_0": 60.6955624449999
   },
   "waw3_UMIC|False|corsia_default_landfill|CORSIA 10%": {
-   "x_star": 0.1385358141353834,
+   "x_star": 0.1382812623832784,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": 32.57999407773418
   },
   "waw3_UMIC|False|corsia_default_landfill|50%": {
-   "x_star": 0.0284896149680299,
+   "x_star": 0.0283431566384775,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": 32.57999407773418
@@ -1370,7 +1370,7 @@
    "CI_at_0": 85.58391916013453
   },
   "waw3_UMIC|False|corsia_actual_biocredit_landfill|CORSIA 10%": {
-   "x_star": 0.050657518292004,
+   "x_star": 0.0506233311989758,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": 60.6955624449999
@@ -1394,127 +1394,127 @@
    "CI_at_0": 113.69948752740024
   },
   "waw3_UMIC|True|CI_none|CORSIA 10%": {
-   "x_star": 0.3213986948357987,
+   "x_star": 0.321358461198539,
    "status": "chlorine",
    "x_min": 0.0,
    "CI_at_0": 3.820628245765679
   },
   "waw3_UMIC|True|CI_none|50%": {
-   "x_star": 0.1364973282029513,
+   "x_star": 0.136212532970903,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": 3.820628245765679
   },
   "waw3_UMIC|True|CI_none|EU 65%": {
-   "x_star": 0.0888337074920496,
+   "x_star": 0.0885125823505898,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": 3.820628245765679
   },
   "waw3_UMIC|True|CI_none|EU 70%": {
-   "x_star": 0.0717092373032202,
+   "x_star": 0.0715403341738228,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": 3.820628245765679
   },
   "waw3_UMIC|True|CI_landfill|CORSIA 10%": {
-   "x_star": 0.3213986948357987,
+   "x_star": 0.321358461198539,
    "status": "chlorine",
    "x_min": 0.0,
    "CI_at_0": -77.00029769170675
   },
   "waw3_UMIC|True|CI_landfill|50%": {
-   "x_star": 0.3213986948357987,
+   "x_star": 0.321358461198539,
    "status": "chlorine",
    "x_min": 0.0,
    "CI_at_0": -77.00029769170675
   },
   "waw3_UMIC|True|CI_landfill|EU 65%": {
-   "x_star": 0.2732879490612534,
+   "x_star": 0.2732262935623405,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": -77.00029769170675
   },
   "waw3_UMIC|True|CI_landfill|EU 70%": {
-   "x_star": 0.2541207568833836,
+   "x_star": 0.2539923442914334,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": -77.00029769170675
   },
   "waw3_UMIC|True|CI_incineration|CORSIA 10%": {
-   "x_star": 0.3213986948357987,
+   "x_star": 0.321358461198539,
    "status": "chlorine",
    "x_min": 0.0,
    "CI_at_0": -71.90386985592374
   },
   "waw3_UMIC|True|CI_incineration|50%": {
-   "x_star": 0.3213986948357987,
+   "x_star": 0.321358461198539,
    "status": "chlorine",
    "x_min": 0.0,
    "CI_at_0": -71.90386985592374
   },
   "waw3_UMIC|True|CI_incineration|EU 65%": {
-   "x_star": 0.3213986948357987,
+   "x_star": 0.321358461198539,
    "status": "chlorine",
    "x_min": 0.0,
    "CI_at_0": -71.90386985592374
   },
   "waw3_UMIC|True|CI_incineration|EU 70%": {
-   "x_star": 0.3213986948357987,
+   "x_star": 0.321358461198539,
    "status": "chlorine",
    "x_min": 0.0,
    "CI_at_0": -71.90386985592374
   },
   "waw3_UMIC|True|CI_us_mix|CORSIA 10%": {
-   "x_star": 0.3213986948357987,
+   "x_star": 0.321358461198539,
    "status": "chlorine",
    "x_min": 0.0,
    "CI_at_0": -76.02719334765757
   },
   "waw3_UMIC|True|CI_us_mix|50%": {
-   "x_star": 0.3213986948357987,
+   "x_star": 0.321358461198539,
    "status": "chlorine",
    "x_min": 0.0,
    "CI_at_0": -76.02719334765757
   },
   "waw3_UMIC|True|CI_us_mix|EU 65%": {
-   "x_star": 0.3213986948357987,
+   "x_star": 0.321358461198539,
    "status": "chlorine",
    "x_min": 0.0,
    "CI_at_0": -76.02719334765757
   },
   "waw3_UMIC|True|CI_us_mix|EU 70%": {
-   "x_star": 0.3213986948357987,
+   "x_star": 0.321358461198539,
    "status": "chlorine",
    "x_min": 0.0,
    "CI_at_0": -76.02719334765757
   },
   "waw3_UMIC|True|corsia_actual_landfill|CORSIA 10%": {
-   "x_star": 0.3049207019594822,
+   "x_star": 0.3047913302544545,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": 13.546878905195832
   },
   "waw3_UMIC|True|corsia_actual_landfill|50%": {
-   "x_star": 0.1027090674693775,
+   "x_star": 0.1025999874781362,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": 13.546878905195832
   },
   "waw3_UMIC|True|corsia_default_landfill|CORSIA 10%": {
-   "x_star": 0.142656765908258,
+   "x_star": 0.1424402748022121,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": 30.469712311513625
   },
   "waw3_UMIC|True|corsia_default_landfill|50%": {
-   "x_star": 0.0331627126531378,
+   "x_star": 0.0328904600071774,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": 30.469712311513625
   },
   "waw3_UMIC|True|corsia_actual_none|CORSIA 10%": {
-   "x_star": 0.0781856093579285,
+   "x_star": 0.0780724934026195,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": 68.66108575381674
@@ -1538,13 +1538,13 @@
    "CI_at_0": 85.58391916013453
   },
   "waw3_UMIC|True|corsia_actual_biocredit_landfill|CORSIA 10%": {
-   "x_star": 0.3213986948357987,
+   "x_star": 0.321358461198539,
    "status": "chlorine",
    "x_min": 0.0,
    "CI_at_0": 0.0
   },
   "waw3_UMIC|True|corsia_actual_biocredit_landfill|50%": {
-   "x_star": 0.2170086755996643,
+   "x_star": 0.2167754167458283,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": 0.0
@@ -1556,7 +1556,7 @@
    "CI_at_0": 16.556201059153253
   },
   "waw3_UMIC|True|corsia_actual_biocredit_none|50%": {
-   "x_star": 0.0859608106050888,
+   "x_star": 0.0856385664536201,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": 16.556201059153253
@@ -1586,37 +1586,37 @@
    "CI_at_0": 106.80976221640536
   },
   "waw3_LMIC|False|CI_landfill|CORSIA 10%": {
-   "x_star": 0.1613040284302457,
+   "x_star": 0.161003547751541,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": 4.920174271363575
   },
   "waw3_LMIC|False|CI_landfill|50%": {
-   "x_star": 0.069488465940117,
+   "x_star": 0.0692151600027425,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": 4.920174271363575
   },
   "waw3_LMIC|False|CI_landfill|EU 65%": {
-   "x_star": 0.0463689517814307,
+   "x_star": 0.0461570311001573,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": 4.920174271363575
   },
   "waw3_LMIC|False|CI_landfill|EU 70%": {
-   "x_star": 0.0379581513824479,
+   "x_star": 0.03754129609858,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": 4.920174271363575
   },
   "waw3_LMIC|False|CI_incineration|CORSIA 10%": {
-   "x_star": 0.3344876761185116,
+   "x_star": 0.3344048966362402,
    "status": "chlorine",
    "x_min": 0.0,
    "CI_at_0": 34.32483942945581
   },
   "waw3_LMIC|False|CI_incineration|50%": {
-   "x_star": 0.3344876761185116,
+   "x_star": 0.3344048966362402,
    "status": "chlorine",
    "x_min": 0.0,
    "CI_at_0": 34.32483942945581
@@ -1624,7 +1624,7 @@
   "waw3_LMIC|False|CI_incineration|EU 65%": {
    "x_star": 0.0,
    "status": "none",
-   "x_min": 0.3393304578685014,
+   "x_min": 0.3391079182232588,
    "CI_at_0": 34.32483942945581
   },
   "waw3_LMIC|False|CI_incineration|EU 70%": {
@@ -1634,49 +1634,49 @@
    "CI_at_0": 34.32483942945581
   },
   "waw3_LMIC|False|CI_us_mix|CORSIA 10%": {
-   "x_star": 0.1929519363812214,
+   "x_star": 0.1927095398476849,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": 10.534657262714504
   },
   "waw3_LMIC|False|CI_us_mix|50%": {
-   "x_star": 0.0730434215620235,
+   "x_star": 0.0729277134887708,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": 10.534657262714504
   },
   "waw3_LMIC|False|CI_us_mix|EU 65%": {
-   "x_star": 0.0449951734438112,
+   "x_star": 0.0447228619417661,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": 10.534657262714504
   },
   "waw3_LMIC|False|CI_us_mix|EU 70%": {
-   "x_star": 0.0347617590052094,
+   "x_star": 0.0343781213255962,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": 10.534657262714504
   },
   "waw3_LMIC|False|corsia_actual_landfill|CORSIA 10%": {
-   "x_star": 0.0866634886116049,
+   "x_star": 0.0863092176125262,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": 41.44104744776908
   },
   "waw3_LMIC|False|corsia_actual_landfill|50%": {
-   "x_star": 0.0058086680481611,
+   "x_star": 0.0054889092088156,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": 41.44104744776908
   },
   "waw3_LMIC|False|corsia_default_landfill|CORSIA 10%": {
-   "x_star": 0.1713541636455942,
+   "x_star": 0.171214111856131,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": 11.44891236476083
   },
   "waw3_LMIC|False|corsia_default_landfill|50%": {
-   "x_star": 0.0674889469215695,
+   "x_star": 0.0671966559834076,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": 11.44891236476083
@@ -1706,13 +1706,13 @@
    "CI_at_0": 81.0580648913092
   },
   "waw3_LMIC|False|corsia_actual_biocredit_landfill|CORSIA 10%": {
-   "x_star": 0.0866634886116049,
+   "x_star": 0.0863092176125262,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": 41.44104744776908
   },
   "waw3_LMIC|False|corsia_actual_biocredit_landfill|50%": {
-   "x_star": 0.0058086680481611,
+   "x_star": 0.0054889092088156,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": 41.44104744776908
@@ -1730,127 +1730,127 @@
    "CI_at_0": 111.05019997431744
   },
   "waw3_LMIC|True|CI_none|CORSIA 10%": {
-   "x_star": 0.3344876761185116,
+   "x_star": 0.3344048966362402,
    "status": "chlorine",
    "x_min": 0.0,
    "CI_at_0": -2.8872528700211366
   },
   "waw3_LMIC|True|CI_none|50%": {
-   "x_star": 0.1415362492366526,
+   "x_star": 0.1412407673718299,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": -2.8872528700211366
   },
   "waw3_LMIC|True|CI_none|EU 65%": {
-   "x_star": 0.0968160029302582,
+   "x_star": 0.0966386838187803,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": -2.8872528700211366
   },
   "waw3_LMIC|True|CI_none|EU 70%": {
-   "x_star": 0.0811631494315137,
+   "x_star": 0.0808884589166875,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": -2.8872528700211366
   },
   "waw3_LMIC|True|CI_landfill|CORSIA 10%": {
-   "x_star": 0.3344876761185116,
+   "x_star": 0.3344048966362402,
    "status": "chlorine",
    "x_min": 0.0,
    "CI_at_0": -104.77684081506294
   },
   "waw3_LMIC|True|CI_landfill|50%": {
-   "x_star": 0.3344876761185116,
+   "x_star": 0.3344048966362402,
    "status": "chlorine",
    "x_min": 0.0,
    "CI_at_0": -104.77684081506294
   },
   "waw3_LMIC|True|CI_landfill|EU 65%": {
-   "x_star": 0.2968485865607196,
+   "x_star": 0.2967372465412856,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": -104.77684081506294
   },
   "waw3_LMIC|True|CI_landfill|EU 70%": {
-   "x_star": 0.2783869982644015,
+   "x_star": 0.2782726850642649,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": -104.77684081506294
   },
   "waw3_LMIC|True|CI_incineration|CORSIA 10%": {
-   "x_star": 0.3344876761185116,
+   "x_star": 0.3344048966362402,
    "status": "chlorine",
    "x_min": 0.0,
    "CI_at_0": -75.37217565697071
   },
   "waw3_LMIC|True|CI_incineration|50%": {
-   "x_star": 0.3344876761185116,
+   "x_star": 0.3344048966362402,
    "status": "chlorine",
    "x_min": 0.0,
    "CI_at_0": -75.37217565697071
   },
   "waw3_LMIC|True|CI_incineration|EU 65%": {
-   "x_star": 0.3344876761185116,
+   "x_star": 0.3344048966362402,
    "status": "chlorine",
    "x_min": 0.0,
    "CI_at_0": -75.37217565697071
   },
   "waw3_LMIC|True|CI_incineration|EU 70%": {
-   "x_star": 0.3344876761185116,
+   "x_star": 0.3344048966362402,
    "status": "chlorine",
    "x_min": 0.0,
    "CI_at_0": -75.37217565697071
   },
   "waw3_LMIC|True|CI_us_mix|CORSIA 10%": {
-   "x_star": 0.3344876761185116,
+   "x_star": 0.3344048966362402,
    "status": "chlorine",
    "x_min": 0.0,
    "CI_at_0": -99.162357823712
   },
   "waw3_LMIC|True|CI_us_mix|50%": {
-   "x_star": 0.3344876761185116,
+   "x_star": 0.3344048966362402,
    "status": "chlorine",
    "x_min": 0.0,
    "CI_at_0": -99.162357823712
   },
   "waw3_LMIC|True|CI_us_mix|EU 65%": {
-   "x_star": 0.3344876761185116,
+   "x_star": 0.3344048966362402,
    "status": "chlorine",
    "x_min": 0.0,
    "CI_at_0": -99.162357823712
   },
   "waw3_LMIC|True|CI_us_mix|EU 70%": {
-   "x_star": 0.3344876761185116,
+   "x_star": 0.3344048966362402,
    "status": "chlorine",
    "x_min": 0.0,
    "CI_at_0": -99.162357823712
   },
   "waw3_LMIC|True|corsia_actual_landfill|CORSIA 10%": {
-   "x_star": 0.3344876761185116,
+   "x_star": 0.3344048966362402,
    "status": "chlorine",
    "x_min": 0.0,
    "CI_at_0": 0.0
   },
   "waw3_LMIC|True|corsia_actual_landfill|50%": {
-   "x_star": 0.1424077469642019,
+   "x_star": 0.1421411697814843,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": 0.0
   },
   "waw3_LMIC|True|corsia_default_landfill|CORSIA 10%": {
-   "x_star": 0.1756130403551264,
+   "x_star": 0.1755880073603752,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": 8.531580951814021
   },
   "waw3_LMIC|True|corsia_default_landfill|50%": {
-   "x_star": 0.0720565743423754,
+   "x_star": 0.0719082411520389,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": 8.531580951814021
   },
   "waw3_LMIC|True|corsia_actual_none|CORSIA 10%": {
-   "x_star": 0.0849191228351515,
+   "x_star": 0.0846507283256798,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": 66.42507031037032
@@ -1874,25 +1874,25 @@
    "CI_at_0": 81.0580648913092
   },
   "waw3_LMIC|True|corsia_actual_biocredit_landfill|CORSIA 10%": {
-   "x_star": 0.3344876761185116,
+   "x_star": 0.3344048966362402,
    "status": "chlorine",
    "x_min": 0.0,
    "CI_at_0": 0.0
   },
   "waw3_LMIC|True|corsia_actual_biocredit_landfill|50%": {
-   "x_star": 0.2426527961296546,
+   "x_star": 0.2424177361811099,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": 0.0
   },
   "waw3_LMIC|True|corsia_actual_biocredit_none|CORSIA 10%": {
-   "x_star": 0.274461926153442,
+   "x_star": 0.2744369261533048,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": 8.75865285838842
   },
   "waw3_LMIC|True|corsia_actual_biocredit_none|50%": {
-   "x_star": 0.0963862614383398,
+   "x_star": 0.0961840211863915,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": 8.75865285838842
@@ -1922,37 +1922,37 @@
    "CI_at_0": 106.88588455615944
   },
   "waw3_LIC|False|CI_landfill|CORSIA 10%": {
-   "x_star": 0.1920364490937559,
+   "x_star": 0.1917214128687987,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": -43.99072323265453
   },
   "waw3_LIC|False|CI_landfill|50%": {
-   "x_star": 0.111018430728997,
+   "x_star": 0.1105627638530445,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": -43.99072323265453
   },
   "waw3_LIC|False|CI_landfill|EU 65%": {
-   "x_star": 0.0908984857998458,
+   "x_star": 0.0904409914032499,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": -43.99072323265453
   },
   "waw3_LIC|False|CI_landfill|EU 70%": {
-   "x_star": 0.0833705285095062,
+   "x_star": 0.082952047853343,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": -43.99072323265453
   },
   "waw3_LIC|False|CI_incineration|CORSIA 10%": {
-   "x_star": 0.3901905698849665,
+   "x_star": 0.3901048919361345,
    "status": "chlorine",
    "x_min": 0.0,
    "CI_at_0": 37.77592065668928
   },
   "waw3_LIC|False|CI_incineration|50%": {
-   "x_star": 0.3901905698849665,
+   "x_star": 0.3901048919361345,
    "status": "chlorine",
    "x_min": 0.0,
    "CI_at_0": 37.77592065668928
@@ -1960,7 +1960,7 @@
   "waw3_LIC|False|CI_incineration|EU 65%": {
    "x_star": 0.0,
    "status": "none",
-   "x_min": 0.5641950363075606,
+   "x_min": 0.5640037756019162,
    "CI_at_0": 37.77592065668928
   },
   "waw3_LIC|False|CI_incineration|EU 70%": {
@@ -1970,49 +1970,49 @@
    "CI_at_0": 37.77592065668928
   },
   "waw3_LIC|False|CI_us_mix|CORSIA 10%": {
-   "x_star": 0.2183472071787938,
+   "x_star": 0.2180708865841353,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": -28.37832197222965
   },
   "waw3_LIC|False|CI_us_mix|50%": {
-   "x_star": 0.112532801048395,
+   "x_star": 0.1120796269831506,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": -28.37832197222965
   },
   "waw3_LIC|False|CI_us_mix|EU 65%": {
-   "x_star": 0.0880148887207363,
+   "x_star": 0.0875261908804638,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": -28.37832197222965
   },
   "waw3_LIC|False|CI_us_mix|EU 70%": {
-   "x_star": 0.0787906583434229,
+   "x_star": 0.0785489887801689,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": -28.37832197222965
   },
   "waw3_LIC|False|corsia_actual_landfill|CORSIA 10%": {
-   "x_star": 0.1240176373203149,
+   "x_star": 0.1239439483041787,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": 1.0969602046632616
   },
   "waw3_LIC|False|corsia_actual_landfill|50%": {
-   "x_star": 0.0545199777721376,
+   "x_star": 0.0542041028350145,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": 1.0969602046632616
   },
   "waw3_LIC|False|corsia_default_landfill|CORSIA 10%": {
-   "x_star": 0.2096718177983845,
+   "x_star": 0.2093776403586583,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": 0.0
   },
   "waw3_LIC|False|corsia_default_landfill|50%": {
-   "x_star": 0.1179700855101406,
+   "x_star": 0.1176336657212251,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": 0.0
@@ -2030,7 +2030,7 @@
    "CI_at_0": 109.9459115112338
   },
   "waw3_LIC|False|corsia_default_none|CORSIA 10%": {
-   "x_star": 0.0229437947560949,
+   "x_star": 0.0228150987604174,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": 71.74676219920799
@@ -2042,13 +2042,13 @@
    "CI_at_0": 71.74676219920799
   },
   "waw3_LIC|False|corsia_actual_biocredit_landfill|CORSIA 10%": {
-   "x_star": 0.1240176373203149,
+   "x_star": 0.1239439483041787,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": 1.0969602046632616
   },
   "waw3_LIC|False|corsia_actual_biocredit_landfill|50%": {
-   "x_star": 0.0545199777721376,
+   "x_star": 0.0542041028350145,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": 1.0969602046632616
@@ -2066,127 +2066,127 @@
    "CI_at_0": 109.9459115112338
   },
   "waw3_LIC|True|CI_none|CORSIA 10%": {
-   "x_star": 0.3404597118776468,
+   "x_star": 0.3402008234153267,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": -21.41870386310271
   },
   "waw3_LIC|True|CI_none|50%": {
-   "x_star": 0.1460495248714742,
+   "x_star": 0.145819423683476,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": -21.41870386310271
   },
   "waw3_LIC|True|CI_none|EU 65%": {
-   "x_star": 0.1086184993415853,
+   "x_star": 0.108223662441291,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": -21.41870386310271
   },
   "waw3_LIC|True|CI_none|EU 70%": {
-   "x_star": 0.0953267860470996,
+   "x_star": 0.0950222257833285,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": -21.41870386310271
   },
   "waw3_LIC|True|CI_landfill|CORSIA 10%": {
-   "x_star": 0.3901905698849665,
+   "x_star": 0.3901048919361345,
    "status": "chlorine",
    "x_min": 0.0,
    "CI_at_0": -172.29531165191668
   },
   "waw3_LIC|True|CI_landfill|50%": {
-   "x_star": 0.3662093297350547,
+   "x_star": 0.3659694594596782,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": -172.29531165191668
   },
   "waw3_LIC|True|CI_landfill|EU 65%": {
-   "x_star": 0.3196463086317743,
+   "x_star": 0.3194517778620188,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": -172.29531165191668
   },
   "waw3_LIC|True|CI_landfill|EU 70%": {
-   "x_star": 0.3026980477227022,
+   "x_star": 0.3025906994639952,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": -172.29531165191668
   },
   "waw3_LIC|True|CI_incineration|CORSIA 10%": {
-   "x_star": 0.3901905698849665,
+   "x_star": 0.3901048919361345,
    "status": "chlorine",
    "x_min": 0.0,
    "CI_at_0": -90.5286677625729
   },
   "waw3_LIC|True|CI_incineration|50%": {
-   "x_star": 0.3901905698849665,
+   "x_star": 0.3901048919361345,
    "status": "chlorine",
    "x_min": 0.0,
    "CI_at_0": -90.5286677625729
   },
   "waw3_LIC|True|CI_incineration|EU 65%": {
-   "x_star": 0.3901905698849665,
+   "x_star": 0.3901048919361345,
    "status": "chlorine",
    "x_min": 0.0,
    "CI_at_0": -90.5286677625729
   },
   "waw3_LIC|True|CI_incineration|EU 70%": {
-   "x_star": 0.3901905698849665,
+   "x_star": 0.3901048919361345,
    "status": "chlorine",
    "x_min": 0.0,
    "CI_at_0": -90.5286677625729
   },
   "waw3_LIC|True|CI_us_mix|CORSIA 10%": {
-   "x_star": 0.3901905698849665,
+   "x_star": 0.3901048919361345,
    "status": "chlorine",
    "x_min": 0.0,
    "CI_at_0": -156.68291039149182
   },
   "waw3_LIC|True|CI_us_mix|50%": {
-   "x_star": 0.3901905698849665,
+   "x_star": 0.3901048919361345,
    "status": "chlorine",
    "x_min": 0.0,
    "CI_at_0": -156.68291039149182
   },
   "waw3_LIC|True|CI_us_mix|EU 65%": {
-   "x_star": 0.3855669766541899,
+   "x_star": 0.3853269815153877,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": -156.68291039149182
   },
   "waw3_LIC|True|CI_us_mix|EU 70%": {
-   "x_star": 0.3611762649519459,
+   "x_star": 0.3609231996318188,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": -156.68291039149182
   },
   "waw3_LIC|True|corsia_actual_landfill|CORSIA 10%": {
-   "x_star": 0.3620031763843649,
+   "x_star": 0.361755741226399,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": 0.0
   },
   "waw3_LIC|True|corsia_actual_landfill|50%": {
-   "x_star": 0.1879780170628635,
+   "x_star": 0.1876128561111222,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": 0.0
   },
   "waw3_LIC|True|corsia_default_landfill|CORSIA 10%": {
-   "x_star": 0.2142778443287217,
+   "x_star": 0.2139611189183844,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": 0.0
   },
   "waw3_LIC|True|corsia_default_landfill|50%": {
-   "x_star": 0.1226500382189019,
+   "x_star": 0.1225038654506551,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": 0.0
   },
   "waw3_LIC|True|corsia_actual_none|CORSIA 10%": {
-   "x_star": 0.085882145314164,
+   "x_star": 0.0855325916726295,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": 63.155538669322446
@@ -2198,7 +2198,7 @@
    "CI_at_0": 63.155538669322446
   },
   "waw3_LIC|True|corsia_default_none|CORSIA 10%": {
-   "x_star": 0.0229437947560949,
+   "x_star": 0.0228150987604174,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": 71.74676219920799
@@ -2210,25 +2210,25 @@
    "CI_at_0": 71.74676219920799
   },
   "waw3_LIC|True|corsia_actual_biocredit_landfill|CORSIA 10%": {
-   "x_star": 0.3901905698849665,
+   "x_star": 0.3901048919361345,
    "status": "chlorine",
    "x_min": 0.0,
    "CI_at_0": 0.0
   },
   "waw3_LIC|True|corsia_actual_biocredit_landfill|50%": {
-   "x_star": 0.2700485187348791,
+   "x_star": 0.2698371957837555,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": 0.0
   },
   "waw3_LIC|True|corsia_actual_biocredit_none|CORSIA 10%": {
-   "x_star": 0.2663990069434577,
+   "x_star": 0.2661043424279821,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": 0.0
   },
   "waw3_LIC|True|corsia_actual_biocredit_none|50%": {
-   "x_star": 0.1125283479145234,
+   "x_star": 0.1120500320209024,
    "status": "cross",
    "x_min": 0.0,
    "CI_at_0": 0.0
@@ -2241,7 +2241,7 @@
    "ccs": false,
    "method": "CI_incineration",
    "target": "EU 65%",
-   "x_min": 0.0032823383642807,
+   "x_min": 0.003087928486551,
    "x_star": 0.9
   },
   {
@@ -2250,7 +2250,7 @@
    "ccs": false,
    "method": "CI_incineration",
    "target": "EU 65%",
-   "x_min": 0.0032823383642807,
+   "x_min": 0.003087928486551,
    "x_star": 0.9
   },
   {
@@ -2259,8 +2259,8 @@
    "ccs": false,
    "method": "CI_incineration",
    "target": "EU 65%",
-   "x_min": 0.0126617914796938,
-   "x_star": 0.351609874263197
+   "x_min": 0.0122943445650707,
+   "x_star": 0.3515848742630157
   },
   {
    "archetype": "waw3_LIC",
@@ -2268,7 +2268,7 @@
    "ccs": false,
    "method": "CI_incineration",
    "target": "EU 65%",
-   "x_min": 0.2270282145505966,
+   "x_min": 0.2269218590752435,
    "x_star": 0.9
   },
   {
@@ -2277,7 +2277,7 @@
    "ccs": false,
    "method": "CI_incineration",
    "target": "EU 65%",
-   "x_min": 0.2270282145505966,
+   "x_min": 0.2269218590752435,
    "x_star": 0.9
   },
   {
@@ -2286,7 +2286,7 @@
    "ccs": false,
    "method": "CI_incineration",
    "target": "EU 65%",
-   "x_min": 0.1043409339885736,
+   "x_min": 0.1041126342150093,
    "x_star": 0.9
   },
   {
@@ -2295,7 +2295,7 @@
    "ccs": false,
    "method": "CI_incineration",
    "target": "EU 65%",
-   "x_min": 0.1043409339885736,
+   "x_min": 0.1041126342150093,
    "x_star": 0.9
   },
   {
@@ -2304,7 +2304,7 @@
    "ccs": false,
    "method": "CI_incineration",
    "target": "EU 65%",
-   "x_min": 0.0518214530398943,
+   "x_min": 0.051711442746811,
    "x_star": 0.9
   },
   {
@@ -2313,7 +2313,7 @@
    "ccs": false,
    "method": "CI_incineration",
    "target": "EU 65%",
-   "x_min": 0.0518214530398943,
+   "x_min": 0.051711442746811,
    "x_star": 0.9
   },
   {
@@ -2322,8 +2322,8 @@
    "ccs": false,
    "method": "CI_incineration",
    "target": "EU 65%",
-   "x_min": 0.1947758596064364,
-   "x_star": 0.3213986948357987
+   "x_min": 0.1946011808558685,
+   "x_star": 0.321358461198539
   }
  ],
  "no_capture_positive_xstar": [
@@ -2332,7 +2332,7 @@
    "plastic": "PE",
    "method": "CI_landfill",
    "target": "CORSIA 10%",
-   "x_star": 0.0035590780131142,
+   "x_star": 0.00340558153262,
    "status": "cross"
   },
   {
@@ -2340,7 +2340,7 @@
    "plastic": "PE",
    "method": "CI_us_mix",
    "target": "CORSIA 10%",
-   "x_star": 0.0490866697796941,
+   "x_star": 0.0490424686138335,
    "status": "cross"
   },
   {
@@ -2348,7 +2348,7 @@
    "plastic": "PET",
    "method": "CI_landfill",
    "target": "CORSIA 10%",
-   "x_star": 0.0033279155057863,
+   "x_star": 0.0032921681316398,
    "status": "cross"
   },
   {
@@ -2356,7 +2356,7 @@
    "plastic": "PET",
    "method": "CI_us_mix",
    "target": "CORSIA 10%",
-   "x_star": 0.0440074501383027,
+   "x_star": 0.0439511783477182,
    "status": "cross"
   },
   {
@@ -2364,7 +2364,7 @@
    "plastic": "PP",
    "method": "CI_landfill",
    "target": "CORSIA 10%",
-   "x_star": 0.0035590780131142,
+   "x_star": 0.00340558153262,
    "status": "cross"
   },
   {
@@ -2372,7 +2372,7 @@
    "plastic": "PP",
    "method": "CI_us_mix",
    "target": "CORSIA 10%",
-   "x_star": 0.0490866697796941,
+   "x_star": 0.0490424686138335,
    "status": "cross"
   },
   {
@@ -2380,7 +2380,7 @@
    "plastic": "PS",
    "method": "CI_landfill",
    "target": "CORSIA 10%",
-   "x_star": 0.002708559941584,
+   "x_star": 0.0026054922072638,
    "status": "cross"
   },
   {
@@ -2388,7 +2388,7 @@
    "plastic": "PS",
    "method": "CI_us_mix",
    "target": "CORSIA 10%",
-   "x_star": 0.036441111793387,
+   "x_star": 0.0361873680468504,
    "status": "cross"
   },
   {
@@ -2396,7 +2396,7 @@
    "plastic": "PVC",
    "method": "CI_landfill",
    "target": "CORSIA 10%",
-   "x_star": 0.0037676221074163,
+   "x_star": 0.0037343652175868,
    "status": "chlorine"
   },
   {
@@ -2404,7 +2404,7 @@
    "plastic": "PVC",
    "method": "CI_us_mix",
    "target": "CORSIA 10%",
-   "x_star": 0.0037676221074163,
+   "x_star": 0.0037343652175868,
    "status": "chlorine"
   },
   {
@@ -2412,7 +2412,7 @@
    "plastic": "us_residual_2018",
    "method": "CI_landfill",
    "target": "CORSIA 10%",
-   "x_star": 0.0037694823387664,
+   "x_star": 0.0036527637332842,
    "status": "cross"
   },
   {
@@ -2420,7 +2420,7 @@
    "plastic": "us_residual_2018",
    "method": "CI_us_mix",
    "target": "CORSIA 10%",
-   "x_star": 0.0513737645008773,
+   "x_star": 0.0513296303988374,
    "status": "cross"
   },
   {
@@ -2428,7 +2428,7 @@
    "plastic": "PE",
    "method": "CI_landfill",
    "target": "CORSIA 10%",
-   "x_star": 0.0603283014634837,
+   "x_star": 0.0599763735047713,
    "status": "cross"
   },
   {
@@ -2436,7 +2436,7 @@
    "plastic": "PE",
    "method": "CI_us_mix",
    "target": "CORSIA 10%",
-   "x_star": 0.0974786347374525,
+   "x_star": 0.0973442014358792,
    "status": "cross"
   },
   {
@@ -2444,7 +2444,7 @@
    "plastic": "PET",
    "method": "CI_landfill",
    "target": "CORSIA 10%",
-   "x_star": 0.05812682737443,
+   "x_star": 0.0580126476904252,
    "status": "cross"
   },
   {
@@ -2452,7 +2452,7 @@
    "plastic": "PET",
    "method": "CI_us_mix",
    "target": "CORSIA 10%",
-   "x_star": 0.087803544568289,
+   "x_star": 0.0876749836152296,
    "status": "cross"
   },
   {
@@ -2460,7 +2460,7 @@
    "plastic": "PP",
    "method": "CI_landfill",
    "target": "CORSIA 10%",
-   "x_star": 0.0603283014634837,
+   "x_star": 0.0599763735047713,
    "status": "cross"
   },
   {
@@ -2468,7 +2468,7 @@
    "plastic": "PP",
    "method": "CI_us_mix",
    "target": "CORSIA 10%",
-   "x_star": 0.0974786347374525,
+   "x_star": 0.0973442014358792,
    "status": "cross"
   },
   {
@@ -2476,7 +2476,7 @@
    "plastic": "PS",
    "method": "CI_landfill",
    "target": "CORSIA 10%",
-   "x_star": 0.0466748129760095,
+   "x_star": 0.0465163940709813,
    "status": "cross"
   },
   {
@@ -2484,7 +2484,7 @@
    "plastic": "PS",
    "method": "CI_us_mix",
    "target": "CORSIA 10%",
-   "x_star": 0.0729163664314656,
+   "x_star": 0.0728114542005267,
    "status": "cross"
   },
   {
@@ -2492,7 +2492,7 @@
    "plastic": "PVC",
    "method": "CI_landfill",
    "target": "CORSIA 10%",
-   "x_star": 0.0047314886014143,
+   "x_star": 0.004688134396777,
    "status": "chlorine"
   },
   {
@@ -2500,7 +2500,7 @@
    "plastic": "PVC",
    "method": "CI_us_mix",
    "target": "CORSIA 10%",
-   "x_star": 0.0047314886014143,
+   "x_star": 0.004688134396777,
    "status": "chlorine"
   },
   {
@@ -2508,7 +2508,7 @@
    "plastic": "us_residual_2018",
    "method": "CI_landfill",
    "target": "CORSIA 10%",
-   "x_star": 0.0643252575127183,
+   "x_star": 0.064034288130956,
    "status": "cross"
   },
   {
@@ -2516,7 +2516,7 @@
    "plastic": "us_residual_2018",
    "method": "CI_us_mix",
    "target": "CORSIA 10%",
-   "x_star": 0.1017133542933235,
+   "x_star": 0.1016458154814422,
    "status": "cross"
   },
   {
@@ -2524,7 +2524,7 @@
    "plastic": "PE",
    "method": "CI_landfill",
    "target": "CORSIA 10%",
-   "x_star": 0.1813965089776856,
+   "x_star": 0.1810844826766608,
    "status": "cross"
   },
   {
@@ -2532,7 +2532,7 @@
    "plastic": "PE",
    "method": "CI_landfill",
    "target": "50%",
-   "x_star": 0.1002040960809306,
+   "x_star": 0.1001790960808805,
    "status": "cross"
   },
   {
@@ -2540,7 +2540,7 @@
    "plastic": "PE",
    "method": "CI_landfill",
    "target": "EU 65%",
-   "x_star": 0.0815585681742302,
+   "x_star": 0.0811256888049855,
    "status": "cross"
   },
   {
@@ -2548,7 +2548,7 @@
    "plastic": "PE",
    "method": "CI_landfill",
    "target": "EU 70%",
-   "x_star": 0.0741933226379046,
+   "x_star": 0.0741085138013667,
    "status": "cross"
   },
   {
@@ -2556,7 +2556,7 @@
    "plastic": "PE",
    "method": "CI_us_mix",
    "target": "CORSIA 10%",
-   "x_star": 0.2104242914416265,
+   "x_star": 0.2100502857847462,
    "status": "cross"
   },
   {
@@ -2564,7 +2564,7 @@
    "plastic": "PE",
    "method": "CI_us_mix",
    "target": "50%",
-   "x_star": 0.1022183079795149,
+   "x_star": 0.102052312156114,
    "status": "cross"
   },
   {
@@ -2572,7 +2572,7 @@
    "plastic": "PE",
    "method": "CI_us_mix",
    "target": "EU 65%",
-   "x_star": 0.0789874795912484,
+   "x_star": 0.0786876245190278,
    "status": "cross"
   },
   {
@@ -2580,7 +2580,7 @@
    "plastic": "PE",
    "method": "CI_us_mix",
    "target": "EU 70%",
-   "x_star": 0.0706669690109678,
+   "x_star": 0.0702832604814607,
    "status": "cross"
   },
   {
@@ -2588,7 +2588,7 @@
    "plastic": "PET",
    "method": "CI_landfill",
    "target": "CORSIA 10%",
-   "x_star": 0.1760567561601562,
+   "x_star": 0.1760186163835216,
    "status": "cross"
   },
   {
@@ -2596,7 +2596,7 @@
    "plastic": "PET",
    "method": "CI_landfill",
    "target": "50%",
-   "x_star": 0.1134067207619592,
+   "x_star": 0.1131355467470762,
    "status": "cross"
   },
   {
@@ -2604,7 +2604,7 @@
    "plastic": "PET",
    "method": "CI_landfill",
    "target": "EU 65%",
-   "x_star": 0.0954124465873172,
+   "x_star": 0.0952392688576917,
    "status": "cross"
   },
   {
@@ -2612,7 +2612,7 @@
    "plastic": "PET",
    "method": "CI_landfill",
    "target": "EU 70%",
-   "x_star": 0.0885847234544128,
+   "x_star": 0.088301430223755,
    "status": "cross"
   },
   {
@@ -2620,7 +2620,7 @@
    "plastic": "PET",
    "method": "CI_us_mix",
    "target": "CORSIA 10%",
-   "x_star": 0.1917175596777953,
+   "x_star": 0.191503536209827,
    "status": "cross"
   },
   {
@@ -2628,7 +2628,7 @@
    "plastic": "PET",
    "method": "CI_us_mix",
    "target": "50%",
-   "x_star": 0.1135118998666753,
+   "x_star": 0.1132411797588874,
    "status": "cross"
   },
   {
@@ -2636,7 +2636,7 @@
    "plastic": "PET",
    "method": "CI_us_mix",
    "target": "EU 65%",
-   "x_star": 0.0918854688277959,
+   "x_star": 0.0916338112277697,
    "status": "cross"
   },
   {
@@ -2644,7 +2644,7 @@
    "plastic": "PET",
    "method": "CI_us_mix",
    "target": "EU 70%",
-   "x_star": 0.0835894807184555,
+   "x_star": 0.0833384546811015,
    "status": "cross"
   },
   {
@@ -2652,7 +2652,7 @@
    "plastic": "PP",
    "method": "CI_landfill",
    "target": "CORSIA 10%",
-   "x_star": 0.1813965089776856,
+   "x_star": 0.1810844826766608,
    "status": "cross"
   },
   {
@@ -2660,7 +2660,7 @@
    "plastic": "PP",
    "method": "CI_landfill",
    "target": "50%",
-   "x_star": 0.1002040960809306,
+   "x_star": 0.1001790960808805,
    "status": "cross"
   },
   {
@@ -2668,7 +2668,7 @@
    "plastic": "PP",
    "method": "CI_landfill",
    "target": "EU 65%",
-   "x_star": 0.0815585681742302,
+   "x_star": 0.0811256888049855,
    "status": "cross"
   },
   {
@@ -2676,7 +2676,7 @@
    "plastic": "PP",
    "method": "CI_landfill",
    "target": "EU 70%",
-   "x_star": 0.0741933226379046,
+   "x_star": 0.0741085138013667,
    "status": "cross"
   },
   {
@@ -2684,7 +2684,7 @@
    "plastic": "PP",
    "method": "CI_us_mix",
    "target": "CORSIA 10%",
-   "x_star": 0.2104242914416265,
+   "x_star": 0.2100502857847462,
    "status": "cross"
   },
   {
@@ -2692,7 +2692,7 @@
    "plastic": "PP",
    "method": "CI_us_mix",
    "target": "50%",
-   "x_star": 0.1022183079795149,
+   "x_star": 0.102052312156114,
    "status": "cross"
   },
   {
@@ -2700,7 +2700,7 @@
    "plastic": "PP",
    "method": "CI_us_mix",
    "target": "EU 65%",
-   "x_star": 0.0789874795912484,
+   "x_star": 0.0786876245190278,
    "status": "cross"
   },
   {
@@ -2708,7 +2708,7 @@
    "plastic": "PP",
    "method": "CI_us_mix",
    "target": "EU 70%",
-   "x_star": 0.0706669690109678,
+   "x_star": 0.0702832604814607,
    "status": "cross"
   },
   {
@@ -2716,7 +2716,7 @@
    "plastic": "PS",
    "method": "CI_landfill",
    "target": "CORSIA 10%",
-   "x_star": 0.1448502012973855,
+   "x_star": 0.1445498751368017,
    "status": "cross"
   },
   {
@@ -2724,7 +2724,7 @@
    "plastic": "PS",
    "method": "CI_landfill",
    "target": "50%",
-   "x_star": 0.0862899741043605,
+   "x_star": 0.0857583295579934,
    "status": "cross"
   },
   {
@@ -2732,7 +2732,7 @@
    "plastic": "PS",
    "method": "CI_landfill",
    "target": "EU 65%",
-   "x_star": 0.0709679740757085,
+   "x_star": 0.0706412916529707,
    "status": "cross"
   },
   {
@@ -2740,7 +2740,7 @@
    "plastic": "PS",
    "method": "CI_landfill",
    "target": "EU 70%",
-   "x_star": 0.0655092095584238,
+   "x_star": 0.0649516082734475,
    "status": "cross"
   },
   {
@@ -2748,7 +2748,7 @@
    "plastic": "PS",
    "method": "CI_us_mix",
    "target": "CORSIA 10%",
-   "x_star": 0.1625128264926599,
+   "x_star": 0.1620912110866699,
    "status": "cross"
   },
   {
@@ -2756,7 +2756,7 @@
    "plastic": "PS",
    "method": "CI_us_mix",
    "target": "50%",
-   "x_star": 0.0870711855371074,
+   "x_star": 0.086535735550174,
    "status": "cross"
   },
   {
@@ -2764,7 +2764,7 @@
    "plastic": "PS",
    "method": "CI_us_mix",
    "target": "EU 65%",
-   "x_star": 0.0686347521732376,
+   "x_star": 0.0681806170699283,
    "status": "cross"
   },
   {
@@ -2772,7 +2772,7 @@
    "plastic": "PS",
    "method": "CI_us_mix",
    "target": "EU 70%",
-   "x_star": 0.0619653941527714,
+   "x_star": 0.061383794462502,
    "status": "cross"
   },
   {
@@ -2780,7 +2780,7 @@
    "plastic": "PVC",
    "method": "CI_landfill",
    "target": "CORSIA 10%",
-   "x_star": 0.0056081823919198,
+   "x_star": 0.0055256296288487,
    "status": "chlorine"
   },
   {
@@ -2788,7 +2788,7 @@
    "plastic": "PVC",
    "method": "CI_landfill",
    "target": "50%",
-   "x_star": 0.0056081823919198,
+   "x_star": 0.0055256296288487,
    "status": "chlorine"
   },
   {
@@ -2796,7 +2796,7 @@
    "plastic": "PVC",
    "method": "CI_landfill",
    "target": "EU 65%",
-   "x_star": 0.0056081823919198,
+   "x_star": 0.0055256296288487,
    "status": "chlorine"
   },
   {
@@ -2804,7 +2804,7 @@
    "plastic": "PVC",
    "method": "CI_landfill",
    "target": "EU 70%",
-   "x_star": 0.0056081823919198,
+   "x_star": 0.0055256296288487,
    "status": "chlorine"
   },
   {
@@ -2812,7 +2812,7 @@
    "plastic": "PVC",
    "method": "CI_us_mix",
    "target": "CORSIA 10%",
-   "x_star": 0.0056081823919198,
+   "x_star": 0.0055256296288487,
    "status": "chlorine"
   },
   {
@@ -2820,7 +2820,7 @@
    "plastic": "PVC",
    "method": "CI_us_mix",
    "target": "50%",
-   "x_star": 0.0056081823919198,
+   "x_star": 0.0055256296288487,
    "status": "chlorine"
   },
   {
@@ -2828,7 +2828,7 @@
    "plastic": "PVC",
    "method": "CI_us_mix",
    "target": "EU 65%",
-   "x_star": 0.0056081823919198,
+   "x_star": 0.0055256296288487,
    "status": "chlorine"
   },
   {
@@ -2836,7 +2836,7 @@
    "plastic": "PVC",
    "method": "CI_us_mix",
    "target": "EU 70%",
-   "x_star": 0.0056081823919198,
+   "x_star": 0.0055256296288487,
    "status": "chlorine"
   },
   {
@@ -2844,7 +2844,7 @@
    "plastic": "us_residual_2018",
    "method": "CI_landfill",
    "target": "CORSIA 10%",
-   "x_star": 0.1920364490937559,
+   "x_star": 0.1917214128687987,
    "status": "cross"
   },
   {
@@ -2852,7 +2852,7 @@
    "plastic": "us_residual_2018",
    "method": "CI_landfill",
    "target": "50%",
-   "x_star": 0.111018430728997,
+   "x_star": 0.1105627638530445,
    "status": "cross"
   },
   {
@@ -2860,7 +2860,7 @@
    "plastic": "us_residual_2018",
    "method": "CI_landfill",
    "target": "EU 65%",
-   "x_star": 0.0908984857998458,
+   "x_star": 0.0904409914032499,
    "status": "cross"
   },
   {
@@ -2868,7 +2868,7 @@
    "plastic": "us_residual_2018",
    "method": "CI_landfill",
    "target": "EU 70%",
-   "x_star": 0.0833705285095062,
+   "x_star": 0.082952047853343,
    "status": "cross"
   },
   {
@@ -2876,7 +2876,7 @@
    "plastic": "us_residual_2018",
    "method": "CI_us_mix",
    "target": "CORSIA 10%",
-   "x_star": 0.2183472071787938,
+   "x_star": 0.2180708865841353,
    "status": "cross"
   },
   {
@@ -2884,7 +2884,7 @@
    "plastic": "us_residual_2018",
    "method": "CI_us_mix",
    "target": "50%",
-   "x_star": 0.112532801048395,
+   "x_star": 0.1120796269831506,
    "status": "cross"
   },
   {
@@ -2892,7 +2892,7 @@
    "plastic": "us_residual_2018",
    "method": "CI_us_mix",
    "target": "EU 65%",
-   "x_star": 0.0880148887207363,
+   "x_star": 0.0875261908804638,
    "status": "cross"
   },
   {
@@ -2900,7 +2900,7 @@
    "plastic": "us_residual_2018",
    "method": "CI_us_mix",
    "target": "EU 70%",
-   "x_star": 0.0787906583434229,
+   "x_star": 0.0785489887801689,
    "status": "cross"
   },
   {
@@ -2908,7 +2908,7 @@
    "plastic": "PE",
    "method": "CI_landfill",
    "target": "CORSIA 10%",
-   "x_star": 0.15183803133593,
+   "x_star": 0.1517395345302131,
    "status": "cross"
   },
   {
@@ -2916,7 +2916,7 @@
    "plastic": "PE",
    "method": "CI_landfill",
    "target": "50%",
-   "x_star": 0.06292754344335,
+   "x_star": 0.0624416425351662,
    "status": "cross"
   },
   {
@@ -2924,7 +2924,7 @@
    "plastic": "PE",
    "method": "CI_landfill",
    "target": "EU 65%",
-   "x_star": 0.0416720422452431,
+   "x_star": 0.0411905452584692,
    "status": "cross"
   },
   {
@@ -2932,7 +2932,7 @@
    "plastic": "PE",
    "method": "CI_landfill",
    "target": "EU 70%",
-   "x_star": 0.0338502615045697,
+   "x_star": 0.0333574074161217,
    "status": "cross"
   },
   {
@@ -2940,7 +2940,7 @@
    "plastic": "PE",
    "method": "CI_us_mix",
    "target": "CORSIA 10%",
-   "x_star": 0.1857450790213382,
+   "x_star": 0.1854099805758305,
    "status": "cross"
   },
   {
@@ -2948,7 +2948,7 @@
    "plastic": "PE",
    "method": "CI_us_mix",
    "target": "50%",
-   "x_star": 0.0665785226624018,
+   "x_star": 0.0661426120869071,
    "status": "cross"
   },
   {
@@ -2956,7 +2956,7 @@
    "plastic": "PE",
    "method": "CI_us_mix",
    "target": "EU 65%",
-   "x_star": 0.0405228570006766,
+   "x_star": 0.0400146637626775,
    "status": "cross"
   },
   {
@@ -2964,7 +2964,7 @@
    "plastic": "PE",
    "method": "CI_us_mix",
    "target": "EU 70%",
-   "x_star": 0.0309790419584765,
+   "x_star": 0.0306067798921749,
    "status": "cross"
   },
   {
@@ -2972,7 +2972,7 @@
    "plastic": "PET",
    "method": "CI_landfill",
    "target": "CORSIA 10%",
-   "x_star": 0.14751568228868,
+   "x_star": 0.1474506992699661,
    "status": "cross"
   },
   {
@@ -2980,7 +2980,7 @@
    "plastic": "PET",
    "method": "CI_landfill",
    "target": "50%",
-   "x_star": 0.0709738717692731,
+   "x_star": 0.0708663834380994,
    "status": "cross"
   },
   {
@@ -2988,7 +2988,7 @@
    "plastic": "PET",
    "method": "CI_landfill",
    "target": "EU 65%",
-   "x_star": 0.0487521828057126,
+   "x_star": 0.0487130474906481,
    "status": "cross"
   },
   {
@@ -2996,7 +2996,7 @@
    "plastic": "PET",
    "method": "CI_landfill",
    "target": "EU 70%",
-   "x_star": 0.0402755313305488,
+   "x_star": 0.0400815017488287,
    "status": "cross"
   },
   {
@@ -3004,7 +3004,7 @@
    "plastic": "PET",
    "method": "CI_us_mix",
    "target": "CORSIA 10%",
-   "x_star": 0.1687990806832991,
+   "x_star": 0.1686695035960391,
    "status": "cross"
   },
   {
@@ -3012,7 +3012,7 @@
    "plastic": "PET",
    "method": "CI_us_mix",
    "target": "50%",
-   "x_star": 0.0737193614084892,
+   "x_star": 0.0736805822733273,
    "status": "cross"
   },
   {
@@ -3020,7 +3020,7 @@
    "plastic": "PET",
    "method": "CI_us_mix",
    "target": "EU 65%",
-   "x_star": 0.0469903435867036,
+   "x_star": 0.0469031889278997,
    "status": "cross"
   },
   {
@@ -3028,7 +3028,7 @@
    "plastic": "PET",
    "method": "CI_us_mix",
    "target": "EU 70%",
-   "x_star": 0.0367561678352436,
+   "x_star": 0.0365569071303344,
    "status": "cross"
   },
   {
@@ -3036,7 +3036,7 @@
    "plastic": "PP",
    "method": "CI_landfill",
    "target": "CORSIA 10%",
-   "x_star": 0.15183803133593,
+   "x_star": 0.1517395345302131,
    "status": "cross"
   },
   {
@@ -3044,7 +3044,7 @@
    "plastic": "PP",
    "method": "CI_landfill",
    "target": "50%",
-   "x_star": 0.06292754344335,
+   "x_star": 0.0624416425351662,
    "status": "cross"
   },
   {
@@ -3052,7 +3052,7 @@
    "plastic": "PP",
    "method": "CI_landfill",
    "target": "EU 65%",
-   "x_star": 0.0416720422452431,
+   "x_star": 0.0411905452584692,
    "status": "cross"
   },
   {
@@ -3060,7 +3060,7 @@
    "plastic": "PP",
    "method": "CI_landfill",
    "target": "EU 70%",
-   "x_star": 0.0338502615045697,
+   "x_star": 0.0333574074161217,
    "status": "cross"
   },
   {
@@ -3068,7 +3068,7 @@
    "plastic": "PP",
    "method": "CI_us_mix",
    "target": "CORSIA 10%",
-   "x_star": 0.1857450790213382,
+   "x_star": 0.1854099805758305,
    "status": "cross"
   },
   {
@@ -3076,7 +3076,7 @@
    "plastic": "PP",
    "method": "CI_us_mix",
    "target": "50%",
-   "x_star": 0.0665785226624018,
+   "x_star": 0.0661426120869071,
    "status": "cross"
   },
   {
@@ -3084,7 +3084,7 @@
    "plastic": "PP",
    "method": "CI_us_mix",
    "target": "EU 65%",
-   "x_star": 0.0405228570006766,
+   "x_star": 0.0400146637626775,
    "status": "cross"
   },
   {
@@ -3092,7 +3092,7 @@
    "plastic": "PP",
    "method": "CI_us_mix",
    "target": "EU 70%",
-   "x_star": 0.0309790419584765,
+   "x_star": 0.0306067798921749,
    "status": "cross"
   },
   {
@@ -3100,7 +3100,7 @@
    "plastic": "PS",
    "method": "CI_landfill",
    "target": "CORSIA 10%",
-   "x_star": 0.12046889183471,
+   "x_star": 0.1202382740838993,
    "status": "cross"
   },
   {
@@ -3108,7 +3108,7 @@
    "plastic": "PS",
    "method": "CI_landfill",
    "target": "50%",
-   "x_star": 0.0533085319573488,
+   "x_star": 0.0531177540304494,
    "status": "cross"
   },
   {
@@ -3116,7 +3116,7 @@
    "plastic": "PS",
    "method": "CI_landfill",
    "target": "EU 65%",
-   "x_star": 0.0361260181414854,
+   "x_star": 0.0356530575468827,
    "status": "cross"
   },
   {
@@ -3124,7 +3124,7 @@
    "plastic": "PS",
    "method": "CI_landfill",
    "target": "EU 70%",
-   "x_star": 0.0293441889760797,
+   "x_star": 0.0290837458545499,
    "status": "cross"
   },
   {
@@ -3132,7 +3132,7 @@
    "plastic": "PS",
    "method": "CI_us_mix",
    "target": "CORSIA 10%",
-   "x_star": 0.1423409433255584,
+   "x_star": 0.1420324195962987,
    "status": "cross"
   },
   {
@@ -3140,7 +3140,7 @@
    "plastic": "PS",
    "method": "CI_us_mix",
    "target": "50%",
-   "x_star": 0.0560369710636893,
+   "x_star": 0.0557341970396433,
    "status": "cross"
   },
   {
@@ -3148,7 +3148,7 @@
    "plastic": "PS",
    "method": "CI_us_mix",
    "target": "EU 65%",
-   "x_star": 0.034916333970782,
+   "x_star": 0.0344575612901804,
    "status": "cross"
   },
   {
@@ -3156,7 +3156,7 @@
    "plastic": "PS",
    "method": "CI_us_mix",
    "target": "EU 70%",
-   "x_star": 0.0266869414341729,
+   "x_star": 0.0265728682671859,
    "status": "cross"
   },
   {
@@ -3164,7 +3164,7 @@
    "plastic": "PVC",
    "method": "CI_landfill",
    "target": "CORSIA 10%",
-   "x_star": 0.0044109036127505,
+   "x_star": 0.0043453564668607,
    "status": "chlorine"
   },
   {
@@ -3172,7 +3172,7 @@
    "plastic": "PVC",
    "method": "CI_landfill",
    "target": "50%",
-   "x_star": 0.0044109036127505,
+   "x_star": 0.0043453564668607,
    "status": "chlorine"
   },
   {
@@ -3180,7 +3180,7 @@
    "plastic": "PVC",
    "method": "CI_landfill",
    "target": "EU 65%",
-   "x_star": 0.0044109036127505,
+   "x_star": 0.0043453564668607,
    "status": "chlorine"
   },
   {
@@ -3188,7 +3188,7 @@
    "plastic": "PVC",
    "method": "CI_landfill",
    "target": "EU 70%",
-   "x_star": 0.0044109036127505,
+   "x_star": 0.0043453564668607,
    "status": "chlorine"
   },
   {
@@ -3196,7 +3196,7 @@
    "plastic": "PVC",
    "method": "CI_us_mix",
    "target": "CORSIA 10%",
-   "x_star": 0.0044109036127505,
+   "x_star": 0.0043453564668607,
    "status": "chlorine"
   },
   {
@@ -3204,7 +3204,7 @@
    "plastic": "PVC",
    "method": "CI_us_mix",
    "target": "50%",
-   "x_star": 0.0044109036127505,
+   "x_star": 0.0043453564668607,
    "status": "chlorine"
   },
   {
@@ -3212,7 +3212,7 @@
    "plastic": "PVC",
    "method": "CI_us_mix",
    "target": "EU 65%",
-   "x_star": 0.0044109036127505,
+   "x_star": 0.0043453564668607,
    "status": "chlorine"
   },
   {
@@ -3220,7 +3220,7 @@
    "plastic": "PVC",
    "method": "CI_us_mix",
    "target": "EU 70%",
-   "x_star": 0.0044109036127505,
+   "x_star": 0.0043453564668607,
    "status": "chlorine"
   },
   {
@@ -3228,7 +3228,7 @@
    "plastic": "us_residual_2018",
    "method": "CI_landfill",
    "target": "CORSIA 10%",
-   "x_star": 0.1613040284302457,
+   "x_star": 0.161003547751541,
    "status": "cross"
   },
   {
@@ -3236,7 +3236,7 @@
    "plastic": "us_residual_2018",
    "method": "CI_landfill",
    "target": "50%",
-   "x_star": 0.069488465940117,
+   "x_star": 0.0692151600027425,
    "status": "cross"
   },
   {
@@ -3244,7 +3244,7 @@
    "plastic": "us_residual_2018",
    "method": "CI_landfill",
    "target": "EU 65%",
-   "x_star": 0.0463689517814307,
+   "x_star": 0.0461570311001573,
    "status": "cross"
   },
   {
@@ -3252,7 +3252,7 @@
    "plastic": "us_residual_2018",
    "method": "CI_landfill",
    "target": "EU 70%",
-   "x_star": 0.0379581513824479,
+   "x_star": 0.03754129609858,
    "status": "cross"
   },
   {
@@ -3260,7 +3260,7 @@
    "plastic": "us_residual_2018",
    "method": "CI_us_mix",
    "target": "CORSIA 10%",
-   "x_star": 0.1929519363812214,
+   "x_star": 0.1927095398476849,
    "status": "cross"
   },
   {
@@ -3268,7 +3268,7 @@
    "plastic": "us_residual_2018",
    "method": "CI_us_mix",
    "target": "50%",
-   "x_star": 0.0730434215620235,
+   "x_star": 0.0729277134887708,
    "status": "cross"
   },
   {
@@ -3276,7 +3276,7 @@
    "plastic": "us_residual_2018",
    "method": "CI_us_mix",
    "target": "EU 65%",
-   "x_star": 0.0449951734438112,
+   "x_star": 0.0447228619417661,
    "status": "cross"
   },
   {
@@ -3284,7 +3284,7 @@
    "plastic": "us_residual_2018",
    "method": "CI_us_mix",
    "target": "EU 70%",
-   "x_star": 0.0347617590052094,
+   "x_star": 0.0343781213255962,
    "status": "cross"
   },
   {
@@ -3292,7 +3292,7 @@
    "plastic": "PE",
    "method": "CI_landfill",
    "target": "CORSIA 10%",
-   "x_star": 0.1208702766915857,
+   "x_star": 0.12065457832837,
    "status": "cross"
   },
   {
@@ -3300,7 +3300,7 @@
    "plastic": "PE",
    "method": "CI_landfill",
    "target": "50%",
-   "x_star": 0.0296048018989141,
+   "x_star": 0.0293327207651006,
    "status": "cross"
   },
   {
@@ -3308,7 +3308,7 @@
    "plastic": "PE",
    "method": "CI_landfill",
    "target": "EU 65%",
-   "x_star": 0.00807857470471,
+   "x_star": 0.0076497809246863,
    "status": "cross"
   },
   {
@@ -3316,7 +3316,7 @@
    "plastic": "PE",
    "method": "CI_us_mix",
    "target": "CORSIA 10%",
-   "x_star": 0.1564430808622648,
+   "x_star": 0.1561889350212651,
    "status": "cross"
   },
   {
@@ -3324,7 +3324,7 @@
    "plastic": "PE",
    "method": "CI_us_mix",
    "target": "50%",
-   "x_star": 0.0344205146808988,
+   "x_star": 0.0339961241391045,
    "status": "cross"
   },
   {
@@ -3332,7 +3332,7 @@
    "plastic": "PE",
    "method": "CI_us_mix",
    "target": "EU 65%",
-   "x_star": 0.007694520169978,
+   "x_star": 0.0072768418835937,
    "status": "cross"
   },
   {
@@ -3340,7 +3340,7 @@
    "plastic": "PET",
    "method": "CI_landfill",
    "target": "CORSIA 10%",
-   "x_star": 0.1172519257071284,
+   "x_star": 0.1171223150853572,
    "status": "cross"
   },
   {
@@ -3348,7 +3348,7 @@
    "plastic": "PET",
    "method": "CI_landfill",
    "target": "50%",
-   "x_star": 0.0335939901539315,
+   "x_star": 0.0334443090872474,
    "status": "cross"
   },
   {
@@ -3356,7 +3356,7 @@
    "plastic": "PET",
    "method": "CI_landfill",
    "target": "EU 65%",
-   "x_star": 0.0092515979448328,
+   "x_star": 0.0090925929040852,
    "status": "cross"
   },
   {
@@ -3364,7 +3364,7 @@
    "plastic": "PET",
    "method": "CI_us_mix",
    "target": "CORSIA 10%",
-   "x_star": 0.1417562001001687,
+   "x_star": 0.1416226749978557,
    "status": "cross"
   },
   {
@@ -3372,7 +3372,7 @@
    "plastic": "PET",
    "method": "CI_us_mix",
    "target": "50%",
-   "x_star": 0.0381705950763234,
+   "x_star": 0.0380029014360312,
    "status": "cross"
   },
   {
@@ -3380,7 +3380,7 @@
    "plastic": "PET",
    "method": "CI_us_mix",
    "target": "EU 65%",
-   "x_star": 0.0087232166937323,
+   "x_star": 0.0085683307779896,
    "status": "cross"
   },
   {
@@ -3388,7 +3388,7 @@
    "plastic": "PP",
    "method": "CI_landfill",
    "target": "CORSIA 10%",
-   "x_star": 0.1208702766915857,
+   "x_star": 0.12065457832837,
    "status": "cross"
   },
   {
@@ -3396,7 +3396,7 @@
    "plastic": "PP",
    "method": "CI_landfill",
    "target": "50%",
-   "x_star": 0.0296048018989141,
+   "x_star": 0.0293327207651006,
    "status": "cross"
   },
   {
@@ -3404,7 +3404,7 @@
    "plastic": "PP",
    "method": "CI_landfill",
    "target": "EU 65%",
-   "x_star": 0.00807857470471,
+   "x_star": 0.0076497809246863,
    "status": "cross"
   },
   {
@@ -3412,7 +3412,7 @@
    "plastic": "PP",
    "method": "CI_us_mix",
    "target": "CORSIA 10%",
-   "x_star": 0.1564430808622648,
+   "x_star": 0.1561889350212651,
    "status": "cross"
   },
   {
@@ -3420,7 +3420,7 @@
    "plastic": "PP",
    "method": "CI_us_mix",
    "target": "50%",
-   "x_star": 0.0344205146808988,
+   "x_star": 0.0339961241391045,
    "status": "cross"
   },
   {
@@ -3428,7 +3428,7 @@
    "plastic": "PP",
    "method": "CI_us_mix",
    "target": "EU 65%",
-   "x_star": 0.007694520169978,
+   "x_star": 0.0072768418835937,
    "status": "cross"
   },
   {
@@ -3436,7 +3436,7 @@
    "plastic": "PS",
    "method": "CI_landfill",
    "target": "CORSIA 10%",
-   "x_star": 0.095131071974896,
+   "x_star": 0.0948995893369579,
    "status": "cross"
   },
   {
@@ -3452,7 +3452,7 @@
    "plastic": "PS",
    "method": "CI_landfill",
    "target": "EU 65%",
-   "x_star": 0.0069332002858527,
+   "x_star": 0.0065900827416659,
    "status": "cross"
   },
   {
@@ -3460,7 +3460,7 @@
    "plastic": "PS",
    "method": "CI_us_mix",
    "target": "CORSIA 10%",
-   "x_star": 0.1189308524210249,
+   "x_star": 0.1186754963807928,
    "status": "cross"
   },
   {
@@ -3468,7 +3468,7 @@
    "plastic": "PS",
    "method": "CI_us_mix",
    "target": "50%",
-   "x_star": 0.0286843326726216,
+   "x_star": 0.0284860484985003,
    "status": "cross"
   },
   {
@@ -3476,7 +3476,7 @@
    "plastic": "PS",
    "method": "CI_us_mix",
    "target": "EU 65%",
-   "x_star": 0.0065683760701976,
+   "x_star": 0.0062369943309624,
    "status": "cross"
   },
   {
@@ -3484,7 +3484,7 @@
    "plastic": "PVC",
    "method": "CI_landfill",
    "target": "CORSIA 10%",
-   "x_star": 0.0041521915510372,
+   "x_star": 0.0040965327881183,
    "status": "chlorine"
   },
   {
@@ -3492,7 +3492,7 @@
    "plastic": "PVC",
    "method": "CI_landfill",
    "target": "50%",
-   "x_star": 0.0041521915510372,
+   "x_star": 0.0040965327881183,
    "status": "chlorine"
   },
   {
@@ -3500,7 +3500,7 @@
    "plastic": "PVC",
    "method": "CI_landfill",
    "target": "EU 65%",
-   "x_star": 0.0041521915510372,
+   "x_star": 0.0040965327881183,
    "status": "chlorine"
   },
   {
@@ -3508,7 +3508,7 @@
    "plastic": "PVC",
    "method": "CI_us_mix",
    "target": "CORSIA 10%",
-   "x_star": 0.0041521915510372,
+   "x_star": 0.0040965327881183,
    "status": "chlorine"
   },
   {
@@ -3516,7 +3516,7 @@
    "plastic": "PVC",
    "method": "CI_us_mix",
    "target": "50%",
-   "x_star": 0.0041521915510372,
+   "x_star": 0.0040965327881183,
    "status": "chlorine"
   },
   {
@@ -3524,7 +3524,7 @@
    "plastic": "PVC",
    "method": "CI_us_mix",
    "target": "EU 65%",
-   "x_star": 0.0041521915510372,
+   "x_star": 0.0040965327881183,
    "status": "chlorine"
   },
   {
@@ -3532,7 +3532,7 @@
    "plastic": "us_residual_2018",
    "method": "CI_landfill",
    "target": "CORSIA 10%",
-   "x_star": 0.1284452163054524,
+   "x_star": 0.128308922634398,
    "status": "cross"
   },
   {
@@ -3540,7 +3540,7 @@
    "plastic": "us_residual_2018",
    "method": "CI_landfill",
    "target": "50%",
-   "x_star": 0.0329484180898531,
+   "x_star": 0.0326419307973437,
    "status": "cross"
   },
   {
@@ -3548,7 +3548,7 @@
    "plastic": "us_residual_2018",
    "method": "CI_landfill",
    "target": "EU 65%",
-   "x_star": 0.0089478399071342,
+   "x_star": 0.0086035283868859,
    "status": "cross"
   },
   {
@@ -3556,7 +3556,7 @@
    "plastic": "us_residual_2018",
    "method": "CI_us_mix",
    "target": "CORSIA 10%",
-   "x_star": 0.1628593574187531,
+   "x_star": 0.1625788900871658,
    "status": "cross"
   },
   {
@@ -3564,7 +3564,7 @@
    "plastic": "us_residual_2018",
    "method": "CI_us_mix",
    "target": "50%",
-   "x_star": 0.0379677829088264,
+   "x_star": 0.0376040216252719,
    "status": "cross"
   },
   {
@@ -3572,7 +3572,7 @@
    "plastic": "us_residual_2018",
    "method": "CI_us_mix",
    "target": "EU 65%",
-   "x_star": 0.0084974174408105,
+   "x_star": 0.0081613013091032,
    "status": "cross"
   }
  ],
@@ -3618,7 +3618,7 @@
    "p25": 0.0,
    "p50": 0.0,
    "p75": 0.0,
-   "p95": 0.01634150333918,
+   "p95": 0.015633971705368,
    "P_xstar_ge_0.10": 0.0025,
    "P_meets_at_0": 0.0695
   },
@@ -3650,20 +3650,20 @@
    "P_meets_at_0": 0.0
   },
   "us_residual_2018|False|CI_incineration|CORSIA 10%": {
-   "p5": 0.1427872745489381,
-   "p25": 0.2158902164523984,
-   "p50": 0.2631986429293923,
-   "p75": 0.3058058897893784,
-   "p95": 0.3636564924151952,
+   "p5": 0.1426852287232914,
+   "p25": 0.2157248207042983,
+   "p50": 0.2630429169359469,
+   "p75": 0.3057189953353975,
+   "p95": 0.3634929152382994,
    "P_xstar_ge_0.10": 0.9945,
    "P_meets_at_0": 1.0
   },
   "us_residual_2018|False|CI_incineration|50%": {
    "p5": 0.0,
-   "p25": 0.1875002765045824,
-   "p50": 0.250993724850564,
+   "p25": 0.1873388810591791,
+   "p50": 0.2509687248504385,
    "p75": 0.3000590082359537,
-   "p95": 0.3612381516313382,
+   "p95": 0.3610860572150935,
    "P_xstar_ge_0.10": 0.881,
    "P_meets_at_0": 0.894
   },
@@ -3671,8 +3671,8 @@
    "p5": 0.0,
    "p25": 0.0,
    "p50": 0.0,
-   "p75": 0.1973634215484188,
-   "p95": 0.3182374716938949,
+   "p75": 0.1973222058201149,
+   "p95": 0.3180614077857882,
    "P_xstar_ge_0.10": 0.316,
    "P_meets_at_0": 0.3405
   },
@@ -3681,7 +3681,7 @@
    "p25": 0.0,
    "p50": 0.0,
    "p75": 0.0,
-   "p95": 0.230488619752623,
+   "p95": 0.2302702609233744,
    "P_xstar_ge_0.10": 0.0785,
    "P_meets_at_0": 0.088
   },
@@ -3690,7 +3690,7 @@
    "p25": 0.0,
    "p50": 0.0,
    "p75": 0.0,
-   "p95": 0.0630833264513762,
+   "p95": 0.0624815542030102,
    "P_xstar_ge_0.10": 0.018,
    "P_meets_at_0": 0.181
   },
@@ -3776,155 +3776,155 @@
    "P_meets_at_0": 0.0
   },
   "us_residual_2018|True|CI_none|CORSIA 10%": {
-   "p5": 0.1427872745489381,
-   "p25": 0.2158902164523984,
-   "p50": 0.2630488681412631,
-   "p75": 0.3046558708323008,
-   "p95": 0.3560885639912345,
+   "p5": 0.1426852287232914,
+   "p25": 0.2157248207042983,
+   "p50": 0.2629016319732924,
+   "p75": 0.3045820302704244,
+   "p95": 0.3560031224126497,
    "P_xstar_ge_0.10": 0.9945,
    "P_meets_at_0": 1.0
   },
   "us_residual_2018|True|CI_none|50%": {
-   "p5": 0.0652916195820231,
-   "p25": 0.0923524382258101,
-   "p50": 0.1124450498928519,
-   "p75": 0.1324692792443434,
-   "p95": 0.160222798547514,
-   "P_xstar_ge_0.10": 0.654,
+   "p5": 0.0646048767199388,
+   "p25": 0.0919427733376048,
+   "p50": 0.1119083662607325,
+   "p75": 0.1317572106785748,
+   "p95": 0.1597586471547102,
+   "P_xstar_ge_0.10": 0.6545,
    "P_meets_at_0": 1.0
   },
   "us_residual_2018|True|CI_none|EU 65%": {
-   "p5": 0.005366183526381,
-   "p25": 0.0328287938827367,
-   "p50": 0.0506981937473968,
-   "p75": 0.0702341527019432,
-   "p95": 0.0968935391977489,
+   "p5": 0.0050725554519612,
+   "p25": 0.0320793291286225,
+   "p50": 0.0506570204939815,
+   "p75": 0.0694944859868042,
+   "p95": 0.0966964733034784,
    "P_xstar_ge_0.10": 0.0385,
    "P_meets_at_0": 0.9695
   },
   "us_residual_2018|True|CI_none|EU 70%": {
    "p5": 0.0,
-   "p25": 0.0108276262630428,
-   "p50": 0.0291155073706372,
-   "p75": 0.0468861670140879,
-   "p95": 0.0739010954926687,
+   "p25": 0.01029910821635,
+   "p50": 0.0282974741934917,
+   "p75": 0.0466796948158796,
+   "p95": 0.0730719336715265,
    "P_xstar_ge_0.10": 0.004,
    "P_meets_at_0": 0.849
   },
   "us_residual_2018|True|CI_landfill|CORSIA 10%": {
-   "p5": 0.1427872745489381,
-   "p25": 0.2153753082581027,
-   "p50": 0.2627239647573819,
-   "p75": 0.3054548370388815,
-   "p95": 0.3628397279078723,
+   "p5": 0.1426852287232914,
+   "p25": 0.2152050863251831,
+   "p50": 0.2625258549209059,
+   "p75": 0.30537583566651,
+   "p95": 0.3625479484169168,
    "P_xstar_ge_0.10": 0.9945,
    "P_meets_at_0": 1.0
   },
   "us_residual_2018|True|CI_landfill|50%": {
-   "p5": 0.0691447811586818,
-   "p25": 0.1288150231732312,
-   "p50": 0.1683958896893083,
-   "p75": 0.2078872393706707,
-   "p95": 0.2655406173854991,
+   "p5": 0.0684399701644839,
+   "p25": 0.1281045329498921,
+   "p50": 0.1677828310808746,
+   "p75": 0.2075585877648571,
+   "p95": 0.2651116094701661,
    "P_xstar_ge_0.10": 0.872,
    "P_meets_at_0": 0.996
   },
   "us_residual_2018|True|CI_landfill|EU 65%": {
-   "p5": 0.0081894919558691,
-   "p25": 0.0701332075400659,
-   "p50": 0.1117871353798442,
-   "p75": 0.153854150248032,
-   "p95": 0.2155855357901824,
+   "p5": 0.0077169531172356,
+   "p25": 0.069384440193582,
+   "p50": 0.1112607679074125,
+   "p75": 0.1536429485756436,
+   "p95": 0.2150067224903721,
    "P_xstar_ge_0.10": 0.579,
    "P_meets_at_0": 0.959
   },
   "us_residual_2018|True|CI_landfill|EU 70%": {
    "p5": 0.0,
-   "p25": 0.0469391454148271,
-   "p50": 0.0896758724179577,
-   "p75": 0.1326922324814967,
-   "p95": 0.1955707024195152,
-   "P_xstar_ge_0.10": 0.438,
+   "p25": 0.0467323341240236,
+   "p50": 0.0891462200361734,
+   "p75": 0.1320564896564645,
+   "p95": 0.1954901803673899,
+   "P_xstar_ge_0.10": 0.4385,
    "P_meets_at_0": 0.9185
   },
   "us_residual_2018|True|CI_incineration|CORSIA 10%": {
-   "p5": 0.1427872745489381,
-   "p25": 0.2158902164523984,
-   "p50": 0.2631986429293923,
-   "p75": 0.3058058897893784,
-   "p95": 0.3636564924151952,
+   "p5": 0.1426852287232914,
+   "p25": 0.2157248207042983,
+   "p50": 0.2630429169359469,
+   "p75": 0.3057189953353975,
+   "p95": 0.3634929152382994,
    "P_xstar_ge_0.10": 0.9945,
    "P_meets_at_0": 1.0
   },
   "us_residual_2018|True|CI_incineration|50%": {
-   "p5": 0.1427872745489381,
-   "p25": 0.2158902164523984,
-   "p50": 0.2631986429293923,
-   "p75": 0.3058058897893784,
-   "p95": 0.3636564924151952,
+   "p5": 0.1426852287232914,
+   "p25": 0.2157248207042983,
+   "p50": 0.2630429169359469,
+   "p75": 0.3057189953353975,
+   "p95": 0.3634929152382994,
    "P_xstar_ge_0.10": 0.9945,
    "P_meets_at_0": 1.0
   },
   "us_residual_2018|True|CI_incineration|EU 65%": {
-   "p5": 0.1427872745489381,
-   "p25": 0.2158902164523984,
-   "p50": 0.2631986429293923,
-   "p75": 0.3058058897893784,
-   "p95": 0.3636564924151952,
+   "p5": 0.1426852287232914,
+   "p25": 0.2157248207042983,
+   "p50": 0.2630429169359469,
+   "p75": 0.3057189953353975,
+   "p95": 0.3634929152382994,
    "P_xstar_ge_0.10": 0.9945,
    "P_meets_at_0": 1.0
   },
   "us_residual_2018|True|CI_incineration|EU 70%": {
-   "p5": 0.1427872745489381,
-   "p25": 0.2158902164523984,
-   "p50": 0.2631986429293923,
-   "p75": 0.3058058897893784,
-   "p95": 0.3636564924151952,
+   "p5": 0.1426852287232914,
+   "p25": 0.2157248207042983,
+   "p50": 0.2630429169359469,
+   "p75": 0.3057189953353975,
+   "p95": 0.3634929152382994,
    "P_xstar_ge_0.10": 0.9945,
    "P_meets_at_0": 1.0
   },
   "us_residual_2018|True|CI_us_mix|CORSIA 10%": {
-   "p5": 0.1427872745489381,
-   "p25": 0.2158902164523984,
-   "p50": 0.2631986429293923,
-   "p75": 0.3058058897893784,
-   "p95": 0.3636564924151952,
+   "p5": 0.1426852287232914,
+   "p25": 0.2157248207042983,
+   "p50": 0.2630429169359469,
+   "p75": 0.3057189953353975,
+   "p95": 0.3634929152382994,
    "P_xstar_ge_0.10": 0.9945,
    "P_meets_at_0": 1.0
   },
   "us_residual_2018|True|CI_us_mix|50%": {
-   "p5": 0.1398665987442892,
-   "p25": 0.2057184151727185,
-   "p50": 0.2480323868217644,
-   "p75": 0.2861476280253072,
-   "p95": 0.3369745408517436,
+   "p5": 0.1397290594659739,
+   "p25": 0.2056377520892567,
+   "p50": 0.2479740534653722,
+   "p75": 0.285911128970052,
+   "p95": 0.3365018238284241,
    "P_xstar_ge_0.10": 0.9935,
    "P_meets_at_0": 1.0
   },
   "us_residual_2018|True|CI_us_mix|EU 65%": {
-   "p5": 0.1088482900621217,
-   "p25": 0.1623305834488943,
-   "p50": 0.1994653075516209,
-   "p75": 0.23823014774283,
-   "p95": 0.2888190491763449,
+   "p5": 0.1084508883168273,
+   "p25": 0.161833341906053,
+   "p50": 0.1994347215575368,
+   "p75": 0.23785199581173,
+   "p95": 0.288371702883153,
    "P_xstar_ge_0.10": 0.964,
    "P_meets_at_0": 0.9995
   },
   "us_residual_2018|True|CI_us_mix|EU 70%": {
-   "p5": 0.0818544462894073,
-   "p25": 0.1370809204545129,
-   "p50": 0.1744984452410791,
-   "p75": 0.2149437410897151,
-   "p95": 0.2659571681672972,
+   "p5": 0.0810895238511395,
+   "p25": 0.1365403578297778,
+   "p50": 0.1739379395311221,
+   "p75": 0.2144148539408279,
+   "p95": 0.2654838388716161,
    "P_xstar_ge_0.10": 0.909,
    "P_meets_at_0": 0.9985
   },
   "us_residual_2018|True|corsia_actual_lec|CORSIA 10%": {
    "p5": 0.0,
-   "p25": 0.0094751288306944,
+   "p25": 0.0090590757040705,
    "p50": 0.0501192623026922,
-   "p75": 0.0938931842730119,
-   "p95": 0.1567448891302217,
+   "p75": 0.0936373477006446,
+   "p95": 0.1564838178210551,
    "P_xstar_ge_0.10": 0.2165,
    "P_meets_at_0": 0.802
   },
@@ -3938,20 +3938,20 @@
    "P_meets_at_0": 0.0
   },
   "us_residual_2018|True|corsia_actual_lec_biocredit|CORSIA 10%": {
-   "p5": 0.1423392729957336,
-   "p25": 0.2058649123660942,
-   "p50": 0.2437636148674431,
-   "p75": 0.2772793355553752,
-   "p95": 0.3234815981017971,
+   "p5": 0.1422367933891847,
+   "p25": 0.2057298763588647,
+   "p50": 0.2436744768107447,
+   "p75": 0.2766356722893281,
+   "p95": 0.3228649024045824,
    "P_xstar_ge_0.10": 0.9945,
    "P_meets_at_0": 1.0
   },
   "us_residual_2018|True|corsia_actual_lec_biocredit|50%": {
    "p5": 0.0,
-   "p25": 0.0256581159818498,
-   "p50": 0.0479011855095714,
-   "p75": 0.070759501542287,
-   "p95": 0.102920725210133,
+   "p25": 0.0248561103481974,
+   "p50": 0.0477557307608354,
+   "p75": 0.0699792741756239,
+   "p95": 0.1027522416571202,
    "P_xstar_ge_0.10": 0.0595,
    "P_meets_at_0": 0.934
   },
@@ -4013,8 +4013,8 @@
    "p5": 0.0,
    "p25": 0.0,
    "p50": 0.0,
-   "p75": 0.0423795914711372,
-   "p95": 0.1128249814873605,
+   "p75": 0.0418748580943776,
+   "p95": 0.1122144101115644,
    "P_xstar_ge_0.10": 0.0655,
    "P_meets_at_0": 0.4675
   },
@@ -4046,20 +4046,20 @@
    "P_meets_at_0": 0.0015
   },
   "us_residual_2018_14C|False|CI_incineration|CORSIA 10%": {
-   "p5": 0.1805639038003697,
-   "p25": 0.2470101092364739,
-   "p50": 0.2923813596496647,
-   "p75": 0.333450175257717,
-   "p95": 0.3823808846630071,
+   "p5": 0.1803482706302595,
+   "p25": 0.2469627114034397,
+   "p50": 0.292272585115684,
+   "p75": 0.333276145845893,
+   "p95": 0.3821774669090245,
    "P_xstar_ge_0.10": 1.0,
    "P_meets_at_0": 1.0
   },
   "us_residual_2018_14C|False|CI_incineration|50%": {
    "p5": 0.0,
-   "p25": 0.2202083711378571,
-   "p50": 0.2811433893913413,
-   "p75": 0.3278698474772765,
-   "p95": 0.3803440886589668,
+   "p25": 0.2199861862874,
+   "p50": 0.2809385335756277,
+   "p75": 0.327663049820634,
+   "p95": 0.3801492065753896,
    "P_xstar_ge_0.10": 0.886,
    "P_meets_at_0": 0.895
   },
@@ -4067,8 +4067,8 @@
    "p5": 0.0,
    "p25": 0.0,
    "p50": 0.0,
-   "p75": 0.2302206310953485,
-   "p95": 0.3443546360673752,
+   "p75": 0.2299985645605302,
+   "p95": 0.3442680123699581,
    "P_xstar_ge_0.10": 0.3215,
    "P_meets_at_0": 0.346
   },
@@ -4077,16 +4077,16 @@
    "p25": 0.0,
    "p50": 0.0,
    "p75": 0.0,
-   "p95": 0.2630610492082971,
+   "p95": 0.2629038912158343,
    "P_xstar_ge_0.10": 0.0825,
    "P_meets_at_0": 0.093
   },
   "us_residual_2018_14C|False|CI_us_mix|CORSIA 10%": {
    "p5": 0.0,
    "p25": 0.0,
-   "p50": 0.0364426071818115,
-   "p75": 0.0850516790581057,
-   "p95": 0.1551218413461948,
+   "p50": 0.0357084586443493,
+   "p75": 0.0843348122172194,
+   "p95": 0.1548645573976401,
    "P_xstar_ge_0.10": 0.1855,
    "P_meets_at_0": 0.702
   },
@@ -4155,10 +4155,10 @@
   },
   "us_residual_2018_14C|False|corsia_default_lec|CORSIA 10%": {
    "p5": 0.0,
-   "p25": 0.0005785724156217,
-   "p50": 0.0095078617516518,
-   "p75": 0.0234233286066807,
-   "p95": 0.0414340647194969,
+   "p25": 0.0005495273058058,
+   "p50": 0.0091334317369692,
+   "p75": 0.0228077564891361,
+   "p95": 0.0410485808097877,
    "P_xstar_ge_0.10": 0.0,
    "P_meets_at_0": 0.798
   },
@@ -4172,155 +4172,155 @@
    "P_meets_at_0": 0.0
   },
   "us_residual_2018_14C|True|CI_none|CORSIA 10%": {
-   "p5": 0.1805639038003697,
-   "p25": 0.2470101092364739,
-   "p50": 0.2923813596496647,
-   "p75": 0.333450175257717,
-   "p95": 0.3820405186218562,
+   "p5": 0.1803482706302595,
+   "p25": 0.2469627114034397,
+   "p50": 0.292272585115684,
+   "p75": 0.333276145845893,
+   "p95": 0.3818460606149976,
    "P_xstar_ge_0.10": 1.0,
    "P_meets_at_0": 1.0
   },
   "us_residual_2018_14C|True|CI_none|50%": {
-   "p5": 0.1682433526294692,
-   "p25": 0.1897697763931738,
-   "p50": 0.2046748885367473,
-   "p75": 0.2211703009066943,
-   "p95": 0.2405480179475526,
+   "p5": 0.1675761701178564,
+   "p25": 0.1892608917224233,
+   "p50": 0.2044588517352431,
+   "p75": 0.2204887405768862,
+   "p95": 0.2402797991269364,
    "P_xstar_ge_0.10": 1.0,
    "P_meets_at_0": 1.0
   },
   "us_residual_2018_14C|True|CI_none|EU 65%": {
-   "p5": 0.1197779822700464,
-   "p25": 0.1355212962103733,
-   "p50": 0.1481502527194601,
-   "p75": 0.1622539342346326,
-   "p95": 0.1791225727182283,
+   "p5": 0.1190305003416921,
+   "p25": 0.1348433853078872,
+   "p50": 0.148032856104524,
+   "p75": 0.1617202924764667,
+   "p95": 0.1784080314572365,
    "P_xstar_ge_0.10": 0.997,
    "P_meets_at_0": 1.0
   },
   "us_residual_2018_14C|True|CI_none|EU 70%": {
-   "p5": 0.0985056017033581,
-   "p25": 0.1147916934241475,
-   "p50": 0.1270412480140086,
-   "p75": 0.1400371585599613,
-   "p95": 0.1562478758447806,
+   "p5": 0.0983991030538823,
+   "p25": 0.1141152481522508,
+   "p50": 0.1262352018064987,
+   "p75": 0.1395219267951266,
+   "p95": 0.1559355991791348,
    "P_xstar_ge_0.10": 0.94,
    "P_meets_at_0": 1.0
   },
   "us_residual_2018_14C|True|CI_landfill|CORSIA 10%": {
-   "p5": 0.1805639038003697,
-   "p25": 0.2470101092364739,
-   "p50": 0.2923813596496647,
-   "p75": 0.333450175257717,
-   "p95": 0.3820405186218562,
+   "p5": 0.1803482706302595,
+   "p25": 0.2469627114034397,
+   "p50": 0.292272585115684,
+   "p75": 0.333276145845893,
+   "p95": 0.3818460606149976,
    "P_xstar_ge_0.10": 1.0,
    "P_meets_at_0": 1.0
   },
   "us_residual_2018_14C|True|CI_landfill|50%": {
-   "p5": 0.1568534214086081,
-   "p25": 0.2066591769696793,
-   "p50": 0.2425132162190776,
-   "p75": 0.2743312559218751,
-   "p95": 0.3216920252452192,
+   "p5": 0.1565191632391666,
+   "p25": 0.2063494807349951,
+   "p50": 0.2422211911207772,
+   "p75": 0.2737424967973563,
+   "p95": 0.3213499344957192,
    "P_xstar_ge_0.10": 0.9975,
    "P_meets_at_0": 1.0
   },
   "us_residual_2018_14C|True|CI_landfill|EU 65%": {
-   "p5": 0.1100375358669373,
-   "p25": 0.1611185794283954,
-   "p50": 0.1951606454410959,
-   "p75": 0.2297218730058183,
-   "p95": 0.2781010974449154,
-   "P_xstar_ge_0.10": 0.968,
+   "p5": 0.1095514588685028,
+   "p25": 0.160588625383048,
+   "p50": 0.1948895406043163,
+   "p75": 0.2290841118481491,
+   "p95": 0.2774761876178265,
+   "P_xstar_ge_0.10": 0.9685,
    "P_meets_at_0": 1.0
   },
   "us_residual_2018_14C|True|CI_landfill|EU 70%": {
-   "p5": 0.0885380911179019,
-   "p25": 0.1405939317127567,
-   "p50": 0.1760494862469193,
-   "p75": 0.2107354012781664,
-   "p95": 0.2606965136988116,
+   "p5": 0.0879233017639781,
+   "p25": 0.1401001454723679,
+   "p50": 0.1752627667134983,
+   "p75": 0.2104186669868807,
+   "p95": 0.2602764713438498,
    "P_xstar_ge_0.10": 0.921,
    "P_meets_at_0": 0.9995
   },
   "us_residual_2018_14C|True|CI_incineration|CORSIA 10%": {
-   "p5": 0.1805639038003697,
-   "p25": 0.2470101092364739,
-   "p50": 0.2923813596496647,
-   "p75": 0.333450175257717,
-   "p95": 0.3823808846630071,
+   "p5": 0.1803482706302595,
+   "p25": 0.2469627114034397,
+   "p50": 0.292272585115684,
+   "p75": 0.333276145845893,
+   "p95": 0.3821774669090245,
    "P_xstar_ge_0.10": 1.0,
    "P_meets_at_0": 1.0
   },
   "us_residual_2018_14C|True|CI_incineration|50%": {
-   "p5": 0.1805639038003697,
-   "p25": 0.2470101092364739,
-   "p50": 0.2923813596496647,
-   "p75": 0.333450175257717,
-   "p95": 0.3823808846630071,
+   "p5": 0.1803482706302595,
+   "p25": 0.2469627114034397,
+   "p50": 0.292272585115684,
+   "p75": 0.333276145845893,
+   "p95": 0.3821774669090245,
    "P_xstar_ge_0.10": 1.0,
    "P_meets_at_0": 1.0
   },
   "us_residual_2018_14C|True|CI_incineration|EU 65%": {
-   "p5": 0.1805639038003697,
-   "p25": 0.2470101092364739,
-   "p50": 0.2923813596496647,
-   "p75": 0.333450175257717,
-   "p95": 0.3823808846630071,
+   "p5": 0.1803482706302595,
+   "p25": 0.2469627114034397,
+   "p50": 0.292272585115684,
+   "p75": 0.333276145845893,
+   "p95": 0.3821774669090245,
    "P_xstar_ge_0.10": 1.0,
    "P_meets_at_0": 1.0
   },
   "us_residual_2018_14C|True|CI_incineration|EU 70%": {
-   "p5": 0.1805639038003697,
-   "p25": 0.2470101092364739,
-   "p50": 0.2923813596496647,
-   "p75": 0.333450175257717,
-   "p95": 0.3823808846630071,
+   "p5": 0.1803482706302595,
+   "p25": 0.2469627114034397,
+   "p50": 0.292272585115684,
+   "p75": 0.333276145845893,
+   "p95": 0.3821774669090245,
    "P_xstar_ge_0.10": 1.0,
    "P_meets_at_0": 1.0
   },
   "us_residual_2018_14C|True|CI_us_mix|CORSIA 10%": {
-   "p5": 0.1805639038003697,
-   "p25": 0.2470101092364739,
-   "p50": 0.2923813596496647,
-   "p75": 0.333450175257717,
-   "p95": 0.3823808846630071,
+   "p5": 0.1803482706302595,
+   "p25": 0.2469627114034397,
+   "p50": 0.292272585115684,
+   "p75": 0.333276145845893,
+   "p95": 0.3821774669090245,
    "P_xstar_ge_0.10": 1.0,
    "P_meets_at_0": 1.0
   },
   "us_residual_2018_14C|True|CI_us_mix|50%": {
-   "p5": 0.1805639038003697,
-   "p25": 0.2463711830526226,
-   "p50": 0.2891550532281316,
-   "p75": 0.3274233508625792,
-   "p95": 0.3709568545667819,
+   "p5": 0.1803482706302595,
+   "p25": 0.2463111639962031,
+   "p50": 0.2889914930760187,
+   "p75": 0.3272216965202048,
+   "p95": 0.370744653178816,
    "P_xstar_ge_0.10": 1.0,
    "P_meets_at_0": 1.0
   },
   "us_residual_2018_14C|True|CI_us_mix|EU 65%": {
-   "p5": 0.1726395096454246,
-   "p25": 0.2263860246511915,
-   "p50": 0.2625613659227315,
-   "p75": 0.2936480807717729,
-   "p95": 0.3364982352303496,
+   "p5": 0.1722815123584957,
+   "p25": 0.2259851370602045,
+   "p50": 0.2623367013070141,
+   "p75": 0.293444974589113,
+   "p95": 0.3360312915974988,
    "P_xstar_ge_0.10": 1.0,
    "P_meets_at_0": 1.0
   },
   "us_residual_2018_14C|True|CI_us_mix|EU 70%": {
-   "p5": 0.1621295459240303,
-   "p25": 0.2092627936649858,
-   "p50": 0.2438715906534155,
-   "p75": 0.2746355402423288,
-   "p95": 0.3210097426219038,
+   "p5": 0.1615941143406511,
+   "p25": 0.2088828366667898,
+   "p50": 0.2435816505653201,
+   "p75": 0.2742739481242736,
+   "p95": 0.3203596508700885,
    "P_xstar_ge_0.10": 0.9985,
    "P_meets_at_0": 1.0
   },
   "us_residual_2018_14C|True|corsia_actual_lec|CORSIA 10%": {
-   "p5": 0.0754244794096175,
-   "p25": 0.1152528522693114,
-   "p50": 0.1472514205126456,
-   "p75": 0.18390066149789,
-   "p95": 0.2363357958349118,
+   "p5": 0.0747516231689358,
+   "p25": 0.1147414339656038,
+   "p50": 0.147117655206217,
+   "p75": 0.1834987830096911,
+   "p95": 0.2358854516407482,
    "P_xstar_ge_0.10": 0.848,
    "P_meets_at_0": 1.0
   },
@@ -4334,29 +4334,29 @@
    "P_meets_at_0": 0.0
   },
   "us_residual_2018_14C|True|corsia_actual_lec_biocredit|CORSIA 10%": {
-   "p5": 0.1805639038003697,
-   "p25": 0.2470101092364739,
-   "p50": 0.2908121723989962,
-   "p75": 0.3258830533010877,
-   "p95": 0.366441045819495,
+   "p5": 0.1803482706302595,
+   "p25": 0.2469627114034397,
+   "p50": 0.2906782349863838,
+   "p75": 0.3255350372146268,
+   "p95": 0.365931001200381,
    "P_xstar_ge_0.10": 1.0,
    "P_meets_at_0": 1.0
   },
   "us_residual_2018_14C|True|corsia_actual_lec_biocredit|50%": {
-   "p5": 0.1069752669191212,
-   "p25": 0.1257296528051016,
-   "p50": 0.1397688247414331,
-   "p75": 0.1546540838954079,
-   "p95": 0.1770526914368928,
+   "p5": 0.1066068893033296,
+   "p25": 0.1249366851934208,
+   "p50": 0.1392817499827394,
+   "p75": 0.1544118967401083,
+   "p95": 0.1763243209985344,
    "P_xstar_ge_0.10": 0.9805,
    "P_meets_at_0": 1.0
   },
   "us_residual_2018_14C|True|corsia_default_lec|CORSIA 10%": {
    "p5": 0.0,
-   "p25": 0.0005785724156217,
-   "p50": 0.0098188319671882,
-   "p75": 0.0241866359832855,
-   "p95": 0.0428677306630178,
+   "p25": 0.0005495273058058,
+   "p50": 0.0094342519281811,
+   "p75": 0.0235655059161853,
+   "p95": 0.042566862392445,
    "P_xstar_ge_0.10": 0.0,
    "P_meets_at_0": 0.798
   },
@@ -4404,19 +4404,19 @@
  },
  "scenarios": {
   "base|us_residual_2018|CI_us_mix": {
-   "x_star": 0.2720951037325489,
+   "x_star": 0.2720701037324128,
    "status": "chlorine",
    "label": "Central case",
    "CI_at_0": -5.831936405492561
   },
   "base|us_residual_2018|CI_landfill": {
-   "x_star": 0.1781094512845578,
+   "x_star": 0.1780365642846304,
    "status": "cross",
    "label": "Central case",
    "CI_at_0": 8.156638817114949
   },
   "base|us_residual_2018|corsia_actual_landfill": {
-   "x_star": 0.0592244459483806,
+   "x_star": 0.0590819047064669,
    "status": "cross",
    "label": "Central case",
    "CI_at_0": 74.16849107987375
@@ -4428,49 +4428,49 @@
    "CI_at_0": -29.74222230119064
   },
   "base|us_residual_2018_14C|CI_landfill": {
-   "x_star": 0.2673970132423994,
+   "x_star": 0.2672529771409906,
    "status": "cross",
    "label": "Central case",
    "CI_at_0": -20.593153357337386
   },
   "base|us_residual_2018_14C|corsia_actual_landfill": {
-   "x_star": 0.1612997379850546,
+   "x_star": 0.1611517656983446,
    "status": "cross",
    "label": "Central case",
    "CI_at_0": 61.11824051212737
   },
   "base|waw3_HIC|CI_landfill": {
-   "x_star": 0.2929927119825236,
+   "x_star": 0.2928241167034844,
    "status": "cross",
    "label": "Central case",
    "CI_at_0": -48.20204583549244
   },
   "base|waw3_UMIC|CI_landfill": {
-   "x_star": 0.3213986948357906,
+   "x_star": 0.321358461198539,
    "status": "chlorine",
    "label": "Central case",
    "CI_at_0": -77.00029769170675
   },
   "base|waw3_LMIC|CI_landfill": {
-   "x_star": 0.3344876761185041,
+   "x_star": 0.3344048966362402,
    "status": "chlorine",
    "label": "Central case",
    "CI_at_0": -104.77684081506294
   },
   "base|waw3_LIC|CI_landfill": {
-   "x_star": 0.3662093297350547,
+   "x_star": 0.3659694594596782,
    "status": "cross",
    "label": "Central case",
    "CI_at_0": -172.29531165191668
   },
   "grid_clean|us_residual_2018|CI_us_mix": {
-   "x_star": 0.2720951037325489,
+   "x_star": 0.2720701037324128,
    "status": "chlorine",
    "label": "Clean grid (0.10 kg CO2e/kWh)",
    "CI_at_0": -5.9289136921478764
   },
   "grid_clean|us_residual_2018|CI_landfill": {
-   "x_star": 0.1342985362157964,
+   "x_star": 0.1341334266429169,
    "status": "cross",
    "label": "Clean grid (0.10 kg CO2e/kWh)",
    "CI_at_0": 13.639320170936566
@@ -4488,31 +4488,31 @@
    "CI_at_0": -30.871588518584016
   },
   "grid_clean|us_residual_2018_14C|CI_landfill": {
-   "x_star": 0.2230809724958202,
+   "x_star": 0.2230296505866487,
    "status": "cross",
    "label": "Clean grid (0.10 kg CO2e/kWh)",
    "CI_at_0": -16.325894514315916
   },
   "grid_clean|us_residual_2018_14C|corsia_actual_landfill": {
-   "x_star": 0.1976193175583906,
+   "x_star": 0.197566734019166,
    "status": "cross",
    "label": "Clean grid (0.10 kg CO2e/kWh)",
    "CI_at_0": 55.4018705284806
   },
   "grid_coal|us_residual_2018|CI_us_mix": {
-   "x_star": 0.2720951037325489,
+   "x_star": 0.2720701037324128,
    "status": "chlorine",
    "label": "Coal-heavy grid (0.70 kg CO2e/kWh)",
    "CI_at_0": -5.732999981733115
   },
   "grid_coal|us_residual_2018|CI_landfill": {
-   "x_star": 0.2362136949348106,
+   "x_star": 0.2360564929163054,
    "status": "cross",
    "label": "Coal-heavy grid (0.70 kg CO2e/kWh)",
    "CI_at_0": 2.5631962238221773
   },
   "grid_coal|us_residual_2018|corsia_actual_landfill": {
-   "x_star": 0.0421293108421134,
+   "x_star": 0.0419932553838363,
    "status": "cross",
    "label": "Coal-heavy grid (0.70 kg CO2e/kWh)",
    "CI_at_0": 75.98552690913489
@@ -4530,7 +4530,7 @@
    "CI_at_0": -24.9466194497128
   },
   "grid_coal|us_residual_2018_14C|corsia_actual_landfill": {
-   "x_star": 0.1539676562024682,
+   "x_star": 0.153888309520363,
    "status": "cross",
    "label": "Coal-heavy grid (0.70 kg CO2e/kWh)",
    "CI_at_0": 62.18603451455167
@@ -4572,55 +4572,55 @@
    "CI_at_0": 61.11824051212737
   },
   "cl_15|us_residual_2018|CI_us_mix": {
-   "x_star": 0.3187865207148401,
+   "x_star": 0.3186742618952982,
    "status": "cross",
    "label": "Chlorine cap 1.5 wt%",
    "CI_at_0": -5.831936405492561
   },
   "cl_15|us_residual_2018|CI_landfill": {
-   "x_star": 0.1781094512845578,
+   "x_star": 0.1780365642846304,
    "status": "cross",
    "label": "Chlorine cap 1.5 wt%",
    "CI_at_0": 8.156638817114949
   },
   "cl_15|us_residual_2018|corsia_actual_landfill": {
-   "x_star": 0.0592244459483806,
+   "x_star": 0.0590819047064669,
    "status": "cross",
    "label": "Chlorine cap 1.5 wt%",
    "CI_at_0": 74.16849107987375
   },
   "cl_15|us_residual_2018_14C|CI_us_mix": {
-   "x_star": 0.3935542349124374,
+   "x_star": 0.3934394640909114,
    "status": "cross",
    "label": "Chlorine cap 1.5 wt%",
    "CI_at_0": -29.74222230119064
   },
   "cl_15|us_residual_2018_14C|CI_landfill": {
-   "x_star": 0.2673970132423994,
+   "x_star": 0.2672529771409906,
    "status": "cross",
    "label": "Chlorine cap 1.5 wt%",
    "CI_at_0": -20.593153357337386
   },
   "cl_15|us_residual_2018_14C|corsia_actual_landfill": {
-   "x_star": 0.1612997379850546,
+   "x_star": 0.1611517656983446,
    "status": "cross",
    "label": "Chlorine cap 1.5 wt%",
    "CI_at_0": 61.11824051212737
   },
   "lf_minimal|us_residual_2018|CI_us_mix": {
-   "x_star": 0.2720951037325489,
+   "x_star": 0.2720701037324128,
    "status": "chlorine",
    "label": "Landfill: minimal gas collection",
    "CI_at_0": -26.84850382268245
   },
   "lf_minimal|us_residual_2018|CI_landfill": {
-   "x_star": 0.2709103433597339,
+   "x_star": 0.2708237686410808,
    "status": "cross",
    "label": "Landfill: minimal gas collection",
    "CI_at_0": -17.819838510531742
   },
   "lf_minimal|us_residual_2018|corsia_actual_landfill": {
-   "x_star": 0.2125370874791667,
+   "x_star": 0.2123921731396438,
    "status": "cross",
    "label": "Landfill: minimal gas collection",
    "CI_at_0": 53.37359708578008
@@ -4638,109 +4638,109 @@
    "CI_at_0": -52.27895975932357
   },
   "lf_minimal|us_residual_2018_14C|corsia_actual_landfill": {
-   "x_star": 0.2990083686926642,
+   "x_star": 0.2989833686925147,
    "status": "cross",
    "label": "Landfill: minimal gas collection",
    "CI_at_0": 35.727120853543326
   },
   "lf_minimal|waw3_HIC|CI_landfill": {
-   "x_star": 0.3516098742631915,
+   "x_star": 0.3515848742630157,
    "status": "chlorine",
    "label": "Landfill: minimal gas collection",
    "CI_at_0": -89.80577063017255
   },
   "lf_minimal|waw3_UMIC|CI_landfill": {
-   "x_star": 0.3213986948357906,
+   "x_star": 0.321358461198539,
    "status": "chlorine",
    "label": "Landfill: minimal gas collection",
    "CI_at_0": -121.35858595328058
   },
   "lf_minimal|waw3_LMIC|CI_landfill": {
-   "x_star": 0.3344876761185041,
+   "x_star": 0.3344048966362402,
    "status": "chlorine",
    "label": "Landfill: minimal gas collection",
    "CI_at_0": -153.09232951447055
   },
   "lf_minimal|waw3_LIC|CI_landfill": {
-   "x_star": 0.3901905698849595,
+   "x_star": 0.3901048919361345,
    "status": "chlorine",
    "label": "Landfill: minimal gas collection",
    "CI_at_0": -233.5863645435228
   },
   "lf_active|us_residual_2018|CI_us_mix": {
-   "x_star": 0.1857909729309282,
+   "x_star": 0.1856267919250493,
    "status": "cross",
    "label": "Landfill: active gas collection",
    "CI_at_0": 19.97230304375356
   },
   "lf_active|us_residual_2018|CI_landfill": {
-   "x_star": 0.0258588228808097,
+   "x_star": 0.0258323823615193,
    "status": "cross",
    "label": "Landfill: active gas collection",
    "CI_at_0": 40.05067877638316
   },
   "lf_active|us_residual_2018|corsia_actual_landfill": {
-   "x_star": 0.0421293108421134,
+   "x_star": 0.0419932553838363,
    "status": "cross",
    "label": "Landfill: active gas collection",
    "CI_at_0": 75.98552690913489
   },
   "lf_active|us_residual_2018_14C|CI_us_mix": {
-   "x_star": 0.2773906428661349,
+   "x_star": 0.2773343897417077,
    "status": "cross",
    "label": "Landfill: active gas collection",
    "CI_at_0": 0.5758563046283216
   },
   "lf_active|us_residual_2018_14C|CI_landfill": {
-   "x_star": 0.1342024156968692,
+   "x_star": 0.1340231708225964,
    "status": "cross",
    "label": "Landfill: active gas collection",
    "CI_at_0": 16.87999179945486
   },
   "lf_active|us_residual_2018_14C|corsia_actual_landfill": {
-   "x_star": 0.1539676562024682,
+   "x_star": 0.153888309520363,
    "status": "cross",
    "label": "Landfill: active gas collection",
    "CI_at_0": 62.18603451455167
   },
   "lf_active|waw3_HIC|CI_landfill": {
-   "x_star": 0.1555464862269785,
+   "x_star": 0.1553781897325872,
    "status": "cross",
    "label": "Landfill: active gas collection",
    "CI_at_0": 3.2665486549093283
   },
   "lf_active|waw3_UMIC|CI_landfill": {
-   "x_star": 0.1837744914517851,
+   "x_star": 0.1835352378134279,
    "status": "cross",
    "label": "Landfill: active gas collection",
    "CI_at_0": -12.020301023101537
   },
   "lf_active|waw3_LMIC|CI_landfill": {
-   "x_star": 0.2067452759161207,
+   "x_star": 0.2065275022136737,
    "status": "cross",
    "label": "Landfill: active gas collection",
    "CI_at_0": -28.556760544345448
   },
   "lf_active|waw3_LIC|CI_landfill": {
-   "x_star": 0.2320467478696513,
+   "x_star": 0.2317862045715838,
    "status": "cross",
    "label": "Landfill: active gas collection",
    "CI_at_0": -69.0301205254953
   },
   "lf_ipcc|us_residual_2018|CI_us_mix": {
-   "x_star": 0.2720951037325489,
+   "x_star": 0.2720701037324128,
    "status": "chlorine",
    "label": "Landfill: IPCC bulk decay (DOCf 0.5)",
    "CI_at_0": -12.72398098060093
   },
   "lf_ipcc|us_residual_2018|CI_landfill": {
-   "x_star": 0.2111254281298481,
+   "x_star": 0.2109644413656051,
    "status": "cross",
    "label": "Landfill: IPCC bulk decay (DOCf 0.5)",
    "CI_at_0": -0.3619282777189878
   },
   "lf_ipcc|us_residual_2018|corsia_actual_landfill": {
-   "x_star": 0.0592244459483806,
+   "x_star": 0.0590819047064669,
    "status": "cross",
    "label": "Landfill: IPCC bulk decay (DOCf 0.5)",
    "CI_at_0": 74.16849107987375
@@ -4752,55 +4752,55 @@
    "CI_at_0": -38.258474283362304
   },
   "lf_ipcc|us_residual_2018_14C|CI_landfill": {
-   "x_star": 0.2976638159989178,
+   "x_star": 0.2976073749123282,
    "status": "cross",
    "label": "Landfill: IPCC bulk decay (DOCf 0.5)",
    "CI_at_0": -31.119240807301544
   },
   "lf_ipcc|us_residual_2018_14C|corsia_actual_landfill": {
-   "x_star": 0.1612997379850546,
+   "x_star": 0.1611517656983446,
    "status": "cross",
    "label": "Landfill: IPCC bulk decay (DOCf 0.5)",
    "CI_at_0": 61.11824051212737
   },
   "lf_ipcc|waw3_HIC|CI_landfill": {
-   "x_star": 0.2517399709805112,
+   "x_star": 0.2516853541115808,
    "status": "cross",
    "label": "Landfill: IPCC bulk decay (DOCf 0.5)",
    "CI_at_0": -30.81436814692238
   },
   "lf_ipcc|waw3_UMIC|CI_landfill": {
-   "x_star": 0.2324053288551394,
+   "x_star": 0.2322033275405197,
    "status": "cross",
    "label": "Landfill: IPCC bulk decay (DOCf 0.5)",
    "CI_at_0": -31.51235618897278
   },
   "lf_ipcc|waw3_LMIC|CI_landfill": {
-   "x_star": 0.241165192770707,
+   "x_star": 0.2409163772674623,
    "status": "cross",
    "label": "Landfill: IPCC bulk decay (DOCf 0.5)",
    "CI_at_0": -44.55332447764712
   },
   "lf_ipcc|waw3_LIC|CI_landfill": {
-   "x_star": 0.244589490403768,
+   "x_star": 0.2443619283218344,
    "status": "cross",
    "label": "Landfill: IPCC bulk decay (DOCf 0.5)",
    "CI_at_0": -77.15289345697131
   },
   "lf_nostorage|us_residual_2018|CI_us_mix": {
-   "x_star": 0.2720951037325489,
+   "x_star": 0.2720701037324128,
    "status": "chlorine",
    "label": "Landfill carbon storage not counted",
    "CI_at_0": -48.96076640959866
   },
   "lf_nostorage|us_residual_2018|CI_landfill": {
-   "x_star": 0.2720951037325489,
+   "x_star": 0.2720701037324128,
    "status": "chlorine",
    "label": "Landfill carbon storage not counted",
    "CI_at_0": -45.15059506796019
   },
   "lf_nostorage|us_residual_2018|corsia_actual_landfill": {
-   "x_star": 0.0592244459483806,
+   "x_star": 0.0590819047064669,
    "status": "cross",
    "label": "Landfill carbon storage not counted",
    "CI_at_0": 74.16849107987375
@@ -4818,49 +4818,49 @@
    "CI_at_0": -84.79401162618463
   },
   "lf_nostorage|us_residual_2018_14C|corsia_actual_landfill": {
-   "x_star": 0.1612997379850546,
+   "x_star": 0.1611517656983446,
    "status": "cross",
    "label": "Landfill carbon storage not counted",
    "CI_at_0": 61.11824051212737
   },
   "lf_nostorage|waw3_HIC|CI_landfill": {
-   "x_star": 0.3516098742631915,
+   "x_star": 0.3515848742630157,
    "status": "chlorine",
    "label": "Landfill carbon storage not counted",
    "CI_at_0": -107.05835874746012
   },
   "lf_nostorage|waw3_UMIC|CI_landfill": {
-   "x_star": 0.3213986948357906,
+   "x_star": 0.321358461198539,
    "status": "chlorine",
    "label": "Landfill carbon storage not counted",
    "CI_at_0": -124.19639921008849
   },
   "lf_nostorage|waw3_LMIC|CI_landfill": {
-   "x_star": 0.3344876761185041,
+   "x_star": 0.3344048966362402,
    "status": "chlorine",
    "label": "Landfill carbon storage not counted",
    "CI_at_0": -151.19812934541244
   },
   "lf_nostorage|waw3_LIC|CI_landfill": {
-   "x_star": 0.3901905698849595,
+   "x_star": 0.3901048919361345,
    "status": "chlorine",
    "label": "Landfill carbon storage not counted",
    "CI_at_0": -220.10757052934312
   },
   "lf_storage_allC|us_residual_2018|CI_us_mix": {
-   "x_star": 0.2720951037325489,
+   "x_star": 0.2720701037324128,
    "status": "chlorine",
    "label": "Landfill: all undecomposed biogenic carbon counted as stored",
    "CI_at_0": 1.5558888426624842
   },
   "lf_storage_allC|us_residual_2018|CI_landfill": {
-   "x_star": 0.139720933676722,
+   "x_star": 0.1395468179983466,
    "status": "cross",
    "label": "Landfill: all undecomposed biogenic carbon counted as stored",
    "CI_at_0": 17.287990823834583
   },
   "lf_storage_allC|us_residual_2018|corsia_actual_landfill": {
-   "x_star": 0.0592244459483806,
+   "x_star": 0.0590819047064669,
    "status": "cross",
    "label": "Landfill: all undecomposed biogenic carbon counted as stored",
    "CI_at_0": 74.16849107987375
@@ -4872,55 +4872,55 @@
    "CI_at_0": -13.9897490496908
   },
   "lf_storage_allC|us_residual_2018_14C|CI_landfill": {
-   "x_star": 0.2036797718365671,
+   "x_star": 0.2035912161083179,
    "status": "cross",
    "label": "Landfill: all undecomposed biogenic carbon counted as stored",
    "CI_at_0": -1.123096418483572
   },
   "lf_storage_allC|us_residual_2018_14C|corsia_actual_landfill": {
-   "x_star": 0.1612997379850546,
+   "x_star": 0.1611517656983446,
    "status": "cross",
    "label": "Landfill: all undecomposed biogenic carbon counted as stored",
    "CI_at_0": 61.11824051212737
   },
   "lf_storage_allC|waw3_HIC|CI_landfill": {
-   "x_star": 0.2769182289937023,
+   "x_star": 0.2768604263481742,
    "status": "cross",
    "label": "Landfill: all undecomposed biogenic carbon counted as stored",
    "CI_at_0": -41.21988362847395
   },
   "lf_storage_allC|waw3_UMIC|CI_landfill": {
-   "x_star": 0.3169351962959315,
+   "x_star": 0.3167408694639297,
    "status": "cross",
    "label": "Landfill: all undecomposed biogenic carbon counted as stored",
    "CI_at_0": -71.97213974281613
   },
   "lf_storage_allC|waw3_LMIC|CI_landfill": {
-   "x_star": 0.3344876761185041,
+   "x_star": 0.3344048966362402,
    "status": "chlorine",
    "label": "Landfill: all undecomposed biogenic carbon counted as stored",
    "CI_at_0": -99.52661473429136
   },
   "lf_storage_allC|waw3_LIC|CI_landfill": {
-   "x_star": 0.3619892585802529,
+   "x_star": 0.3617337394847692,
    "status": "cross",
    "label": "Landfill: all undecomposed biogenic carbon counted as stored",
    "CI_at_0": -168.36717646608608
   },
   "lf_nopower|us_residual_2018|CI_us_mix": {
-   "x_star": 0.2720951037325489,
+   "x_star": 0.2720701037324128,
    "status": "chlorine",
    "label": "No power from landfill gas",
    "CI_at_0": -11.611618929332844
   },
   "lf_nopower|us_residual_2018|CI_landfill": {
-   "x_star": 0.2059469215117733,
+   "x_star": 0.2058287504882673,
    "status": "cross",
    "label": "No power from landfill gas",
    "CI_at_0": 1.0129512176483817
   },
   "lf_nopower|us_residual_2018|corsia_actual_landfill": {
-   "x_star": 0.1129998849024986,
+   "x_star": 0.1128475501325804,
    "status": "cross",
    "label": "No power from landfill gas",
    "CI_at_0": 67.85847945341862
@@ -4932,55 +4932,55 @@
    "CI_at_0": -36.73399946755012
   },
   "lf_nopower|us_residual_2018_14C|CI_landfill": {
-   "x_star": 0.2924990473882847,
+   "x_star": 0.2923598794318207,
    "status": "cross",
    "label": "No power from landfill gas",
    "CI_at_0": -29.23498993495768
   },
   "lf_nopower|us_residual_2018_14C|corsia_actual_landfill": {
-   "x_star": 0.2091258953199397,
+   "x_star": 0.2089899274469277,
    "status": "cross",
    "label": "No power from landfill gas",
    "CI_at_0": 53.47716683028304
   },
   "lf_nopower|waw3_HIC|CI_landfill": {
-   "x_star": 0.3176413466237311,
+   "x_star": 0.3174734417898343,
    "status": "cross",
    "label": "No power from landfill gas",
    "CI_at_0": -59.62453665388756
   },
   "lf_nopower|waw3_UMIC|CI_landfill": {
-   "x_star": 0.3213986948357906,
+   "x_star": 0.321358461198539,
    "status": "chlorine",
    "label": "No power from landfill gas",
    "CI_at_0": -89.66421488514038
   },
   "lf_nopower|waw3_LMIC|CI_landfill": {
-   "x_star": 0.3344876761185041,
+   "x_star": 0.3344048966362402,
    "status": "chlorine",
    "label": "No power from landfill gas",
    "CI_at_0": -118.84644999232272
   },
   "lf_nopower|waw3_LIC|CI_landfill": {
-   "x_star": 0.3851151560614614,
+   "x_star": 0.3848782231290072,
    "status": "cross",
    "label": "No power from landfill gas",
    "CI_at_0": -190.4646786683149
   },
   "lf_dumpsite|us_residual_2018|CI_us_mix": {
-   "x_star": 0.2720951037325489,
+   "x_star": 0.2720701037324128,
    "status": "chlorine",
    "label": "Unmanaged dumpsite (MCF 0.8, no gas capture)",
    "CI_at_0": -97.44505515701036
   },
   "lf_dumpsite|us_residual_2018|CI_landfill": {
-   "x_star": 0.2720951037325489,
+   "x_star": 0.2720701037324128,
    "status": "chlorine",
    "label": "Unmanaged dumpsite (MCF 0.8, no gas capture)",
    "CI_at_0": -105.07717595976106
   },
   "lf_dumpsite|us_residual_2018|corsia_actual_landfill": {
-   "x_star": 0.2720951037325489,
+   "x_star": 0.2720701037324128,
    "status": "chlorine",
    "label": "Unmanaged dumpsite (MCF 0.8, no gas capture)",
    "CI_at_0": 0.0
@@ -5004,43 +5004,43 @@
    "CI_at_0": 0.0
   },
   "lf_dumpsite|waw3_HIC|CI_landfill": {
-   "x_star": 0.3516098742631915,
+   "x_star": 0.3515848742630157,
    "status": "chlorine",
    "label": "Unmanaged dumpsite (MCF 0.8, no gas capture)",
    "CI_at_0": -229.33546505216708
   },
   "lf_dumpsite|waw3_UMIC|CI_landfill": {
-   "x_star": 0.3213986948357906,
+   "x_star": 0.321358461198539,
    "status": "chlorine",
    "label": "Unmanaged dumpsite (MCF 0.8, no gas capture)",
    "CI_at_0": -276.55018922515046
   },
   "lf_dumpsite|waw3_LMIC|CI_landfill": {
-   "x_star": 0.3344876761185041,
+   "x_star": 0.3344048966362402,
    "status": "chlorine",
    "label": "Unmanaged dumpsite (MCF 0.8, no gas capture)",
    "CI_at_0": -325.79910363118535
   },
   "lf_dumpsite|waw3_LIC|CI_landfill": {
-   "x_star": 0.3901905698849595,
+   "x_star": 0.3901048919361345,
    "status": "chlorine",
    "label": "Unmanaged dumpsite (MCF 0.8, no gas capture)",
    "CI_at_0": -456.9461509697157
   },
   "wgs_m100|us_residual_2018|CI_us_mix": {
-   "x_star": 0.2720951037325489,
+   "x_star": 0.2720701037324128,
    "status": "chlorine",
    "label": "WGS approach \u2212100 K",
    "CI_at_0": -5.777019658698263
   },
   "wgs_m100|us_residual_2018|CI_landfill": {
-   "x_star": 0.1785874993362567,
+   "x_star": 0.1785053688119114,
    "status": "cross",
    "label": "WGS approach \u2212100 K",
    "CI_at_0": 8.171931447805193
   },
   "wgs_m100|us_residual_2018|corsia_actual_landfill": {
-   "x_star": 0.0602949364363111,
+   "x_star": 0.0601468072539197,
    "status": "cross",
    "label": "WGS approach \u2212100 K",
    "CI_at_0": 74.06992466105842
@@ -5052,31 +5052,31 @@
    "CI_at_0": -29.614798920128152
   },
   "wgs_m100|us_residual_2018_14C|CI_landfill": {
-   "x_star": 0.2678206943597388,
+   "x_star": 0.267681519786081,
    "status": "cross",
    "label": "WGS approach \u2212100 K",
    "CI_at_0": -20.492671796622087
   },
   "wgs_m100|us_residual_2018_14C|corsia_actual_landfill": {
-   "x_star": 0.1622865752233965,
+   "x_star": 0.162137406623592,
    "status": "cross",
    "label": "WGS approach \u2212100 K",
    "CI_at_0": 61.02809350173737
   },
   "wgs_p100|us_residual_2018|CI_us_mix": {
-   "x_star": 0.2720951037325489,
+   "x_star": 0.2720701037324128,
    "status": "chlorine",
    "label": "WGS approach +100 K",
    "CI_at_0": -5.876455796771934
   },
   "wgs_p100|us_residual_2018|CI_landfill": {
-   "x_star": 0.177725060302866,
+   "x_star": 0.1776599796734715,
    "status": "cross",
    "label": "WGS approach +100 K",
    "CI_at_0": 8.144241531257041
   },
   "wgs_p100|us_residual_2018|corsia_actual_landfill": {
-   "x_star": 0.0583553992528383,
+   "x_star": 0.0582190540365802,
    "status": "cross",
    "label": "WGS approach +100 K",
    "CI_at_0": 74.2486807618073
@@ -5088,31 +5088,31 @@
    "CI_at_0": -29.845624623717598
   },
   "wgs_p100|us_residual_2018_14C|CI_landfill": {
-   "x_star": 0.2670567868933644,
+   "x_star": 0.2669091178292885,
    "status": "cross",
    "label": "WGS approach +100 K",
    "CI_at_0": -20.6746927629143
   },
   "wgs_p100|us_residual_2018_14C|corsia_actual_landfill": {
-   "x_star": 0.1605001001136102,
+   "x_star": 0.1603544638097217,
    "status": "cross",
    "label": "WGS approach +100 K",
    "CI_at_0": 61.19166542966469
   },
   "ref_t22|us_residual_2018|CI_us_mix": {
-   "x_star": 0.2720951037325489,
+   "x_star": 0.2720701037324128,
    "status": "chlorine",
    "label": "Refinery: de Klerk Table 22 design",
    "CI_at_0": -9.637881201879344
   },
   "ref_t22|us_residual_2018|CI_landfill": {
-   "x_star": 0.172016749813323,
+   "x_star": 0.171942685145396,
    "status": "cross",
    "label": "Refinery: de Klerk Table 22 design",
    "CI_at_0": 5.716792394747762
   },
   "ref_t22|us_residual_2018|corsia_actual_landfill": {
-   "x_star": 0.0066941232964622,
+   "x_star": 0.0065671905315761,
    "status": "cross",
    "label": "Refinery: de Klerk Table 22 design",
    "CI_at_0": 79.35560471752024
@@ -5124,31 +5124,31 @@
    "CI_at_0": -35.88040425094953
   },
   "ref_t22|us_residual_2018_14C|CI_landfill": {
-   "x_star": 0.2616455988659438,
+   "x_star": 0.2614794150740526,
    "status": "cross",
    "label": "Refinery: de Klerk Table 22 design",
    "CI_at_0": -25.83785416201212
   },
   "ref_t22|us_residual_2018_14C|corsia_actual_landfill": {
-   "x_star": 0.111500900027325,
+   "x_star": 0.1113443441306723,
    "status": "cross",
    "label": "Refinery: de Klerk Table 22 design",
    "CI_at_0": 65.34006769721586
   },
   "ref_diesel|us_residual_2018|CI_us_mix": {
-   "x_star": 0.2720951037325489,
+   "x_star": 0.2720701037324128,
    "status": "chlorine",
    "label": "Refinery keeps 12 % diesel",
    "CI_at_0": -5.173428173408958
   },
   "ref_diesel|us_residual_2018|CI_landfill": {
-   "x_star": 0.1798385844833642,
+   "x_star": 0.1797341171030872,
    "status": "cross",
    "label": "Refinery keeps 12 % diesel",
    "CI_at_0": 8.55913050319236
   },
   "ref_diesel|us_residual_2018|corsia_actual_landfill": {
-   "x_star": 0.0715686206690902,
+   "x_star": 0.0714946038412498,
    "status": "cross",
    "label": "Refinery keeps 12 % diesel",
    "CI_at_0": 73.11123097535344
@@ -5160,31 +5160,31 @@
    "CI_at_0": -28.63695893780012
   },
   "ref_diesel|us_residual_2018_14C|CI_landfill": {
-   "x_star": 0.268981181639508,
+   "x_star": 0.2688565525009671,
    "status": "cross",
    "label": "Refinery keeps 12 % diesel",
    "CI_at_0": -19.655334711718574
   },
   "ref_diesel|us_residual_2018_14C|corsia_actual_landfill": {
-   "x_star": 0.1729183667653382,
+   "x_star": 0.1728717682861605,
    "status": "cross",
    "label": "Refinery keeps 12 % diesel",
    "CI_at_0": 60.258409261613295
   },
   "agr_090|us_residual_2018|CI_us_mix": {
-   "x_star": 0.2720951037325489,
+   "x_star": 0.2720701037324128,
    "status": "chlorine",
    "label": "AGR removes 90 % of CO2",
    "CI_at_0": -0.8823949867308796
   },
   "agr_090|us_residual_2018|CI_landfill": {
-   "x_star": 0.1517408401752408,
+   "x_star": 0.15169629080818,
    "status": "cross",
    "label": "AGR removes 90 % of CO2",
    "CI_at_0": 13.106180235876629
   },
   "agr_090|us_residual_2018|corsia_actual_landfill": {
-   "x_star": 0.0325394547843053,
+   "x_star": 0.032404645340626,
    "status": "cross",
    "label": "AGR removes 90 % of CO2",
    "CI_at_0": 76.7046327418535
@@ -5196,25 +5196,169 @@
    "CI_at_0": -24.62196822685474
   },
   "agr_090|us_residual_2018_14C|CI_landfill": {
-   "x_star": 0.2432342682944768,
+   "x_star": 0.2430960387242609,
    "status": "cross",
    "label": "AGR removes 90 % of CO2",
    "CI_at_0": -15.472899283001484
   },
   "agr_090|us_residual_2018_14C|corsia_actual_landfill": {
-   "x_star": 0.1374005002333162,
+   "x_star": 0.137244562742195,
    "status": "cross",
    "label": "AGR removes 90 % of CO2",
    "CI_at_0": 63.2026481871197
   },
+  "slip_plastic|us_residual_2018|CI_us_mix": {
+   "x_star": 0.2720701037324128,
+   "status": "chlorine",
+   "label": "Reformer slip of CH4 and tar rises with the raw-gas hydrocarbons of the blend (relative to MSW alone)",
+   "CI_at_0": -5.831936405492561
+  },
+  "slip_plastic|us_residual_2018|CI_landfill": {
+   "x_star": 0.1780079192303714,
+   "status": "cross",
+   "label": "Reformer slip of CH4 and tar rises with the raw-gas hydrocarbons of the blend (relative to MSW alone)",
+   "CI_at_0": 8.156638817114949
+  },
+  "slip_plastic|us_residual_2018|corsia_actual_landfill": {
+   "x_star": 0.0579145648676011,
+   "status": "cross",
+   "label": "Reformer slip of CH4 and tar rises with the raw-gas hydrocarbons of the blend (relative to MSW alone)",
+   "CI_at_0": 74.16849107987375
+  },
+  "slip_plastic|us_residual_2018_14C|CI_us_mix": {
+   "x_star": 0.3014540129488259,
+   "status": "chlorine",
+   "label": "Reformer slip of CH4 and tar rises with the raw-gas hydrocarbons of the blend (relative to MSW alone)",
+   "CI_at_0": -29.74222230119064
+  },
+  "slip_plastic|us_residual_2018_14C|CI_landfill": {
+   "x_star": 0.2671981593926775,
+   "status": "cross",
+   "label": "Reformer slip of CH4 and tar rises with the raw-gas hydrocarbons of the blend (relative to MSW alone)",
+   "CI_at_0": -20.593153357337386
+  },
+  "slip_plastic|us_residual_2018_14C|corsia_actual_landfill": {
+   "x_star": 0.1572300990584586,
+   "status": "cross",
+   "label": "Reformer slip of CH4 and tar rises with the raw-gas hydrocarbons of the blend (relative to MSW alone)",
+   "CI_at_0": 61.11824051212737
+  },
+  "slip_biomass|us_residual_2018|CI_us_mix": {
+   "x_star": 0.2720701037324128,
+   "status": "chlorine",
+   "label": "Reformer slip of CH4 and tar scaled to raw-gas hydrocarbons relative to the biomass design case",
+   "CI_at_0": -8.473246820589143
+  },
+  "slip_biomass|us_residual_2018|CI_landfill": {
+   "x_star": 0.1777057527062611,
+   "status": "cross",
+   "label": "Reformer slip of CH4 and tar scaled to raw-gas hydrocarbons relative to the biomass design case",
+   "CI_at_0": 6.263095186759204
+  },
+  "slip_biomass|us_residual_2018|corsia_actual_landfill": {
+   "x_star": 0.0283744625235875,
+   "status": "cross",
+   "label": "Reformer slip of CH4 and tar scaled to raw-gas hydrocarbons relative to the biomass design case",
+   "CI_at_0": 76.95204821639582
+  },
+  "slip_biomass|us_residual_2018_14C|CI_us_mix": {
+   "x_star": 0.3014540129488259,
+   "status": "chlorine",
+   "label": "Reformer slip of CH4 and tar scaled to raw-gas hydrocarbons relative to the biomass design case",
+   "CI_at_0": -32.86721564542752
+  },
+  "slip_biomass|us_residual_2018_14C|CI_landfill": {
+   "x_star": 0.266945222598946,
+   "status": "cross",
+   "label": "Reformer slip of CH4 and tar scaled to raw-gas hydrocarbons relative to the biomass design case",
+   "CI_at_0": -23.328100099295657
+  },
+  "slip_biomass|us_residual_2018_14C|corsia_actual_landfill": {
+   "x_star": 0.1329844063796501,
+   "status": "cross",
+   "label": "Reformer slip of CH4 and tar scaled to raw-gas hydrocarbons relative to the biomass design case",
+   "CI_at_0": 62.92564476109687
+  },
+  "alpha_085|us_residual_2018|CI_us_mix": {
+   "x_star": 0.2720701037324128,
+   "status": "chlorine",
+   "label": "FT chain-growth probability 0.85",
+   "CI_at_0": -5.8941200701842345
+  },
+  "alpha_085|us_residual_2018|CI_landfill": {
+   "x_star": 0.1784152843524582,
+   "status": "cross",
+   "label": "FT chain-growth probability 0.85",
+   "CI_at_0": 8.094455152423281
+  },
+  "alpha_085|us_residual_2018|corsia_actual_landfill": {
+   "x_star": 0.0592726103550459,
+   "status": "cross",
+   "label": "FT chain-growth probability 0.85",
+   "CI_at_0": 74.15168977759933
+  },
+  "alpha_085|us_residual_2018_14C|CI_us_mix": {
+   "x_star": 0.3014540129488259,
+   "status": "chlorine",
+   "label": "FT chain-growth probability 0.85",
+   "CI_at_0": -29.804405965882307
+  },
+  "alpha_085|us_residual_2018_14C|CI_landfill": {
+   "x_star": 0.2676116389698653,
+   "status": "cross",
+   "label": "FT chain-growth probability 0.85",
+   "CI_at_0": -20.65533702202904
+  },
+  "alpha_085|us_residual_2018_14C|corsia_actual_landfill": {
+   "x_star": 0.1613343204680091,
+   "status": "cross",
+   "label": "FT chain-growth probability 0.85",
+   "CI_at_0": 61.10393230869151
+  },
+  "ch4sel_012|us_residual_2018|CI_us_mix": {
+   "x_star": 0.2720701037324128,
+   "status": "chlorine",
+   "label": "FT methane selectivity 12 %",
+   "CI_at_0": -6.877313244941217
+  },
+  "ch4sel_012|us_residual_2018|CI_landfill": {
+   "x_star": 0.1761651715000149,
+   "status": "cross",
+   "label": "FT methane selectivity 12 %",
+   "CI_at_0": 7.489957384895401
+  },
+  "ch4sel_012|us_residual_2018|corsia_actual_landfill": {
+   "x_star": 0.0427947463908262,
+   "status": "cross",
+   "label": "FT methane selectivity 12 %",
+   "CI_at_0": 75.64552041856656
+  },
+  "ch4sel_012|us_residual_2018_14C|CI_us_mix": {
+   "x_star": 0.3014540129488259,
+   "status": "chlorine",
+   "label": "FT methane selectivity 12 %",
+   "CI_at_0": -31.434177197169944
+  },
+  "ch4sel_012|us_residual_2018_14C|CI_landfill": {
+   "x_star": 0.2654800243242273,
+   "status": "cross",
+   "label": "FT methane selectivity 12 %",
+   "CI_at_0": -22.037426817979348
+  },
+  "ch4sel_012|us_residual_2018_14C|corsia_actual_landfill": {
+   "x_star": 0.1457394845847155,
+   "status": "cross",
+   "label": "FT methane selectivity 12 %",
+   "CI_at_0": 62.320442709314456
+  },
   "ftconv_060|us_residual_2018|CI_us_mix": {
-   "x_star": 0.2720951037325489,
+   "x_star": 0.2720701037324128,
    "status": "chlorine",
    "label": "FT CO conversion 60 %",
    "CI_at_0": -12.91651831670688
   },
   "ftconv_060|us_residual_2018|CI_landfill": {
-   "x_star": 0.1713949418880218,
+   "x_star": 0.1713080263546441,
    "status": "cross",
    "label": "FT CO conversion 60 %",
    "CI_at_0": 3.403486109668553
@@ -5232,31 +5376,31 @@
    "CI_at_0": -40.80744653004224
   },
   "ftconv_060|us_residual_2018_14C|CI_landfill": {
-   "x_star": 0.2610417264934852,
+   "x_star": 0.2608770335471075,
    "status": "cross",
    "label": "FT CO conversion 60 %",
    "CI_at_0": -30.13353276221345
   },
   "ftconv_060|us_residual_2018_14C|corsia_actual_landfill": {
-   "x_star": 0.0854491126720267,
+   "x_star": 0.0852913952116162,
    "status": "cross",
    "label": "FT CO conversion 60 %",
    "CI_at_0": 67.99662000896518
   },
   "ftconv_085|us_residual_2018|CI_us_mix": {
-   "x_star": 0.2720951037325489,
+   "x_star": 0.2720701037324128,
    "status": "chlorine",
    "label": "FT CO conversion 85 %",
    "CI_at_0": 1.6693856181461575
   },
   "ftconv_085|us_residual_2018|CI_landfill": {
-   "x_star": 0.1884838405271208,
+   "x_star": 0.1883151032468198,
    "status": "cross",
    "label": "FT CO conversion 85 %",
    "CI_at_0": 13.18938874264646
   },
   "ftconv_085|us_residual_2018|corsia_actual_landfill": {
-   "x_star": 0.2163724441348602,
+   "x_star": 0.2162512273291906,
    "status": "cross",
    "label": "FT CO conversion 85 %",
    "CI_at_0": 63.93004655480764
@@ -5268,7 +5412,7 @@
    "CI_at_0": -18.02610252946538
   },
   "ftconv_085|us_residual_2018_14C|CI_landfill": {
-   "x_star": 0.2770325963663805,
+   "x_star": 0.2769840107194504,
    "status": "cross",
    "label": "FT CO conversion 85 %",
    "CI_at_0": -10.491575163939164
@@ -5280,19 +5424,19 @@
    "CI_at_0": 52.7934770055195
   },
   "bio_ccs_credit|us_residual_2018|CI_us_mix": {
-   "x_star": 0.2720951037325489,
+   "x_star": 0.2720701037324128,
    "status": "chlorine",
    "label": "CORSIA: stored biogenic CO2 credited",
    "CI_at_0": -5.831936405492561
   },
   "bio_ccs_credit|us_residual_2018|CI_landfill": {
-   "x_star": 0.1781094512845578,
+   "x_star": 0.1780365642846304,
    "status": "cross",
    "label": "CORSIA: stored biogenic CO2 credited",
    "CI_at_0": 8.156638817114949
   },
   "bio_ccs_credit|us_residual_2018|corsia_actual_landfill": {
-   "x_star": 0.2720951037325489,
+   "x_star": 0.2720701037324128,
    "status": "chlorine",
    "label": "CORSIA: stored biogenic CO2 credited",
    "CI_at_0": 35.17449923596079
@@ -5304,7 +5448,7 @@
    "CI_at_0": -29.74222230119064
   },
   "bio_ccs_credit|us_residual_2018_14C|CI_landfill": {
-   "x_star": 0.2673970132423994,
+   "x_star": 0.2672529771409906,
    "status": "cross",
    "label": "CORSIA: stored biogenic CO2 credited",
    "CI_at_0": -20.593153357337386
@@ -5316,91 +5460,91 @@
    "CI_at_0": 10.132122394529349
   },
   "cl_org_low|us_residual_2018|CI_us_mix": {
-   "x_star": 0.3197585489727082,
+   "x_star": 0.3196590475140725,
    "status": "cross",
    "label": "Chlorine of non-plastic MSW 0.24 wt% (30 % of MSW chlorine)",
    "CI_at_0": -5.983006744518788
   },
   "cl_org_low|us_residual_2018|CI_landfill": {
-   "x_star": 0.1790933448922787,
+   "x_star": 0.1790018991390243,
    "status": "cross",
    "label": "Chlorine of non-plastic MSW 0.24 wt% (30 % of MSW chlorine)",
    "CI_at_0": 7.972763686860983
   },
   "cl_org_low|us_residual_2018|corsia_actual_landfill": {
-   "x_star": 0.0604505046720139,
+   "x_star": 0.0603019288592983,
    "status": "cross",
    "label": "Chlorine of non-plastic MSW 0.24 wt% (30 % of MSW chlorine)",
    "CI_at_0": 74.0464260712505
   },
   "cl_org_low|us_residual_2018_14C|CI_us_mix": {
-   "x_star": 0.3942166190426641,
+   "x_star": 0.394110171726576,
    "status": "cross",
    "label": "Chlorine of non-plastic MSW 0.24 wt% (30 % of MSW chlorine)",
    "CI_at_0": -29.770968096780532
   },
   "cl_org_low|us_residual_2018_14C|CI_landfill": {
-   "x_star": 0.2679948790459129,
+   "x_star": 0.2678579182410602,
    "status": "cross",
    "label": "Chlorine of non-plastic MSW 0.24 wt% (30 % of MSW chlorine)",
    "CI_at_0": -20.636417191894704
   },
   "cl_org_low|us_residual_2018_14C|corsia_actual_landfill": {
-   "x_star": 0.1621136732037357,
+   "x_star": 0.1619649387400442,
    "status": "cross",
    "label": "Chlorine of non-plastic MSW 0.24 wt% (30 % of MSW chlorine)",
    "CI_at_0": 61.0429320668669
   },
   "cl_org_high|us_residual_2018|CI_us_mix": {
-   "x_star": 0.0799289720705447,
+   "x_star": 0.0798936698392735,
    "status": "chlorine",
    "label": "Chlorine of non-plastic MSW 0.83 wt% (60 % of MSW chlorine)",
    "CI_at_0": -5.653340140246166
   },
   "cl_org_high|us_residual_2018|CI_landfill": {
-   "x_star": 0.0799289720705447,
+   "x_star": 0.0798936698392735,
    "status": "chlorine",
    "label": "Chlorine of non-plastic MSW 0.83 wt% (60 % of MSW chlorine)",
    "CI_at_0": 8.374017262298203
   },
   "cl_org_high|us_residual_2018|corsia_actual_landfill": {
-   "x_star": 0.0577712810043754,
+   "x_star": 0.0576397584986739,
    "status": "cross",
    "label": "Chlorine of non-plastic MSW 0.83 wt% (60 % of MSW chlorine)",
    "CI_at_0": 74.31281170899705
   },
   "cl_org_high|us_residual_2018_14C|CI_us_mix": {
-   "x_star": 0.1175684347236861,
+   "x_star": 0.1175193210422668,
    "status": "chlorine",
    "label": "Chlorine of non-plastic MSW 0.83 wt% (60 % of MSW chlorine)",
    "CI_at_0": -29.70813857667108
   },
   "cl_org_high|us_residual_2018_14C|CI_landfill": {
-   "x_star": 0.1175684347236861,
+   "x_star": 0.1175193210422668,
    "status": "chlorine",
    "label": "Chlorine of non-plastic MSW 0.83 wt% (60 % of MSW chlorine)",
    "CI_at_0": -20.541854916578664
   },
   "cl_org_high|us_residual_2018_14C|corsia_actual_landfill": {
-   "x_star": 0.1175684347236861,
+   "x_star": 0.1175193210422668,
    "status": "chlorine",
    "label": "Chlorine of non-plastic MSW 0.83 wt% (60 % of MSW chlorine)",
    "CI_at_0": 61.20755743153224
   },
   "gas_commercial|us_residual_2018|CI_us_mix": {
-   "x_star": 0.2720951037325489,
+   "x_star": 0.2720701037324128,
    "status": "chlorine",
    "label": "Gasifier calibrated to the commercial MSW gasifier (heat loss raised to match its CO2 share)",
    "CI_at_0": -26.330421949374
   },
   "gas_commercial|us_residual_2018|CI_landfill": {
-   "x_star": 0.2129305727556586,
+   "x_star": 0.2127622526778381,
    "status": "cross",
    "label": "Gasifier calibrated to the commercial MSW gasifier (heat loss raised to match its CO2 share)",
    "CI_at_0": -8.624607946315507
   },
   "gas_commercial|us_residual_2018|corsia_actual_landfill": {
-   "x_star": 0.0044045762244961,
+   "x_star": 0.0043082285651294,
    "status": "cross",
    "label": "Gasifier calibrated to the commercial MSW gasifier (heat loss raised to match its CO2 share)",
    "CI_at_0": 79.61925994109414
@@ -5418,13 +5562,13 @@
    "CI_at_0": -45.28343278956071
   },
   "gas_commercial|us_residual_2018_14C|corsia_actual_landfill": {
-   "x_star": 0.1076414481310641,
+   "x_star": 0.1075049394800849,
    "status": "cross",
    "label": "Gasifier calibrated to the commercial MSW gasifier (heat loss raised to match its CO2 share)",
    "CI_at_0": 66.09775738282661
   },
   "hv_inert|us_residual_2018|CI_us_mix": {
-   "x_star": 0.2733950079021391,
+   "x_star": 0.2733391933103761,
    "status": "cross",
    "label": "MSW heating value at GHGRP default (more fines)",
    "CI_at_0": -13.89048144586044
@@ -5436,37 +5580,37 @@
    "CI_at_0": 1.7950564531097202
   },
   "hv_inert|us_residual_2018|corsia_actual_landfill": {
-   "x_star": 0.0225153657670392,
+   "x_star": 0.022420147574123,
    "status": "cross",
    "label": "MSW heating value at GHGRP default (more fines)",
    "CI_at_0": 77.2628552542897
   },
   "hv_inert|us_residual_2018_14C|CI_us_mix": {
-   "x_star": 0.3380059839470032,
+   "x_star": 0.3377870594845062,
    "status": "cross",
    "label": "MSW heating value at GHGRP default (more fines)",
    "CI_at_0": -41.42550722540973
   },
   "hv_inert|us_residual_2018_14C|CI_landfill": {
-   "x_star": 0.2230544440898742,
+   "x_star": 0.2229761525242804,
    "status": "cross",
    "label": "MSW heating value at GHGRP default (more fines)",
    "CI_at_0": -30.888295644776708
   },
   "hv_inert|us_residual_2018_14C|corsia_actual_landfill": {
-   "x_star": 0.1072487134857254,
+   "x_star": 0.1070552540693237,
    "status": "cross",
    "label": "MSW heating value at GHGRP default (more fines)",
    "CI_at_0": 64.41118522917715
   },
   "hv_wet|us_residual_2018|CI_us_mix": {
-   "x_star": 0.2308967631745954,
+   "x_star": 0.2307296938690764,
    "status": "cross",
    "label": "MSW heating value at GHGRP default (wetter, more fines)",
    "CI_at_0": -1.8258115219825155
   },
   "hv_wet|us_residual_2018|CI_landfill": {
-   "x_star": 0.1053926565561631,
+   "x_star": 0.1051984609811211,
    "status": "cross",
    "label": "MSW heating value at GHGRP default (wetter, more fines)",
    "CI_at_0": 16.224713246366544
@@ -5478,27 +5622,27 @@
    "CI_at_0": 81.20288003971233
   },
   "hv_wet|us_residual_2018_14C|CI_us_mix": {
-   "x_star": 0.30822846536631,
+   "x_star": 0.3080289540316374,
    "status": "cross",
    "label": "MSW heating value at GHGRP default (wetter, more fines)",
    "CI_at_0": -31.83584346581721
   },
   "hv_wet|us_residual_2018_14C|CI_landfill": {
-   "x_star": 0.1926415809116473,
+   "x_star": 0.1924031051679005,
    "status": "cross",
    "label": "MSW heating value at GHGRP default (wetter, more fines)",
    "CI_at_0": -19.19473932356517
   },
   "hv_wet|us_residual_2018_14C|corsia_actual_landfill": {
-   "x_star": 0.0960818648407335,
+   "x_star": 0.0959458458130613,
    "status": "cross",
    "label": "MSW heating value at GHGRP default (wetter, more fines)",
    "CI_at_0": 66.01498743715979
   }
  },
  "landfill_sensitivity_range": {
-  "min": 0.0258588228808097,
-  "max": 0.3901905698849595
+  "min": 0.0258323823615193,
+  "max": 0.3901048919361345
  },
  "corsia_zero_plastic": {
   "us_residual_2018": {
@@ -5613,100 +5757,100 @@
   }
  },
  "xstar_by_polymer_landfill50_ccs": {
-  "us_residual_2018|PE": 0.153738266530224,
-  "us_residual_2018|PS": 0.1552013150262006,
-  "us_residual_2018|PET": 0.2330791626494071,
-  "us_residual_2018|PVC": 0.0032641170237577,
-  "us_residual_2018|us_residual_2018": 0.1781094512845578,
-  "us_residual_2018_14C|PE": 0.2342983212733476,
-  "us_residual_2018_14C|PS": 0.2362643834156122,
-  "us_residual_2018_14C|PET": 0.3385241836012765,
-  "us_residual_2018_14C|PVC": 0.0037676221074163,
-  "us_residual_2018_14C|us_residual_2018": 0.2673970132423994,
-  "waw3_HIC|PE": 0.2578239037050699,
-  "waw3_HIC|PS": 0.2599504697642378,
-  "waw3_HIC|PET": 0.3675475824914141,
-  "waw3_HIC|PVC": 0.0047314886014143,
-  "waw3_HIC|us_residual_2018": 0.2929927119825236,
-  "waw3_UMIC|PE": 0.288652873982168,
-  "waw3_UMIC|PS": 0.2908755695822044,
-  "waw3_UMIC|PET": 0.4042802263534559,
-  "waw3_UMIC|PVC": 0.0041521915510372,
-  "waw3_UMIC|us_residual_2018": 0.3213986948357987,
-  "waw3_LMIC|PE": 0.3087342311116336,
-  "waw3_LMIC|PS": 0.3110803912276322,
-  "waw3_LMIC|PET": 0.4275904609114337,
-  "waw3_LMIC|PVC": 0.0044109036127505,
-  "waw3_LMIC|us_residual_2018": 0.3344876761185116,
-  "waw3_LIC|PE": 0.3260571418880588,
-  "waw3_LIC|PS": 0.3285642148987158,
-  "waw3_LIC|PET": 0.4475423137279262,
-  "waw3_LIC|PVC": 0.0056081823919198,
-  "waw3_LIC|us_residual_2018": 0.3662093297350547
+  "us_residual_2018|PE": 0.1536236291137686,
+  "us_residual_2018|PS": 0.1550714735631868,
+  "us_residual_2018|PET": 0.2330280979773252,
+  "us_residual_2018|PVC": 0.0032361572312999,
+  "us_residual_2018|us_residual_2018": 0.1780365642846304,
+  "us_residual_2018_14C|PE": 0.2340962522514042,
+  "us_residual_2018_14C|PS": 0.2360735313612447,
+  "us_residual_2018_14C|PET": 0.3384575562231705,
+  "us_residual_2018_14C|PVC": 0.0037343652175868,
+  "us_residual_2018_14C|us_residual_2018": 0.2672529771409906,
+  "waw3_HIC|PE": 0.2576070359201806,
+  "waw3_HIC|PS": 0.2597295311059637,
+  "waw3_HIC|PET": 0.3674600906046342,
+  "waw3_HIC|PVC": 0.004688134396777,
+  "waw3_HIC|us_residual_2018": 0.2928241167034844,
+  "waw3_UMIC|PE": 0.2883866479461638,
+  "waw3_UMIC|PS": 0.2906447885173105,
+  "waw3_UMIC|PET": 0.4042133665063882,
+  "waw3_UMIC|PVC": 0.0040965327881183,
+  "waw3_UMIC|us_residual_2018": 0.321358461198539,
+  "waw3_LMIC|PE": 0.3084902983043063,
+  "waw3_LMIC|PS": 0.3108327700873705,
+  "waw3_LMIC|PET": 0.4275416761712043,
+  "waw3_LMIC|PVC": 0.0043453564668607,
+  "waw3_LMIC|us_residual_2018": 0.3344048966362402,
+  "waw3_LIC|PE": 0.3260095211796188,
+  "waw3_LIC|PS": 0.3284273854177063,
+  "waw3_LIC|PET": 0.4474805466547568,
+  "waw3_LIC|PVC": 0.0055256296288487,
+  "waw3_LIC|us_residual_2018": 0.3659694594596782
  },
  "xstar_by_polymer_corsia_ccs": {
-  "us_residual_2018|PE": 0.0535730227080849,
-  "us_residual_2018|PS": 0.0463525611808283,
-  "us_residual_2018|PET": 0.0609562159399336,
-  "us_residual_2018|PVC": 0.0032641170237577,
-  "us_residual_2018|us_residual_2018": 0.0592244459483806,
-  "us_residual_2018_14C|PE": 0.1474164618595886,
-  "us_residual_2018_14C|PS": 0.1290292897706083,
-  "us_residual_2018_14C|PET": 0.1642661170264505,
-  "us_residual_2018_14C|PVC": 0.0037676221074163,
-  "us_residual_2018_14C|us_residual_2018": 0.1612997379850546,
-  "waw3_HIC|PE": 0.2147016559905557,
-  "waw3_HIC|PS": 0.1977814970934941,
-  "waw3_HIC|PET": 0.2555042874590215,
-  "waw3_HIC|PVC": 0.0047314886014143,
-  "waw3_HIC|us_residual_2018": 0.2365912333088728,
-  "waw3_UMIC|PE": 0.2763551408647243,
-  "waw3_UMIC|PS": 0.2630974033026024,
-  "waw3_UMIC|PET": 0.3397623386649301,
-  "waw3_UMIC|PVC": 0.0041521915510372,
-  "waw3_UMIC|us_residual_2018": 0.3049207019594822,
-  "waw3_LMIC|PE": 0.3042855771711895,
-  "waw3_LMIC|PS": 0.2919810125589113,
-  "waw3_LMIC|PET": 0.3749801833836781,
-  "waw3_LMIC|PVC": 0.0044109036127505,
-  "waw3_LMIC|us_residual_2018": 0.3344876761185116,
-  "waw3_LIC|PE": 0.3289996100729142,
-  "waw3_LIC|PS": 0.3186426546808509,
-  "waw3_LIC|PET": 0.4080541404675316,
-  "waw3_LIC|PVC": 0.0056081823919198,
-  "waw3_LIC|us_residual_2018": 0.3620031763843649
+  "us_residual_2018|PE": 0.0534760572321556,
+  "us_residual_2018|PS": 0.0462398817336384,
+  "us_residual_2018|PET": 0.0608663256060693,
+  "us_residual_2018|PVC": 0.0032361572312999,
+  "us_residual_2018|us_residual_2018": 0.0590819047064669,
+  "us_residual_2018_14C|PE": 0.1473433693220963,
+  "us_residual_2018_14C|PS": 0.1289186631116837,
+  "us_residual_2018_14C|PET": 0.1641702070465238,
+  "us_residual_2018_14C|PVC": 0.0037343652175868,
+  "us_residual_2018_14C|us_residual_2018": 0.1611517656983446,
+  "waw3_HIC|PE": 0.214466443015001,
+  "waw3_HIC|PS": 0.1976988501961603,
+  "waw3_HIC|PET": 0.2554183683242645,
+  "waw3_HIC|PVC": 0.004688134396777,
+  "waw3_HIC|us_residual_2018": 0.2363995283864261,
+  "waw3_UMIC|PE": 0.2763051492363991,
+  "waw3_UMIC|PS": 0.2628445407420697,
+  "waw3_UMIC|PET": 0.3396282523345432,
+  "waw3_UMIC|PVC": 0.0040965327881183,
+  "waw3_UMIC|us_residual_2018": 0.3047913302544545,
+  "waw3_LMIC|PE": 0.304141645228446,
+  "waw3_LMIC|PS": 0.2917495627615047,
+  "waw3_LMIC|PET": 0.3749749999998125,
+  "waw3_LMIC|PVC": 0.0043453564668607,
+  "waw3_LMIC|us_residual_2018": 0.3344048966362402,
+  "waw3_LIC|PE": 0.3288479730811677,
+  "waw3_LIC|PS": 0.3184145832114539,
+  "waw3_LIC|PET": 0.4078948120741151,
+  "waw3_LIC|PVC": 0.0055256296288487,
+  "waw3_LIC|us_residual_2018": 0.361755741226399
  },
  "xstar_by_polymer_corsia_biocredit_ccs": {
-  "us_residual_2018|PE": 0.2562251038803659,
-  "us_residual_2018|PS": 0.2601882685863318,
-  "us_residual_2018|PET": 0.3589293766756611,
-  "us_residual_2018|PVC": 0.0032641170237577,
-  "us_residual_2018|us_residual_2018": 0.2720951037325521,
-  "us_residual_2018_14C|PE": 0.3353803705861282,
-  "us_residual_2018_14C|PS": 0.3398771822261137,
+  "us_residual_2018|PE": 0.2560759575985972,
+  "us_residual_2018|PS": 0.260019160225342,
+  "us_residual_2018|PET": 0.3588789373158857,
+  "us_residual_2018|PVC": 0.0032361572312999,
+  "us_residual_2018|us_residual_2018": 0.2720701037324128,
+  "us_residual_2018_14C|PE": 0.3351941692159233,
+  "us_residual_2018_14C|PS": 0.3397089455309038,
   "us_residual_2018_14C|PET": 0.4504103404146415,
-  "us_residual_2018_14C|PVC": 0.0037676221074163,
-  "us_residual_2018_14C|us_residual_2018": 0.3014540129488343,
-  "waw3_HIC|PE": 0.3452543285213522,
-  "waw3_HIC|PS": 0.3504743997609105,
-  "waw3_HIC|PET": 0.4629338426004925,
-  "waw3_HIC|PVC": 0.0047314886014143,
-  "waw3_HIC|us_residual_2018": 0.351609874263197,
-  "waw3_UMIC|PE": 0.3713835256380615,
-  "waw3_UMIC|PS": 0.3775022976877654,
-  "waw3_UMIC|PET": 0.4924889858458774,
-  "waw3_UMIC|PVC": 0.0041521915510372,
-  "waw3_UMIC|us_residual_2018": 0.3213986948357987,
-  "waw3_LMIC|PE": 0.3886004434295041,
-  "waw3_LMIC|PS": 0.3949833698242421,
-  "waw3_LMIC|PET": 0.5110368388290242,
-  "waw3_LMIC|PVC": 0.0044109036127505,
-  "waw3_LMIC|us_residual_2018": 0.3344876761185116,
+  "us_residual_2018_14C|PVC": 0.0037343652175868,
+  "us_residual_2018_14C|us_residual_2018": 0.3014540129488259,
+  "waw3_HIC|PE": 0.3451095250991696,
+  "waw3_HIC|PS": 0.3504493997607353,
+  "waw3_HIC|PET": 0.4628359808715216,
+  "waw3_HIC|PVC": 0.004688134396777,
+  "waw3_HIC|us_residual_2018": 0.3515848742630157,
+  "waw3_UMIC|PE": 0.3712617872615515,
+  "waw3_UMIC|PS": 0.3774255626567734,
+  "waw3_UMIC|PET": 0.4923925455763891,
+  "waw3_UMIC|PVC": 0.0040965327881183,
+  "waw3_UMIC|us_residual_2018": 0.321358461198539,
+  "waw3_LMIC|PE": 0.3883539008881908,
+  "waw3_LMIC|PS": 0.3948328060498283,
+  "waw3_LMIC|PET": 0.5109123163847861,
+  "waw3_LMIC|PVC": 0.0043453564668607,
+  "waw3_LMIC|us_residual_2018": 0.3344048966362402,
   "waw3_LIC|PE": 0.3998411431574195,
-  "waw3_LIC|PS": 0.4068746097934292,
-  "waw3_LIC|PET": 0.5234779852270363,
-  "waw3_LIC|PVC": 0.0056081823919198,
-  "waw3_LIC|us_residual_2018": 0.3901905698849665
+  "waw3_LIC|PS": 0.4066734753379558,
+  "waw3_LIC|PET": 0.5234399373526725,
+  "waw3_LIC|PVC": 0.0055256296288487,
+  "waw3_LIC|us_residual_2018": 0.3901048919361345
  },
  "fossil_jet_price_USD_GJ": {
   "2023": 20.6,
@@ -5770,229 +5914,453 @@
   "us_residual_2018_14C|CI_us_mix|50%": [
    {
     "param": "msw.organic_Cl",
-    "S1": 0.8732496866245949,
-    "S1_lo": 0.4476177426067685,
-    "S1_hi": 1.293836260174089,
-    "ST": 0.893042758928182,
-    "ST_lo": 0.8364040031811045,
-    "ST_hi": 0.9665387702192834
+    "S1": 0.8723938133395075,
+    "S1_lo": 0.4481559860947829,
+    "S1_hi": 1.292645057991983,
+    "ST": 0.8927106148276273,
+    "ST_lo": 0.8360941174854967,
+    "ST_hi": 0.9660186745911332
    },
    {
     "param": "plastic.ash",
-    "S1": 0.0624656787288125,
-    "S1_lo": -0.0607306742870553,
-    "S1_hi": 0.1860673798959138,
-    "ST": 0.072709986895897,
-    "ST_lo": 0.0653469886639283,
-    "ST_hi": 0.0809947533197067
+    "S1": 0.0630199819617377,
+    "S1_lo": -0.0601767780410391,
+    "S1_hi": 0.1864755173294799,
+    "ST": 0.0726814345095785,
+    "ST_lo": 0.0653327708855883,
+    "ST_hi": 0.0809707253178528
    },
    {
     "param": "lf_docf_scale",
-    "S1": -0.0074552436210637,
-    "S1_lo": -0.0932249487938999,
-    "S1_hi": 0.0855480638385533,
-    "ST": 0.0361427155814127,
-    "ST_lo": 0.0270044926575496,
-    "ST_hi": 0.0462782429554227
+    "S1": -0.0078205336816415,
+    "S1_lo": -0.0935048115677247,
+    "S1_hi": 0.0854134647491976,
+    "ST": 0.0364250641054078,
+    "ST_lo": 0.0272339577515157,
+    "ST_hi": 0.0466049004612879
    },
    {
     "param": "lf_capture",
-    "S1": -0.0139690846589774,
-    "S1_lo": -0.0833482829423056,
-    "S1_hi": 0.0498900028020031,
-    "ST": 0.0234007368522833,
-    "ST_lo": 0.0181771696325831,
-    "ST_hi": 0.0294200470736966
+    "S1": -0.0140406953304026,
+    "S1_lo": -0.0835591446023566,
+    "S1_hi": 0.0501867801679743,
+    "ST": 0.023627013995161,
+    "ST_lo": 0.0183585584870954,
+    "ST_hi": 0.0296356097781096
    },
    {
     "param": "food.moisture_ar",
-    "S1": 0.0156481604763484,
-    "S1_lo": -0.0276907276037773,
-    "S1_hi": 0.0556391462186232,
-    "ST": 0.0089158237718775,
-    "ST_lo": 0.0069231315120872,
-    "ST_hi": 0.0111810321620665
+    "S1": 0.0157201638167889,
+    "S1_lo": -0.0277854160119742,
+    "S1_hi": 0.0559553392273753,
+    "ST": 0.0090025717413232,
+    "ST_lo": 0.006985272402593,
+    "ST_hi": 0.0112873890129205
    },
    {
     "param": "eta_HP",
-    "S1": -0.0004226105046581,
-    "S1_lo": -0.0399895535891213,
-    "S1_hi": 0.0393152387404619,
-    "ST": 0.0078493449808662,
-    "ST_lo": 0.0057364539912333,
-    "ST_hi": 0.0102481930501094
+    "S1": -0.0003127163247287,
+    "S1_lo": -0.0399958156105869,
+    "S1_hi": 0.039538703887919,
+    "ST": 0.0079022024427513,
+    "ST_lo": 0.0057932325642465,
+    "ST_hi": 0.0102863516074393
+   }
+  ],
+  "us_residual_2018_14C|CI_us_mix|CI@x=0.2": [
+   {
+    "param": "lf_docf_scale",
+    "S1": 0.4545948114058652,
+    "S1_lo": 0.3483338125244382,
+    "S1_hi": 0.5665232752652738,
+    "ST": 0.4611998248730969,
+    "ST_lo": 0.4210384084908045,
+    "ST_hi": 0.5048251612189745
+   },
+   {
+    "param": "lf_capture",
+    "S1": 0.270891198098141,
+    "S1_lo": 0.1834767096086378,
+    "S1_hi": 0.3550580183110796,
+    "ST": 0.2836008298167468,
+    "ST_lo": 0.2587111031736983,
+    "ST_hi": 0.3079313212385723
+   },
+   {
+    "param": "food.moisture_ar",
+    "S1": 0.0761706328663522,
+    "S1_lo": 0.0284257157860651,
+    "S1_hi": 0.1273185273396337,
+    "ST": 0.0851225359103156,
+    "ST_lo": 0.0774799399926627,
+    "ST_hi": 0.093874813245659
+   },
+   {
+    "param": "eta_HP",
+    "S1": 0.0420778032317042,
+    "S1_lo": 0.0061231451539099,
+    "S1_hi": 0.0759343911432626,
+    "ST": 0.0412105681270332,
+    "ST_lo": 0.0371849437625063,
+    "ST_hi": 0.0454878084565787
+   },
+   {
+    "param": "agr_CO2_removal",
+    "S1": 0.0301579939464364,
+    "S1_lo": -0.0023322746006286,
+    "S1_hi": 0.0576289601640436,
+    "ST": 0.0294382344881808,
+    "ST_lo": 0.0268828095373502,
+    "ST_hi": 0.0327641746864428
+   },
+   {
+    "param": "ft_CO_conv",
+    "S1": 0.0214971674863295,
+    "S1_lo": -0.0038233395286982,
+    "S1_hi": 0.0487346201763669,
+    "ST": 0.0272634531412377,
+    "ST_lo": 0.0240346504720282,
+    "ST_hi": 0.0310121986796074
+   }
+  ],
+  "us_residual_2018_14C|corsia_actual_lec|CI@x=0.2": [
+   {
+    "param": "ft_CO_conv",
+    "S1": 0.6672290862584981,
+    "S1_lo": -0.4321706820042871,
+    "S1_hi": 1.8119404824047136,
+    "ST": 0.6673205545229878,
+    "ST_lo": 0.6220716503020531,
+    "ST_hi": 0.7172766471606326
+   },
+   {
+    "param": "food.moisture_ar",
+    "S1": 0.1124580867969903,
+    "S1_lo": -0.3800196451328919,
+    "S1_hi": 0.6044541717003612,
+    "ST": 0.1392302627488281,
+    "ST_lo": 0.1257281671553947,
+    "ST_hi": 0.1544508091348526
+   },
+   {
+    "param": "ref_lpg_fuelgas",
+    "S1": 0.0502227224403278,
+    "S1_lo": -0.2122982027815661,
+    "S1_hi": 0.3214655078861035,
+    "ST": 0.0361431905496708,
+    "ST_lo": 0.0328252574962542,
+    "ST_hi": 0.0398197652200775
+   },
+   {
+    "param": "agr_CO2_removal",
+    "S1": 0.029368859303205,
+    "S1_lo": -0.2232199774173389,
+    "S1_hi": 0.2701598456905049,
+    "ST": 0.0316264148569157,
+    "ST_lo": 0.0289631617459395,
+    "ST_hi": 0.0347691933978325
+   },
+   {
+    "param": "ch4_C_frac",
+    "S1": 0.0420120574477627,
+    "S1_lo": -0.1973378629044108,
+    "S1_hi": 0.2570261798437491,
+    "ST": 0.029590675539162,
+    "ST_lo": 0.0269007280671756,
+    "ST_hi": 0.0326131937673172
+   },
+   {
+    "param": "msw.food_factor",
+    "S1": 0.0055890323259617,
+    "S1_lo": -0.2123831773156594,
+    "S1_hi": 0.20094409582801,
+    "ST": 0.0210236417962094,
+    "ST_lo": 0.0187720809990286,
+    "ST_hi": 0.023928316478392
    }
   ],
   "us_residual_2018_14C|corsia_actual_lec|CORSIA 10%": [
    {
     "param": "ft_CO_conv",
-    "S1": 0.6227266672575283,
-    "S1_lo": 0.380823672959835,
-    "S1_hi": 0.8401710489039449,
-    "ST": 0.6315573088379098,
-    "ST_lo": 0.5879825946908926,
-    "ST_hi": 0.6814627484969658
+    "S1": 0.6221333865749192,
+    "S1_lo": 0.3810536649537914,
+    "S1_hi": 0.8386595929945285,
+    "ST": 0.6314088445721481,
+    "ST_lo": 0.5881998399538617,
+    "ST_hi": 0.6814260488476162
    },
    {
     "param": "food.moisture_ar",
-    "S1": 0.1568905041243481,
-    "S1_lo": 0.0454658801686197,
-    "S1_hi": 0.2700619459584517,
-    "ST": 0.1686989720635921,
-    "ST_lo": 0.1506427076509231,
-    "ST_hi": 0.1866265437066135
+    "S1": 0.1565413468730707,
+    "S1_lo": 0.0452568335118374,
+    "S1_hi": 0.2694709394328317,
+    "ST": 0.1686938780240564,
+    "ST_lo": 0.1507210215138979,
+    "ST_hi": 0.1865874947894279
    },
    {
     "param": "msw.organic_Cl",
-    "S1": 0.0061908524325868,
-    "S1_lo": -0.0419535626400838,
-    "S1_hi": 0.052594617491188,
-    "ST": 0.0350621443389073,
-    "ST_lo": 0.0226850767767146,
-    "ST_hi": 0.0501097555915835
+    "S1": 0.0058492126466158,
+    "S1_lo": -0.0420731728758515,
+    "S1_hi": 0.0518994087074998,
+    "ST": 0.0347952061950811,
+    "ST_lo": 0.0224575339065618,
+    "ST_hi": 0.0497255164433452
    },
    {
     "param": "ref_lpg_fuelgas",
-    "S1": 0.040105073148245,
-    "S1_lo": -0.010421464793544,
-    "S1_hi": 0.0879107895749894,
-    "ST": 0.0344056593496102,
-    "ST_lo": 0.0307984193356388,
-    "ST_hi": 0.0381373537075547
+    "S1": 0.0401878301163248,
+    "S1_lo": -0.0107192735527625,
+    "S1_hi": 0.0876761901517604,
+    "ST": 0.0344526510451799,
+    "ST_lo": 0.0308725054752518,
+    "ST_hi": 0.0381574772815461
    },
    {
     "param": "agr_CO2_removal",
-    "S1": 0.0154457562215442,
-    "S1_lo": -0.0325692084365722,
-    "S1_hi": 0.0606361949201,
-    "ST": 0.0315946050964294,
-    "ST_lo": 0.0287811018623351,
-    "ST_hi": 0.0348849910995495
+    "S1": 0.0150540896491053,
+    "S1_lo": -0.032887537507144,
+    "S1_hi": 0.0604638935958437,
+    "ST": 0.0316206403588022,
+    "ST_lo": 0.0288327176081438,
+    "ST_hi": 0.0349406840931155
    },
    {
     "param": "ch4_C_frac",
-    "S1": 0.045068228866867,
-    "S1_lo": 0.0020379592486384,
-    "S1_hi": 0.0910794493141891,
-    "ST": 0.0291431454991562,
-    "ST_lo": 0.0262256346200911,
-    "ST_hi": 0.0323094343603455
+    "S1": 0.0448015260838849,
+    "S1_lo": 0.0020142432010386,
+    "S1_hi": 0.0905975514549588,
+    "ST": 0.0292168101771897,
+    "ST_lo": 0.026259207875967,
+    "ST_hi": 0.0323861612103086
    }
   ],
   "us_residual_2018|CI_landfill|50%": [
    {
     "param": "lf_docf_scale",
-    "S1": 0.3641564745012923,
-    "S1_lo": 0.208286433559183,
-    "S1_hi": 0.4963534431160035,
-    "ST": 0.4087847445031717,
-    "ST_lo": 0.3708683901897982,
-    "ST_hi": 0.4484282094635939
+    "S1": 0.3641133677044359,
+    "S1_lo": 0.2088038287950389,
+    "S1_hi": 0.495884316537913,
+    "ST": 0.4090847920809887,
+    "ST_lo": 0.371158732756383,
+    "ST_hi": 0.4486211278349578
    },
    {
     "param": "lf_capture",
-    "S1": 0.2096154328126916,
-    "S1_lo": 0.0879824914504033,
-    "S1_hi": 0.329680438891978,
-    "ST": 0.2435759948699687,
-    "ST_lo": 0.2203763763564976,
-    "ST_hi": 0.2700953455711882
+    "S1": 0.2096848827970219,
+    "S1_lo": 0.0883132440224935,
+    "S1_hi": 0.3290930402777785,
+    "ST": 0.2437240830470234,
+    "ST_lo": 0.2206092649862966,
+    "ST_hi": 0.2701387852707122
    },
    {
     "param": "msw.organic_Cl",
-    "S1": 0.0550999868559386,
-    "S1_lo": -0.0300553960121716,
-    "S1_hi": 0.1398217070316011,
-    "ST": 0.1367620410617434,
-    "ST_lo": 0.1113055084818638,
-    "ST_hi": 0.1650649607009819
+    "S1": 0.0547762366197333,
+    "S1_lo": -0.0299754694868358,
+    "S1_hi": 0.1391779608442312,
+    "ST": 0.1358189648393852,
+    "ST_lo": 0.1104905746778943,
+    "ST_hi": 0.1639192641414752
    },
    {
     "param": "food.moisture_ar",
-    "S1": 0.1119672832486946,
-    "S1_lo": 0.0282526564799234,
-    "S1_hi": 0.2044307480554778,
-    "ST": 0.1312603325884413,
-    "ST_lo": 0.1174887140906616,
-    "ST_hi": 0.1456249817744918
+    "S1": 0.1124369612854034,
+    "S1_lo": 0.0289157955418695,
+    "S1_hi": 0.2044218186736303,
+    "ST": 0.1315074499570574,
+    "ST_lo": 0.1177308557284509,
+    "ST_hi": 0.1458594399241352
    },
    {
     "param": "msw.plastic_factor",
-    "S1": 0.0506901473321557,
-    "S1_lo": -0.009236101201053,
-    "S1_hi": 0.1094834667540023,
-    "ST": 0.052588681161963,
-    "ST_lo": 0.0475423038629262,
-    "ST_hi": 0.0580724572943341
+    "S1": 0.0504908459302229,
+    "S1_lo": -0.0093265917942864,
+    "S1_hi": 0.1087367911500517,
+    "ST": 0.0524351950251905,
+    "ST_lo": 0.0473898844498578,
+    "ST_hi": 0.0579211461177192
    },
    {
     "param": "eta_HP",
-    "S1": 0.0315399283475597,
-    "S1_lo": -0.0105417533717174,
-    "S1_hi": 0.0726255198985971,
-    "ST": 0.0277118197724653,
-    "ST_lo": 0.0247451286228315,
-    "ST_hi": 0.0310024813970709
+    "S1": 0.0319145789087493,
+    "S1_lo": -0.0101806111136695,
+    "S1_hi": 0.072770224652898,
+    "ST": 0.0277813085518268,
+    "ST_lo": 0.0247606499159129,
+    "ST_hi": 0.0310846110119386
+   }
+  ],
+  "us_residual_2018|CI_landfill|CI@x=0.2": [
+   {
+    "param": "lf_docf_scale",
+    "S1": 0.4176057130410154,
+    "S1_lo": 0.1887193587666964,
+    "S1_hi": 0.6851950507137605,
+    "ST": 0.4289246842201676,
+    "ST_lo": 0.3897733015673272,
+    "ST_hi": 0.4697541066289407
+   },
+   {
+    "param": "lf_capture",
+    "S1": 0.2391568963028649,
+    "S1_lo": 0.0518648088908584,
+    "S1_hi": 0.4288695206173332,
+    "ST": 0.2553772574753312,
+    "ST_lo": 0.2342364552871532,
+    "ST_hi": 0.2793390146580575
+   },
+   {
+    "param": "food.moisture_ar",
+    "S1": 0.1242921519431649,
+    "S1_lo": -0.0198546361673065,
+    "S1_hi": 0.2653591643186037,
+    "ST": 0.1372075073908284,
+    "ST_lo": 0.1236581507125011,
+    "ST_hi": 0.1518170296874237
+   },
+   {
+    "param": "msw.plastic_factor",
+    "S1": 0.0350333182798825,
+    "S1_lo": -0.0491369260523563,
+    "S1_hi": 0.1156405040636096,
+    "ST": 0.0418607209603906,
+    "ST_lo": 0.0377922637878857,
+    "ST_hi": 0.0463001456776987
+   },
+   {
+    "param": "eta_HP",
+    "S1": 0.0330755743161921,
+    "S1_lo": -0.0367029120307218,
+    "S1_hi": 0.0997685918200405,
+    "ST": 0.0322240760437792,
+    "ST_lo": 0.0291501033761302,
+    "ST_hi": 0.0358177158406498
+   },
+   {
+    "param": "agr_CO2_removal",
+    "S1": 0.0249371888947017,
+    "S1_lo": -0.0362889953722237,
+    "S1_hi": 0.0805838376097493,
+    "ST": 0.022608057479114,
+    "ST_lo": 0.0206598611302867,
+    "ST_hi": 0.0251926171854093
    }
   ],
   "us_residual_2018|CI_us_mix|50%": [
    {
     "param": "msw.organic_Cl",
-    "S1": 0.6782954173263265,
-    "S1_lo": 0.3961923207268474,
-    "S1_hi": 0.9748941868248472,
-    "ST": 0.7209252749572214,
-    "ST_lo": 0.6612694220222475,
-    "ST_hi": 0.7951892413962621
+    "S1": 0.6771476639603966,
+    "S1_lo": 0.3955400011674619,
+    "S1_hi": 0.97385189016425,
+    "ST": 0.7201061548078402,
+    "ST_lo": 0.6602808248246121,
+    "ST_hi": 0.7944702821819224
    },
    {
     "param": "lf_docf_scale",
-    "S1": 0.0432004486286838,
-    "S1_lo": -0.0763180789134209,
-    "S1_hi": 0.1596099301933925,
-    "ST": 0.1130332002783008,
-    "ST_lo": 0.0933272145846451,
-    "ST_hi": 0.1313610223139569
+    "S1": 0.0432085241725323,
+    "S1_lo": -0.076798634268762,
+    "S1_hi": 0.1601744128134259,
+    "ST": 0.1136616523864031,
+    "ST_lo": 0.093881784336755,
+    "ST_hi": 0.1320123196989801
    },
    {
     "param": "plastic.ash",
-    "S1": 0.0780748307574536,
-    "S1_lo": -0.0288277459661442,
-    "S1_hi": 0.1834086475918462,
-    "ST": 0.0837034964503584,
-    "ST_lo": 0.0749988675800677,
-    "ST_hi": 0.093807695925462
+    "S1": 0.0778436222463457,
+    "S1_lo": -0.0290735011289468,
+    "S1_hi": 0.1831693278132764,
+    "ST": 0.0836444455050379,
+    "ST_lo": 0.0749621350818725,
+    "ST_hi": 0.0937223958117615
    },
    {
     "param": "lf_capture",
-    "S1": 0.0371978740138017,
-    "S1_lo": -0.0670710774162015,
-    "S1_hi": 0.1198678231565093,
-    "ST": 0.0685314904978632,
-    "ST_lo": 0.0577785484143641,
-    "ST_hi": 0.0802742970584013
+    "S1": 0.0373830606998938,
+    "S1_lo": -0.0669926836582234,
+    "S1_hi": 0.1201533539640475,
+    "ST": 0.0688448878097554,
+    "ST_lo": 0.0581055788360284,
+    "ST_hi": 0.0806984447652736
    },
    {
     "param": "msw.plastic_factor",
-    "S1": 0.0514073570824056,
-    "S1_lo": -0.0360831407838522,
-    "S1_hi": 0.1359242841248185,
-    "ST": 0.0484788435312186,
-    "ST_lo": 0.0441097693826598,
-    "ST_hi": 0.0535382186668805
+    "S1": 0.0519304476346716,
+    "S1_lo": -0.0352392097794178,
+    "S1_hi": 0.136181699655403,
+    "ST": 0.0484217866812972,
+    "ST_lo": 0.0440810446632745,
+    "ST_hi": 0.0534808349186083
    },
    {
     "param": "food.moisture_ar",
-    "S1": 0.0098115016399634,
-    "S1_lo": -0.0720136022870707,
-    "S1_hi": 0.0820160989513569,
-    "ST": 0.0440733124948145,
-    "ST_lo": 0.0375825024895465,
-    "ST_hi": 0.0511197785705713
+    "S1": 0.0100489871005734,
+    "S1_lo": -0.0719286415539818,
+    "S1_hi": 0.0825955726799186,
+    "ST": 0.0442834191942932,
+    "ST_lo": 0.0377195835618623,
+    "ST_hi": 0.0513576878863617
+   }
+  ],
+  "us_residual_2018|CI_us_mix|CI@x=0.2": [
+   {
+    "param": "lf_docf_scale",
+    "S1": 0.3901295541111466,
+    "S1_lo": 0.2201599188005561,
+    "S1_hi": 0.5766625999004029,
+    "ST": 0.4003861802631603,
+    "ST_lo": 0.3647913178312055,
+    "ST_hi": 0.4392565067911457
+   },
+   {
+    "param": "lf_capture",
+    "S1": 0.2237398816030613,
+    "S1_lo": 0.0825716652772137,
+    "S1_hi": 0.3593811131800948,
+    "ST": 0.238385731594185,
+    "ST_lo": 0.2177814830850123,
+    "ST_hi": 0.260444017203199
+   },
+   {
+    "param": "food.moisture_ar",
+    "S1": 0.120655786704894,
+    "S1_lo": 0.0126740589640171,
+    "S1_hi": 0.2286218296003703,
+    "ST": 0.1331418948888469,
+    "ST_lo": 0.1208714604529511,
+    "ST_hi": 0.1471264697227344
+   },
+   {
+    "param": "eta_HP",
+    "S1": 0.0473847353071032,
+    "S1_lo": -0.0173072729992619,
+    "S1_hi": 0.1092837376471903,
+    "ST": 0.0459531676914084,
+    "ST_lo": 0.0414260540031954,
+    "ST_hi": 0.0507810483069832
+   },
+   {
+    "param": "msw.plastic_factor",
+    "S1": 0.0368228876930448,
+    "S1_lo": -0.0301474371571517,
+    "S1_hi": 0.0999580352379589,
+    "ST": 0.043731744612757,
+    "ST_lo": 0.0393820706307026,
+    "ST_hi": 0.0484426905149932
+   },
+   {
+    "param": "agr_CO2_removal",
+    "S1": 0.0331041940256146,
+    "S1_lo": -0.0241312534198952,
+    "S1_hi": 0.0831404642603743,
+    "ST": 0.0322402372407288,
+    "ST_lo": 0.0294768317059698,
+    "ST_hi": 0.0359180708840921
    }
   ]
  },
- "sobol_min_S1": -0.0139690846589774,
+ "sobol_min_S1": -0.0140406953304026,
  "hv_check": [
   {
    "variant": "central",
@@ -6011,19 +6379,19 @@
    "jet_GJ_per_t_raw_MSW": 3.772930027955879,
    "MFSP_x0_capture": 34.466364975602914,
    "MFSP_x0_nocapture": 30.85447312282633,
-   "xstar|CI_us_mix|50%": 0.2720951037325489,
+   "xstar|CI_us_mix|50%": 0.2720701037324128,
    "status|CI_us_mix|50%": "chlorine",
    "CI0|CI_us_mix": -5.831936405492561,
-   "xstar|CI_landfill|50%": 0.1781094512845578,
+   "xstar|CI_landfill|50%": 0.1780365642846304,
    "status|CI_landfill|50%": "cross",
    "CI0|CI_landfill": 8.156638817114949,
-   "xstar|CI_none|50%": 0.1155234260822244,
+   "xstar|CI_none|50%": 0.1153489819981879,
    "status|CI_none|50%": "cross",
    "CI0|CI_none": 22.06584241686204,
-   "xstar|corsia_actual_lec|CORSIA 10%": 0.0592244459483806,
+   "xstar|corsia_actual_lec|CORSIA 10%": 0.0590819047064669,
    "status|corsia_actual_lec|CORSIA 10%": "cross",
    "CI0|corsia_actual_lec": 74.16849107987375,
-   "xstar|corsia_actual_lec_biocredit|CORSIA 10%": 0.2720951037325489,
+   "xstar|corsia_actual_lec_biocredit|CORSIA 10%": 0.2720701037324128,
    "status|corsia_actual_lec_biocredit|CORSIA 10%": "chlorine",
    "CI0|corsia_actual_lec_biocredit": 35.17449923596079
   },
@@ -6047,13 +6415,13 @@
    "xstar|CI_us_mix|50%": 0.3014540129488259,
    "status|CI_us_mix|50%": "chlorine",
    "CI0|CI_us_mix": -29.74222230119064,
-   "xstar|CI_landfill|50%": 0.2673970132423994,
+   "xstar|CI_landfill|50%": 0.2672529771409906,
    "status|CI_landfill|50%": "cross",
    "CI0|CI_landfill": -20.593153357337386,
-   "xstar|CI_none|50%": 0.2161229503772161,
+   "xstar|CI_none|50%": 0.2159583703864676,
    "status|CI_none|50%": "cross",
    "CI0|CI_none": -5.907569273061557,
-   "xstar|corsia_actual_lec|CORSIA 10%": 0.1612997379850546,
+   "xstar|corsia_actual_lec|CORSIA 10%": 0.1611517656983446,
    "status|corsia_actual_lec|CORSIA 10%": "cross",
    "CI0|corsia_actual_lec": 61.11824051212737,
    "xstar|corsia_actual_lec_biocredit|CORSIA 10%": 0.3014540129488259,
@@ -6077,19 +6445,19 @@
    "jet_GJ_per_t_raw_MSW": 2.7133673105721474,
    "MFSP_x0_capture": 50.04212476484804,
    "MFSP_x0_nocapture": 45.53964538053617,
-   "xstar|CI_us_mix|50%": 0.2733950079021391,
+   "xstar|CI_us_mix|50%": 0.2733391933103761,
    "status|CI_us_mix|50%": "cross",
    "CI0|CI_us_mix": -13.89048144586044,
    "xstar|CI_landfill|50%": 0.1500692146318767,
    "status|CI_landfill|50%": "cross",
    "CI0|CI_landfill": 1.7950564531097202,
-   "xstar|CI_none|50%": 0.0951605034857209,
+   "xstar|CI_none|50%": 0.0949636895674603,
    "status|CI_none|50%": "cross",
    "CI0|CI_none": 18.480971949936677,
-   "xstar|corsia_actual_lec|CORSIA 10%": 0.0225153657670392,
+   "xstar|corsia_actual_lec|CORSIA 10%": 0.022420147574123,
    "status|corsia_actual_lec|CORSIA 10%": "cross",
    "CI0|corsia_actual_lec": 77.2628552542897,
-   "xstar|corsia_actual_lec_biocredit|CORSIA 10%": 0.240597545617522,
+   "xstar|corsia_actual_lec_biocredit|CORSIA 10%": 0.2403692862605646,
    "status|corsia_actual_lec_biocredit|CORSIA 10%": "cross",
    "CI0|corsia_actual_lec_biocredit": 29.446284071522776
   },
@@ -6110,19 +6478,19 @@
    "jet_GJ_per_t_raw_MSW": 2.4899325225658053,
    "MFSP_x0_capture": 52.22210961867745,
    "MFSP_x0_nocapture": 47.464717616397365,
-   "xstar|CI_us_mix|50%": 0.3380059839470032,
+   "xstar|CI_us_mix|50%": 0.3377870594845062,
    "status|CI_us_mix|50%": "cross",
    "CI0|CI_us_mix": -41.42550722540973,
-   "xstar|CI_landfill|50%": 0.2230544440898742,
+   "xstar|CI_landfill|50%": 0.2229761525242804,
    "status|CI_landfill|50%": "cross",
    "CI0|CI_landfill": -30.888295644776708,
-   "xstar|CI_none|50%": 0.1759620475284189,
+   "xstar|CI_none|50%": 0.1759215478816667,
    "status|CI_none|50%": "cross",
    "CI0|CI_none": -12.997860787269325,
-   "xstar|corsia_actual_lec|CORSIA 10%": 0.1072487134857254,
+   "xstar|corsia_actual_lec|CORSIA 10%": 0.1070552540693237,
    "status|corsia_actual_lec|CORSIA 10%": "cross",
    "CI0|corsia_actual_lec": 64.41118522917715,
-   "xstar|corsia_actual_lec_biocredit|CORSIA 10%": 0.31383727807511,
+   "xstar|corsia_actual_lec_biocredit|CORSIA 10%": 0.3136087000631544,
    "status|corsia_actual_lec_biocredit|CORSIA 10%": "cross",
    "CI0|corsia_actual_lec_biocredit": 0.595259152655369
   },
@@ -6143,19 +6511,19 @@
    "jet_GJ_per_t_raw_MSW": 2.722201473218372,
    "MFSP_x0_capture": 48.59017646077211,
    "MFSP_x0_nocapture": 44.18570148454876,
-   "xstar|CI_us_mix|50%": 0.2308967631745954,
+   "xstar|CI_us_mix|50%": 0.2307296938690764,
    "status|CI_us_mix|50%": "cross",
    "CI0|CI_us_mix": -1.8258115219825155,
-   "xstar|CI_landfill|50%": 0.1053926565561631,
+   "xstar|CI_landfill|50%": 0.1051984609811211,
    "status|CI_landfill|50%": "cross",
    "CI0|CI_landfill": 16.224713246366544,
-   "xstar|CI_none|50%": 0.0785742291957149,
+   "xstar|CI_none|50%": 0.0784267997589956,
    "status|CI_none|50%": "cross",
    "CI0|CI_none": 23.515624814503077,
    "xstar|corsia_actual_lec|CORSIA 10%": 0.0,
    "status|corsia_actual_lec|CORSIA 10%": "none",
    "CI0|corsia_actual_lec": 81.20288003971233,
-   "xstar|corsia_actual_lec_biocredit|CORSIA 10%": 0.2171196355890621,
+   "xstar|corsia_actual_lec_biocredit|CORSIA 10%": 0.2169014275544102,
    "status|corsia_actual_lec_biocredit|CORSIA 10%": "cross",
    "CI0|corsia_actual_lec_biocredit": 35.97675129246736
   },
@@ -6176,19 +6544,19 @@
    "jet_GJ_per_t_raw_MSW": 2.438396540741735,
    "MFSP_x0_capture": 51.27626243245527,
    "MFSP_x0_nocapture": 46.55402689180335,
-   "xstar|CI_us_mix|50%": 0.30822846536631,
+   "xstar|CI_us_mix|50%": 0.3080289540316374,
    "status|CI_us_mix|50%": "cross",
    "CI0|CI_us_mix": -31.83584346581721,
-   "xstar|CI_landfill|50%": 0.1926415809116473,
+   "xstar|CI_landfill|50%": 0.1924031051679005,
    "status|CI_landfill|50%": "cross",
    "CI0|CI_landfill": -19.19473932356517,
-   "xstar|CI_none|50%": 0.1702406037063151,
+   "xstar|CI_none|50%": 0.1700541871574261,
    "status|CI_none|50%": "cross",
    "CI0|CI_none": -11.66416093900956,
-   "xstar|corsia_actual_lec|CORSIA 10%": 0.0960818648407335,
+   "xstar|corsia_actual_lec|CORSIA 10%": 0.0959458458130613,
    "status|corsia_actual_lec|CORSIA 10%": "cross",
    "CI0|corsia_actual_lec": 66.01498743715979,
-   "xstar|corsia_actual_lec_biocredit|CORSIA 10%": 0.3041443226140951,
+   "xstar|corsia_actual_lec_biocredit|CORSIA 10%": 0.3040172457561063,
    "status|corsia_actual_lec_biocredit|CORSIA 10%": "cross",
    "CI0|corsia_actual_lec_biocredit": 2.5916044347016323
   }
@@ -6339,25 +6707,25 @@
   "us_residual_2018": {
    "credit_x0_storage_counted_g_MJ": -13.909203599747093,
    "credit_x0_storage_not_counted_g_MJ": -67.21643748482224,
-   "xstar_landfill_50_ccs_storage_counted": 0.1781094512845578,
-   "xstar_landfill_50_ccs_storage_not_counted": 0.2720951037325489,
-   "xstar_corsia_ccs_storage_counted": 0.0592244459483806,
-   "xstar_corsia_ccs_storage_not_counted": 0.0592244459483806,
+   "xstar_landfill_50_ccs_storage_counted": 0.1780365642846304,
+   "xstar_landfill_50_ccs_storage_not_counted": 0.2720701037324128,
+   "xstar_corsia_ccs_storage_counted": 0.0590819047064669,
+   "xstar_corsia_ccs_storage_not_counted": 0.0590819047064669,
    "source": "results/scenarios.csv (scenario lf_nostorage) and plant.run_case + lca.carbon_intensity with lf_count_storage = 0",
    "credit_x0_storage_allC_g_MJ": -4.777851593027455,
-   "xstar_landfill_50_ccs_storage_allC": 0.139720933676722,
-   "xstar_usmix_50_ccs_storage_allC": 0.2720951037325489
+   "xstar_landfill_50_ccs_storage_allC": 0.1395468179983466,
+   "xstar_usmix_50_ccs_storage_allC": 0.2720701037324128
   },
   "us_residual_2018_14C": {
    "credit_x0_storage_counted_g_MJ": -14.685584084275826,
    "credit_x0_storage_not_counted_g_MJ": -78.88644235312306,
-   "xstar_landfill_50_ccs_storage_counted": 0.2673970132423994,
+   "xstar_landfill_50_ccs_storage_counted": 0.2672529771409906,
    "xstar_landfill_50_ccs_storage_not_counted": 0.3014540129488259,
-   "xstar_corsia_ccs_storage_counted": 0.1612997379850546,
-   "xstar_corsia_ccs_storage_not_counted": 0.1612997379850546,
+   "xstar_corsia_ccs_storage_counted": 0.1611517656983446,
+   "xstar_corsia_ccs_storage_not_counted": 0.1611517656983446,
    "source": "results/scenarios.csv (scenario lf_nostorage) and plant.run_case + lca.carbon_intensity with lf_count_storage = 0",
    "credit_x0_storage_allC_g_MJ": 4.784472854577983,
-   "xstar_landfill_50_ccs_storage_allC": 0.2036797718365671,
+   "xstar_landfill_50_ccs_storage_allC": 0.2035912161083179,
    "xstar_usmix_50_ccs_storage_allC": 0.3014540129488259
   }
  },
@@ -6376,12 +6744,12 @@
   "jet_MJ_x0_central": 6.06064942830917,
   "MFSP_ccs_x0": 47.586578628175516,
   "xstar": {
-   "us_residual_2018|CI_us_mix": 0.2720951037325489,
-   "us_residual_2018|CI_landfill": 0.2129305727556586,
-   "us_residual_2018|corsia_actual_landfill": 0.0044045762244961,
+   "us_residual_2018|CI_us_mix": 0.2720701037324128,
+   "us_residual_2018|CI_landfill": 0.2127622526778381,
+   "us_residual_2018|corsia_actual_landfill": 0.0043082285651294,
    "us_residual_2018_14C|CI_us_mix": 0.3014540129488259,
    "us_residual_2018_14C|CI_landfill": 0.2999299953628355,
-   "us_residual_2018_14C|corsia_actual_landfill": 0.1076414481310641
+   "us_residual_2018_14C|corsia_actual_landfill": 0.1075049394800849
   },
   "status": {
    "us_residual_2018|CI_us_mix": "chlorine",

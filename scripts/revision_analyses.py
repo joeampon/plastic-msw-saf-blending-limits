@@ -273,7 +273,7 @@ def landfill_regime():
 
 
 def cl_components():
-    f = ROOT / "data" / "parameters" / "cl_components_literature.csv"
+    f = ROOT / "data" / "raw" / "chlorine" / "nbs1985_component_chlorine.csv"
     if not f.exists():
         return None
     lit = pd.read_csv(f, comment="#")
@@ -535,7 +535,33 @@ def line159():
     return df
 
 
-PARTS = ["plant", "fate", "c14", "regime", "cl", "tea", "dense", "dominance", "composition", "convergence", "line159"]
+def light_ends(pool):
+    spec = uq.ranged()
+    rng = np.random.default_rng(42)
+    V = uq.to_values(rng.random((2000, len(spec))), spec)
+    rows = []
+    for s_ in (0.04, 0.07, 0.08, 0.09, 0.095, 0.10, 0.11, 0.12):
+        for a in (0.85, 0.90, 0.92):
+            r = plant.run_case(US, MIX, 0.0, True, dict(p0, ft_CH4_sel=s_, ft_alpha=a))
+            rows.append({"ft_CH4_sel": s_, "ft_alpha": a, "jet_MJ_per_kg_dry": r["fuels_MJ"]["jet"], "liquids_MJ_per_kg_dry": sum(r["fuels_MJ"].values())})
+    res = pool.map(_le_one, list(V), chunksize=20)
+    df = pd.DataFrame(rows)
+    df["share_MC_draws_yield_responds_to_alpha"] = float(np.mean(res))
+    df.to_csv(RES / "rev_refinery_light_ends.csv", index=False, lineterminator="\n")
+    return df
+
+
+def _le_one(row):
+    spec = uq.ranged()
+    p, lp, tp = uq.param_sets(row, spec)
+    j1 = plant.run_case(US, MIX, 0.0, True, p)["fuels_MJ"]["jet"]
+    a2 = p["ft_alpha"] + 0.005 if p["ft_alpha"] < 0.915 else p["ft_alpha"] - 0.005
+    j2 = plant.run_case(US, MIX, 0.0, True, dict(p, ft_alpha=a2))["fuels_MJ"]["jet"]
+    fs.set_overrides({})
+    return abs(j1 - j2) > 1e-9
+
+
+PARTS = ["plant", "fate", "c14", "regime", "cl", "tea", "dense", "dominance", "composition", "convergence", "line159", "lightends"]
 
 
 def main():
@@ -573,6 +599,8 @@ def main():
             elif part == "convergence":
                 require("mc_limits.npz", "sobol_evals.npz")
                 convergence()
+            elif part == "lightends":
+                light_ends(pool)
             elif part == "line159":
                 require("mc_curves.npz")
                 line159()
