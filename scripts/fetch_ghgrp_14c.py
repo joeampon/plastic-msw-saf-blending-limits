@@ -56,7 +56,18 @@ def main():
         "IQR_without_0.60": np.percentile(v[~ex], [25, 75]).tolist(),
         "plant_median_of_medians": per.median().median(),
         "plant_median_without_0.60": df[~np.isclose(df.v, 0.60)].groupby("facility_id").v.median().median(),
+        "plant_medians_IQR": per.median().quantile([0.25, 0.75]).tolist(),
+        "plant_medians_min_max": [per.median().min(), per.median().max()],
+        "plant_mean_of_means": per.mean().mean(),
+        "plant_year_median_of_medians": df.groupby(["facility_id", "reporting_year"]).v.median().median(),
+        "share_samples_ge_0.594": float((v >= 0.594).mean()),
+        "share_plants_median_ge_0.594": float((per.median() >= 0.594).mean()),
+        "median_by_year": df.groupby("reporting_year").v.median().round(3).to_dict(),
     }
+    rng = np.random.default_rng(1)
+    meds = per.median().values
+    boot = [np.median(rng.choice(meds, len(meds))) for _ in range(2000)]
+    out["bootstrap_95ci_plant_median"] = np.percentile(boot, [2.5, 97.5]).tolist()
     print(json.dumps(out, indent=1, default=float))
 
 

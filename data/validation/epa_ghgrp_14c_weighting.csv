@@ -1,0 +1,22 @@
+statistic,value,note
+source,US EPA GHGRP Subpart C via Envirofacts table C_BIOGENIC_CO2_DETAILS,"same facility list and filter as epa_ghgrp_wte_biogenic_fraction.csv; re-extracted 7 Dec 2026 (13,430 table rows; 7,105 samples at 79 plants after the filter, identical to the 2 Oct 2026 extraction)"
+n_samples,7105,
+n_plants,79,
+n_plant_years,889,
+samples_per_plant_min_median_max,4 80 230,
+sample_median,0.600,each sample weighted equally (central case)
+sample_p25_p75,0.580 0.630,
+plant_median_of_medians,0.600,each plant weighted equally
+plant_medians_p25_p75,0.580 0.620,
+plant_medians_min_max,0.500 0.740,
+plant_mean_of_means,0.597,
+plant_weighted_median,0.600,each plant's samples weighted 1/n so that every plant carries equal weight
+plant_weighted_p25_p75,0.570 0.620,
+plant_year_median_of_medians,0.600,
+plant_median_without_0.60_values,0.595,
+bootstrap_95ci_plant_median,0.59 0.61,"2,000 resamples of plants"
+bootstrap_95ci_sample_median_cluster,0.60 0.61,"2,000 resamples of plants, all samples of a resampled plant kept"
+share_samples_at_or_above_0.594,0.606,0.594 = biogenic fraction at which the CORSIA default value of US residual MSW alone (with the landfill credit) equals the 80.1 g CO2e/MJ threshold (results/rev_c14.csv)
+share_samples_without_0.60_at_or_above_0.594,0.554,
+share_plants_median_at_or_above_0.594,0.595,
+median_by_year,2010 0.625; 2011 0.620; 2012 0.615; 2013 0.610; 2014 0.600; 2015 0.590; 2016 0.590; 2017 0.610; 2018 0.610; 2019 0.610; 2020 0.610; 2021 0.600; 2022 0.600; 2023 0.590,
