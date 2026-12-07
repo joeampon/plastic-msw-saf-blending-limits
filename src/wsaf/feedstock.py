@@ -22,7 +22,12 @@ def load_feed_params(overrides: dict | None = None) -> dict:
 def set_overrides(fp: dict | None) -> None:
     global _OV
     base = {r["name"]: float(r["value"]) for r in params.load("feed")}
-    _OV = {k: float(v) for k, v in (fp or {}).items() if k in base and abs(float(v) - base[k]) > 1e-12}
+    _OV = {
+        k: float(v)
+        for k, v in (fp or {}).items()
+        if (k in base and abs(float(v) - base[k]) > 1e-12)
+        or (k not in base and (k.endswith(".Cl") or (k.startswith("msw.") and k.endswith("_factor"))))
+    }
 
 
 def _ovkey():
@@ -91,7 +96,8 @@ def component_feed(component: str) -> Feed:
     r = rows[component]
     raw = {e: float(r[e]) for e in ELEMENTS}
     if component in ORGANIC_CL:
-        raw["Cl"] = _OV.get("msw.organic_Cl", _feed_base("msw.organic_Cl"))
+        base_cl = _OV.get("msw.organic_Cl", _feed_base("msw.organic_Cl"))
+        raw["Cl"] = _OV.get(f"{component.removesuffix('_14C')}.Cl", base_cl)
     tot = sum(raw.values())
     dry = {e: v / tot for e, v in raw.items()}
     params.note_use("msw_components", r, "component")
@@ -180,7 +186,8 @@ def _raw_archetype(name):
     return c
 
 
-def c14_plastic_factor(target=C14_TARGET_FOSSIL, region="us_residual_2018"):
+def c14_plastic_factor(target=None, region="us_residual_2018"):
+    target = C14_TARGET_FOSSIL if target is None else target
     key = (target, region, _ovkey())
     if key not in _K14:
         base = {C14_SWAP.get(k, k): v for k, v in _raw_archetype(C14_CALIBRATION_BASE).items()}

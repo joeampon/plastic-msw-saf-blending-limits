@@ -29,7 +29,8 @@ for vname, ov in variants.items():
     hr, lr, mr = hhv_ar("us_residual_2018")
     misc = fs.archetype("us_combusted_2018")["misc_inorganic"] / sum(fs.archetype("us_combusted_2018").values())
     for arch in (US, US14):
-        cur = {ccs: uq.curve(arch, MIX, ccs, XS, p0, lp0, tp0, cost=True) for ccs in (False, True)}
+        cases = {ccs: uq.Case(arch, MIX, ccs, p0, lp0) for ccs in (False, True)}
+        cur = {ccs: uq.curve(arch, MIX, ccs, XS, p0, lp0, tp0, cost=True, case=cases[ccs]) for ccs in (False, True)}
         r0 = plant.run_case(arch, MIX, 0.0, True, p0)
         out = {
             "variant": vname,
@@ -57,7 +58,8 @@ for vname, ov in variants.items():
             ("corsia_actual_lec_biocredit", True, "CORSIA 10%"),
         ):
             c = cur[ccs]
-            v, st = uq.x_star(XS, c[key], ev.threshold(thr, lp0), c["Cl"], p0["feed_Cl_max_dry"])
+            o = uq.limit_exact(cases[ccs], key, ev.threshold(thr, lp0), p0["feed_Cl_max_dry"], XS, c[key], c["Cl"])
+            v, st = o["x_star"], o["status"]
             out[f"xstar|{key}|{thr}"] = v
             out[f"status|{key}|{thr}"] = st
             out[f"CI0|{key}"] = float(c[key][0])

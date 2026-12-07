@@ -62,6 +62,14 @@ def _landfill_ch4_kg_per_kg_wet_msw(archetype, lp):
 def counterfactual_kg(r: dict, mode: str, lp: dict, scope: str = "both") -> float:
     if mode == "none":
         return 0.0
+    if "+" in mode:
+        m_msw, m_pl = mode.split("+")
+        em = 0.0
+        if scope in ("both", "msw"):
+            em += counterfactual_kg(r, m_msw, lp, "msw")
+        if scope in ("both", "plastic"):
+            em += counterfactual_kg(r, m_pl, lp, "plastic")
+        return em
     if mode == "us_mix":
         wp = lp["us_plastic_fate_landfill"] / (lp["us_plastic_fate_landfill"] + lp["us_plastic_fate_wte"])
         wm = lp["us_msw_fate_landfill"] / (lp["us_msw_fate_landfill"] + lp["us_msw_fate_wte"])

@@ -1,5 +1,6 @@
 from __future__ import annotations
 import numpy as np
+from scipy.optimize import brentq
 from scipy.stats import qmc
 from . import params, plant, lca, tea, policy, feedstock as fs
 
@@ -41,7 +42,7 @@ def param_sets(row, spec):
     return FILES["process"](ov["process"]), FILES["lca"](ov["lca"]), FILES["tea"](ov["tea"])
 
 
-def curve(arch, plastic, ccs, xs, p, lp, tp, cfs=("none", "landfill", "incineration", "us_mix"), cost=False):
+def curve(arch, plastic, ccs, xs, p, lp, tp, cfs=("none", "landfill", "incineration", "us_mix"), cost=False, case=None):
     out = {f"CI_{cf}": [] for cf in cfs}
     out.update(
         {
@@ -54,7 +55,7 @@ def curve(arch, plastic, ccs, xs, p, lp, tp, cfs=("none", "landfill", "incinerat
         }
     )
     for x in xs:
-        r = plant.run_case(arch, plastic, float(x), ccs, p)
+        r = case.run(x) if case is not None else plant.run_case(arch, plastic, float(x), ccs, p)
         for cf in cfs:
             out[f"CI_{cf}"].append(lca.carbon_intensity(r, lp, cf)["CI"])
         out["corsia_actual_lec"].append(policy.corsia(r, lp, "landfill", "actual")["LCEF"])
@@ -111,6 +112,90 @@ def x_star(xs, ci, thr, cl=None, cl_max=None, detail=False):
 def x_star_eq20(xs, ci, thr, cl=None, cl_max=None):
     v, st = x_star(xs, ci, thr, cl, cl_max)
     return 0.0 if st == "min" else v
+
+
+def metric(r, lp, p, name):
+    if name.startswith("CI_"):
+        return lca.carbon_intensity(r, lp, name[3:])["CI"]
+    if name == "corsia_actual_lec":
+        return policy.corsia(r, lp, "landfill", "actual")["LCEF"]
+    if name == "corsia_actual_lec_biocredit":
+        return policy.corsia(r, lp, "landfill", "actual", ccs_bio_credit=True)["LCEF"]
+    if name == "corsia_default_lec":
+        return policy.corsia(r, lp, "landfill", "default")["LCEF"]
+    if name.startswith("corsia_"):
+        parts = name.split("_")
+        bio = parts[2] == "biocredit"
+        return policy.corsia(r, lp, parts[-1], parts[1], ccs_bio_credit=bio)["LCEF"]
+    raise ValueError(f"unknown method {name!r}")
+
+
+class Case:
+    def __init__(self, arch, plastic, ccs, p, lp):
+        self.arch, self.plastic, self.ccs, self.p, self.lp = arch, plastic, ccs, p, lp
+        self._r = {}
+
+    def run(self, x):
+        x = float(x)
+        if x not in self._r:
+            self._r[x] = plant.run_case(self.arch, self.plastic, x, self.ccs, self.p)
+        return self._r[x]
+
+    def value(self, x, name):
+        return metric(self.run(x), self.lp, self.p, name)
+
+    def cl(self, x):
+        return self.run(x)["feed"].dry["Cl"]
+
+
+def _root(g, a, b, ga, gb, tol):
+    if ga == 0:
+        return a
+    if gb == 0:
+        return b
+    return brentq(g, a, b, xtol=tol, rtol=1e-12) if ga * gb < 0 else 0.5 * (a + b)
+
+
+def limit_exact(case, name, thr, cl_max, xs, ci=None, cl=None, tol=5e-5):
+    xs = np.asarray(xs, float)
+    ci = np.array([case.value(x, name) for x in xs]) if ci is None else np.asarray(ci, float)
+    cl = np.array([case.cl(x) for x in xs]) if cl is None else np.asarray(cl, float)
+    if cl_max is None or cl[0] > cl_max:
+        x_cl = np.inf if cl_max is None else 0.0
+    elif (cl <= cl_max).all():
+        x_cl = float(xs[-1])
+    else:
+        i = int(np.argmin(cl <= cl_max))
+        x_cl = _root(lambda x: case.cl(x) - cl_max, xs[i - 1], xs[i], cl[i - 1] - cl_max, cl[i] - cl_max, tol)
+
+    def cross(i):
+        return _root(lambda x: case.value(x, name) - thr, xs[i - 1], xs[i], ci[i - 1] - thr, ci[i] - thr, tol)
+
+    ok = ci <= thr
+    out = {"x_cl": x_cl, "x_min": np.nan, "x_max": np.nan}
+    if ok[0]:
+        x_c = float(xs[-1]) if ok.all() else cross(int(np.argmin(ok)))
+        st_c = "all" if ok.all() else "cross"
+        out.update(x_carbon=x_c, status_carbon=st_c, x_min=0.0, x_max=x_c, cls="from_zero")
+        if x_cl < x_c:
+            out.update(x_star=float(x_cl), status="chlorine")
+        else:
+            out.update(x_star=x_c, status=st_c)
+        out["x_eq20"] = out["x_star"]
+        return out
+    if not ok.any():
+        out.update(x_carbon=0.0, status_carbon="none", x_star=0.0, status="none", cls="none", x_eq20=0.0)
+        return out
+    j = int(np.argmax(ok))
+    x_min = cross(j)
+    rest = ok[j:]
+    x_max = float(xs[-1]) if rest.all() else cross(j + int(np.argmin(rest)))
+    out.update(x_carbon=x_max, status_carbon="min", x_min=x_min, x_max=x_max, x_eq20=0.0)
+    if x_min < x_cl:
+        out.update(status="min", cls="window", x_star=min(x_max, x_cl), x_max=min(x_max, x_cl))
+    else:
+        out.update(status="none", cls="none", x_star=0.0)
+    return out
 
 
 def saltelli(n, d, seed=0):

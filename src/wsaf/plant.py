@@ -54,6 +54,11 @@ def run_case(archetype: str, plastic: str, x: float, ccs: bool, p: dict) -> dict
         "msw_raw_per_kg_dry": (1 - x) * kg_ar_per_kg_dry / msw_residual_share,
         "recovered": {k: v * (1 - x) * kg_ar_per_kg_dry / msw_residual_share for k, v in recovered.items()},
     }
+    if p.get("reformer_slip_mode", 0) >= 1:
+        hb, hf = p["hc_C_frac_raw_bio"], p["hc_C_frac_raw_fossil"]
+        ref = hb if p["reformer_slip_mode"] >= 2 else hb * msw.bio_C + hf * (1 - msw.bio_C)
+        k = (hb * feed.bio_C + hf * (1 - feed.bio_C)) / ref
+        p = dict(p, ch4_C_frac=p["ch4_C_frac"] * k, tar_C_frac=p["tar_C_frac"] * k)
     gr = gz.run(feed, p)
     sr = sy.run(gr.gas, p)
     fshare = gr.gas_C_fossil_share

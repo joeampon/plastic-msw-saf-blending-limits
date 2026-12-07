@@ -102,29 +102,41 @@ METHODS = [f"CI_{cf}" for cf in CFS] + [
 def envelope_rows(g, keys, thr_map, clmax):
     out = []
     g = g.sort_values("x")
+    case = uq.Case(keys["archetype"], keys["plastic"], bool(keys["ccs"]), p0, lp0)
     for mth in METHODS:
         if mth not in g:
             continue
         for t, thr in thr_map.items():
             if mth.startswith("corsia") and t not in ("CORSIA 10%", "50%"):
                 continue
-            xs_c, st_c, _ = uq.x_star(g.x.values, g[mth].values, thr, detail=True)
-            xs_, st_, xm_ = uq.x_star(g.x.values, g[mth].values, thr, g.Cl_dry.values, clmax, detail=True)
+            o = uq.limit_exact(case, mth, thr, clmax, g.x.values, g[mth].values, g.Cl_dry.values)
+            xg, stg = uq.x_star(g.x.values, g[mth].values, thr, g.Cl_dry.values, clmax)
             out.append(
                 {
                     **keys,
                     "method": mth,
                     "target": t,
                     "threshold": thr,
-                    "x_star": xs_,
-                    "status": st_,
-                    "x_min": xm_,
-                    "x_star_carbon_only": xs_c,
-                    "status_carbon_only": st_c,
+                    "x_star": o["x_star"],
+                    "status": o["status"],
+                    "x_min": o["x_min"],
+                    "x_max": o["x_max"],
+                    "x_eq20": o["x_eq20"],
+                    "x_cl": o["x_cl"],
+                    "x_star_carbon_only": o["x_carbon"],
+                    "status_carbon_only": o["status_carbon"],
+                    "x_star_grid": xg,
+                    "status_grid": stg,
                     "CI_at_0": float(g[mth].values[0]),
                 }
             )
     return out
+
+
+def envelope_task(args_):
+    (a, pl, ccs), g = args_
+    fs.set_overrides({})
+    return envelope_rows(g, {"archetype": a, "plastic": pl, "ccs": ccs}, T, p0["feed_Cl_max_dry"])
 
 
 def _hl_commercial():
@@ -177,6 +189,22 @@ SCEN = [
     ),
     ("ref_diesel", "Refinery keeps 12 % diesel", {"ref_diesel": 0.12}, {}, False),
     ("agr_090", "AGR removes 90 % of CO2", {"agr_CO2_removal": 0.90}, {}, False),
+    (
+        "slip_plastic",
+        "Reformer slip of CH4 and tar rises with the raw-gas hydrocarbons of the blend (relative to MSW alone)",
+        {"reformer_slip_mode": 1},
+        {},
+        False,
+    ),
+    (
+        "slip_biomass",
+        "Reformer slip of CH4 and tar scaled to raw-gas hydrocarbons relative to the biomass design case",
+        {"reformer_slip_mode": 2},
+        {},
+        False,
+    ),
+    ("alpha_085", "FT chain-growth probability 0.85", {"ft_alpha": 0.85}, {}, False),
+    ("ch4sel_012", "FT methane selectivity 12 %", {"ft_CH4_sel": 0.12}, {}, False),
     ("ftconv_060", "FT CO conversion 60 %", {"ft_CO_conv": 0.60}, {}, False),
     ("ftconv_085", "FT CO conversion 85 %", {"ft_CO_conv": 0.85}, {}, False),
     ("bio_ccs_credit", "CORSIA: stored biogenic CO2 credited", {}, {}, True),
@@ -231,8 +259,9 @@ def scen_task(sc):
     out = []
     for a in ARCHS if key in LF_SCEN else (US, US14):
         rows = []
+        case = uq.Case(a, MIX, True, p, lp)
         for x in XS:
-            r = plant.run_case(a, MIX, float(x), True, p)
+            r = case.run(x)
             rows.append(
                 {
                     "x": x,
@@ -245,9 +274,11 @@ def scen_task(sc):
         g = pd.DataFrame(rows)
         cases = [c for c in SCEN_CASES if c[0] == a] or [(a, "CI_landfill", "50%")]
         for _, mth, t in cases:
-            v, st, xm = uq.x_star(
-                g.x.values, g[mth].values, ev.threshold(t, lp), g.Cl_dry.values, p["feed_Cl_max_dry"], detail=True
+            name = "corsia_actual_biocredit_landfill" if (bio and mth == "corsia_actual_landfill") else mth
+            o = uq.limit_exact(
+                case, name, ev.threshold(t, lp), p["feed_Cl_max_dry"], g.x.values, g[mth].values, g.Cl_dry.values
             )
+            v, st, xm = o["x_star"], o["status"], o["x_min"]
             out.append(
                 {
                     "scenario": key,
@@ -258,6 +289,8 @@ def scen_task(sc):
                     "x_star": v,
                     "status": st,
                     "x_min": xm,
+                    "x_star_carbon_only": o["x_carbon"],
+                    "status_carbon_only": o["status_carbon"],
                     "CI_at_0": float(g[mth].values[0]),
                 }
             )
@@ -270,12 +303,27 @@ XMC = np.round(np.arange(0, 0.901, 0.05), 3)
 MC_CASES = [(a, MIX, ccs) for a in (US, US14) for ccs in (False, True)]
 
 
+MC_KEYS = ["CI_none", "CI_landfill", "CI_incineration", "CI_us_mix", "corsia_actual_lec", "corsia_actual_lec_biocredit", "corsia_default_lec"]
+LIM_FIELDS = ["x_eq20", "x_star", "x_min", "x_max", "x_carbon", "x_cl"]
+CLS = {"from_zero": 0, "window": 1, "none": 2}
+
+
 def mc_one(row):
     p, lp, tp = uq.param_sets(row, spec)
     out = []
+    thr = {t: ev.threshold(t, lp) for t in ev.TARGETS}
     for a, pl, ccs in MC_CASES:
-        c = uq.curve(a, pl, ccs, XMC, p, lp, tp, cost=True)
-        out.append((c, p["feed_Cl_max_dry"], {t: ev.threshold(t, lp) for t in ev.TARGETS}))
+        case = uq.Case(a, pl, ccs, p, lp)
+        c = uq.curve(a, pl, ccs, XMC, p, lp, tp, cost=True, case=case)
+        lim = {}
+        for k in MC_KEYS:
+            for t in ev.TARGETS:
+                if k.startswith("corsia") and t not in ("CORSIA 10%", "50%"):
+                    continue
+                o = uq.limit_exact(case, k, thr[t], p["feed_Cl_max_dry"], XMC, c[k], c["Cl"])
+                lim[(k, t)] = [o[f] for f in LIM_FIELDS] + [CLS[o["cls"]]]
+        c["h2_limited"] = np.array([case.run(x)["ft_CO_conv_eff"] < p["ft_CO_conv"] - 1e-9 for x in XMC])
+        out.append((c, p["feed_Cl_max_dry"], thr, lim))
     return out
 
 
@@ -288,14 +336,23 @@ SOB_CASES = [
 XS_S = np.round(np.arange(0, 0.901, 0.05), 3)
 
 
+SOB_CI = [(US, "CI_landfill", 0.2), (US, "CI_us_mix", 0.2), (US14, "CI_us_mix", 0.2), (US14, "corsia_actual_lec", 0.2)]
+SOB_COLS = [f"{a}|{k}|{t}" for a, k, t in SOB_CASES] + [f"{a}|{k}|CI@x={x}" for a, k, x in SOB_CI]
+
+
 def sob_one(row):
     p, lp, tp = uq.param_sets(row, spec)
     res, cache = [], {}
     for a, k, t in SOB_CASES:
         if a not in cache:
-            cache[a] = uq.curve(a, MIX, True, XS_S, p, lp, tp, cost=False)
-        c = cache[a]
-        res.append(uq.x_star_eq20(XS_S, c[k], ev.threshold(t, lp), c["Cl"], p["feed_Cl_max_dry"]))
+            case = uq.Case(a, MIX, True, p, lp)
+            cache[a] = (uq.curve(a, MIX, True, XS_S, p, lp, tp, cost=False, case=case), case)
+        c, case = cache[a]
+        o = uq.limit_exact(case, k, ev.threshold(t, lp), p["feed_Cl_max_dry"], XS_S, c[k], c["Cl"])
+        res.append(o["x_eq20"])
+    for a, k, x in SOB_CI:
+        c, case = cache[a]
+        res.append(float(c[k][int(np.argmin(np.abs(XS_S - x)))]))
     return res
 
 
@@ -352,10 +409,9 @@ def main():
         if not (RES / "grid.csv").exists():
             raise SystemExit("results/grid.csv is missing: run the grid step first (--only grid,envelope)")
         grid = pd.read_csv(RES / "grid.csv")
-        env = []
-        for (a, pl, ccs), g in grid.groupby(["archetype", "plastic", "ccs"]):
-            env += envelope_rows(g, {"archetype": a, "plastic": pl, "ccs": ccs}, T, p0["feed_Cl_max_dry"])
-        env = pd.DataFrame(env)
+        with Pool(jobs, initializer=_quiet_worker) as pool:
+            env = pool.map(envelope_task, list(grid.groupby(["archetype", "plastic", "ccs"])))
+        env = pd.DataFrame([r for block in env for r in block])
         env.to_csv(RES / "envelope.csv", index=False, lineterminator="\n")
         log(f"envelope {len(env)} rows  {time.time() - t0:.0f}s")
 
@@ -387,18 +443,31 @@ def main():
             **{f"thr_{t}": thr[t] for t in thr},
             **arr,
         )
+        lim_keys = list(mc[0][0][3].keys())
+        lim = np.array([[[s[i][3][kt] for kt in lim_keys] for i in range(len(MC_CASES))] for s in mc])
+        np.savez_compressed(
+            RES / "mc_limits.npz",
+            fields=np.array(LIM_FIELDS + ["cls"]),
+            keys=np.array([f"{k}|{t}" for k, t in lim_keys]),
+            cases=np.array([f"{a}|{pl}|{ccs}" for a, pl, ccs in MC_CASES]),
+            lim=lim,
+        )
         xs_rows = []
         for i, (a, pl, ccs) in enumerate(MC_CASES):
             for k in [k for k in keys if k.startswith(("CI_", "corsia_"))]:
                 for t in ev.TARGETS:
                     if k.startswith("corsia") and t not in ("CORSIA 10%", "50%"):
                         continue
-                    v = np.array(
+                    L = lim[:, i, lim_keys.index((k, t)), :]
+                    v = L[:, 0]
+                    vg = np.array(
                         [
                             uq.x_star_eq20(XMC, arr[k][n, i], thr[t][n], arr["Cl"][n, i], clmax[n])
                             for n in range(args.mc)
                         ]
                     )
+                    cls = L[:, -1]
+                    xw = L[cls == 1]
                     q = np.percentile(v, [5, 25, 50, 75, 95])
                     xs_rows.append(
                         {
@@ -415,6 +484,19 @@ def main():
                             "mean": float(np.mean(v)),
                             "P_xstar_ge_0.10": float(np.mean(v >= 0.10)),
                             "P_meets_at_0": float(np.mean(arr[k][:, i, 0] <= thr[t])),
+                            "n_from_zero": int(np.sum(cls == 0)),
+                            "n_window": int(np.sum(cls == 1)),
+                            "n_none": int(np.sum(cls == 2)),
+                            "window_xmin_p50": float(np.median(xw[:, 2])) if len(xw) else np.nan,
+                            "window_xmax_p50": float(np.median(xw[:, 3])) if len(xw) else np.nan,
+                            "p5_carbon_only": float(np.percentile(L[:, 4] * (cls == 0), 5)),
+                            "p50_carbon_only": float(np.percentile(L[:, 4] * (cls == 0), 50)),
+                            "p95_carbon_only": float(np.percentile(L[:, 4] * (cls == 0), 95)),
+                            "grid_p5": float(np.percentile(vg, 5)),
+                            "grid_p50": float(np.percentile(vg, 50)),
+                            "grid_p95": float(np.percentile(vg, 95)),
+                            "grid_max_abs_diff": float(np.max(np.abs(vg - v))),
+                            "grid_n_diff_gt_0.005": int(np.sum(np.abs(vg - v) > 0.005)),
                         }
                     )
         pd.DataFrame(xs_rows).to_csv(RES / "mc_xstar.csv", index=False, lineterminator="\n")
@@ -450,8 +532,9 @@ def main():
                 log(f"  sobol block {b0 // block_size + 1}/{-(-len(allV) // block_size)}  {time.time() - t0:.0f}s")
         fs_ = np.concatenate(blocks)
         n = args.sobol
+        np.savez_compressed(RES / "sobol_evals.npz", f=fs_, cols=np.array(SOB_COLS), n=n, d=D)
         sob = []
-        for j, (a, k, t) in enumerate(SOB_CASES):
+        for j, case_label in enumerate(SOB_COLS):
             f = fs_[:, j]
             fA, fB, fAB = f[:n], f[n : 2 * n], f[2 * n :].reshape(D, n)
             S1, ST, var = uq.sobol_indices(fA, fB, fAB)
@@ -467,7 +550,7 @@ def main():
             for i, (fl, name, *_r) in enumerate(spec):
                 sob.append(
                     {
-                        "case": f"{a}|{k}|{t}",
+                        "case": case_label,
                         "file": fl,
                         "param": name,
                         "S1": S1[i],
