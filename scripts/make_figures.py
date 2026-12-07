@@ -103,7 +103,7 @@ def sfig2():
     cols = [
         ("CI_landfill", "Physical (landfill)"),
         ("CI_us_mix", "Physical (US mix)"),
-        ("corsia", "CORSIA eligibility"),
+        ("corsia", "CORSIA threshold"),
     ]
     for r, arch in enumerate((US, US14)):
         for c, (key, title) in enumerate(cols):
@@ -158,7 +158,7 @@ def sfig2():
         loc="upper left",
         bbox_to_anchor=(0.765, 0.47),
         fontsize=S.FS_XS - 0.3,
-        title=f"CORSIA eligibility\n({THR['CORSIA 10%']:.1f} g CO₂e MJ⁻¹)",
+        title=f"CORSIA threshold\n({THR['CORSIA 10%']:.1f} g CO₂e MJ⁻¹)",
         title_fontsize=S.FS_XS,
         alignment="left",
     )
@@ -172,7 +172,7 @@ def sfig4():
     panels = [
         ("CI_us_mix", "Physical, US mix\n50% below 89"),
         ("CI_landfill", "Physical, landfill\n50% below 89"),
-        ("corsia_actual_landfill", f"CORSIA eligibility\nactual value, {THR['CORSIA 10%']:.1f}"),
+        ("corsia_actual_landfill", f"CORSIA threshold\nactual value, {THR['CORSIA 10%']:.1f}"),
     ]
     keys = [k for k in SCN.scenario.unique() if k != "base"]
     lab = dict(zip(SCN.scenario, SCN.label))

@@ -895,7 +895,7 @@ def fig8():
         lw=1.2,
         ls=(0, (4, 2)),
         zorder=0.8,
-        label=f"Eligibility limit, {THR['CORSIA 10%']:.1f}",
+        label=f"CORSIA threshold, {THR['CORSIA 10%']:.1f}",
     )
     ax.set_xticks(range(len(archs)), [S.ARCH_LAB[a].replace(" income", "\nincome").replace(" (", "\n(") for a in archs])
     ax.set_xlim(-0.5, len(archs) - 0.5)
@@ -1063,7 +1063,7 @@ def fig10():
         ("us_residual_2018|CI_landfill|50%", "Physical, landfilled (EPA)", S.CF["landfill"]),
         ("us_residual_2018|CI_us_mix|50%", "Physical, US fate mix (EPA)", S.CF["us_mix"]),
         ("us_residual_2018_14C|CI_us_mix|50%", "Physical, US fate mix (¹⁴C)", S.BASE[US14]),
-        ("us_residual_2018_14C|corsia_actual_lec|CORSIA 10%", "CORSIA eligibility (¹⁴C)", S.CAP[True]),
+        ("us_residual_2018_14C|corsia_actual_lec|CORSIA 10%", "CORSIA threshold (¹⁴C)", S.CAP[True]),
     ]
     cases = [c for c in cases if c[0] in set(SOB.case)]
     top = SOB.groupby("param").ST.max().sort_values(ascending=False).head(9).index.tolist()
@@ -1146,145 +1146,118 @@ PARTCOL = {
 }
 
 
+def _mc_at(arch, ccs, key, xv):
+    i_case = MC_CASES.index(f"{arch}|{MIX}|{ccs}")
+    arr = MC[key][:, i_case, :]
+    return np.array([np.interp(xv, MC["x"], row) for row in arr])
+
+
+SHORT = {"none": "None", "landfill": "Landfill", "us_mix": "US mix"}
+LIM_CASES = (("none", "No counterfactual"), ("landfill", "Otherwise landfilled"), ("us_mix", "US fate mix"))
+
+
 def fig11():
     tp = tea.load_tea_params()
-    fig = plt.figure(figsize=(S.W2, 100 * S.MM))
-    ax = fig.add_axes([0.085, 0.32, 0.25, 0.58])
-    xs = [0.0, 0.2, 0.4]
-    w = 0.38
-    ax.axhspan(JET_LO, JET_HI, color="#c0392b", alpha=0.18, lw=0, zorder=4)
-    ax.axhline(JET_HI, color="#c0392b", lw=1.0, ls=(0, (4, 2)), zorder=4)
-    ax.text(
-        2.62,
-        JET_HI,
-        f"{JET_HI:.1f}",
-        fontsize=S.FS_XS - 0.3,
-        color="#c0392b",
-        ha="left",
-        va="center",
-        zorder=5,
-        clip_on=False,
-    )
-    for k, ccs in enumerate((False, True)):
-        xb, lo, _, hi = mc_band(US, ccs, "MFSP")
-        d = sel(US, MIX, ccs)
-        for i, xv in enumerate(xs):
-            v = float(np.interp(xv, d.x, d.MFSP_USD_GJ))
-            l_ = float(np.interp(xv * 100, xb, lo))
-            h_ = float(np.interp(xv * 100, xb, hi))
-            xp = i + (k - 0.5) * w
-            ax.bar(
-                xp,
-                v,
-                w * 0.92,
-                color=S.CAP[ccs],
-                edgecolor="white",
-                lw=0.5,
-                label=("CO$_2$ capture" if ccs else "No capture") if i == 0 else None,
-            )
-            ax.errorbar([xp], [v], yerr=[[v - l_], [h_ - v]], fmt="none", ecolor="#262626", elinewidth=0.9, capsize=2.5)
-            ax.text(xp, h_ + 0.8, f"{v:.1f}", ha="center", va="bottom", fontsize=S.FS_XS - 0.3, fontweight="bold")
-    ax.set_xticks(range(3), ["0%", "20%", "40%"])
-    ax.set_xlabel("Added plastic (US resin mix)")
+    E_ = pd.read_csv(RES / "envelope.csv")
+    SW = pd.read_csv(RES / "rev_tea_sweep.csv")
+    HV = pd.read_csv(RES / "hv_check.csv")
+    jet_draw = MC["params"][:, list(MC["names"]).index("tea:fossil_jet_price")]
+    fig = plt.figure(figsize=(S.W2, 105 * S.MM))
+    ax = fig.add_axes([0.075, 0.30, 0.33, 0.58])
+    labels, w = [], 0.36
+    xpos = 0
+    for k, arch in enumerate((US, US14)):
+        d = sel(arch, MIX, True)
+        m0 = float(d.MFSP_USD_GJ.iloc[0])
+        b0 = _mc_at(arch, True, "MFSP", 0.0)
+        xp = xpos + (k - 0.5) * w
+        ax.bar(xp, m0, w * 0.92, color=S.BASE[arch], edgecolor="white", lw=0.5, label=S.BASE_SHORT[arch])
+        lo_, hi_ = np.percentile(b0, [5, 95])
+        ax.errorbar([xp], [m0], yerr=[[m0 - lo_], [hi_ - m0]], fmt="none", ecolor="#262626", elinewidth=0.9, capsize=2.5)
+        ax.text(xp, 9.0, f"{m0:.1f}", ha="center", va="bottom", fontsize=S.FS_XS - 1.2, color="white", rotation=90, fontweight="bold")
+        hv = HV[(HV.variant == "inert") & (HV.archetype == arch)].MFSP_x0_capture.iloc[0]
+        ax.plot(xp, hv, marker="v", ms=5, color="white", mec="#262626", mew=1.0, zorder=6, ls="",
+                label="Waste HHV 11.6 MJ kg$^{-1}$" if k == 0 else None)
+    labels.append("0%")
+    for j, (cf, lab) in enumerate(LIM_CASES):
+        xpos = j + 1
+        for k, arch in enumerate((US, US14)):
+            e = E_[(E_.archetype == arch) & (E_.plastic == MIX) & (E_.ccs) & (E_.method == f"CI_{cf}") & (E_.target == "50%")].iloc[0]
+            xs_ = float(e.x_star)
+            d = sel(arch, MIX, True)
+            mv = float(np.interp(xs_, d.x, d.MFSP_USD_GJ))
+            b = _mc_at(arch, True, "MFSP", xs_)
+            xp = xpos + (k - 0.5) * w
+            ax.bar(xp, mv, w * 0.92, color=S.BASE[arch], edgecolor="white", lw=0.5,
+                   hatch="////" if e.status == "chlorine" else None)
+            lo_, hi_ = np.percentile(b, [5, 95])
+            ax.errorbar([xp], [mv], yerr=[[mv - lo_], [hi_ - mv]], fmt="none", ecolor="#262626", elinewidth=0.9, capsize=2.5)
+            ax.text(xp, 9.0, f"{mv:.1f}", ha="center", va="bottom", fontsize=S.FS_XS - 1.2, color="white", rotation=90, fontweight="bold")
+            ax.text(xp, 1.2, f"{100 * xs_:.0f}%", ha="center", va="bottom", fontsize=S.FS_XS - 1.2, color="white", rotation=90)
+        labels.append(SHORT[cf])
+    ax.axhspan(JET_LO, JET_HI, color="#c0392b", alpha=0.18, lw=0, zorder=0)
+    ax.set_xticks(range(4), labels, fontsize=S.FS_XS - 0.4)
+    ax.set_xlabel("No plastic | at the limit for 50% below 89", fontsize=S.FS_XS - 0.4)
     ax.set_ylabel("Jet selling price (USD$_{2023}$ GJ$^{-1}$)")
-    ax.set_ylim(0, 78)
-    ax.set_title("Selling price", loc="left")
-    h = ax.get_legend_handles_labels()[0] + [Patch(color="#c0392b", alpha=0.25, label="Fossil jet, 2023–24")]
-    lg = ax.legend(handles=h, loc="upper left", fontsize=S.FS_XS - 0.3, ncol=1, handlelength=1.2)
+    ax.set_ylim(0, 56)
+    ax.set_title("Selling price, with capture", loc="left")
+    h = ax.get_legend_handles_labels()[0] + [Patch(facecolor="white", edgecolor="#262626", hatch="////", label="Chlorine cap sets the limit"), Patch(color="#c0392b", alpha=0.25, label="Fossil jet, 2023–24")]
+    lg = fig.legend(handles=h, loc="lower left", bbox_to_anchor=(0.01, 0.0), fontsize=S.FS_XS - 0.6, ncol=3, handlelength=1.2, columnspacing=0.8)
     lg.get_frame().set_linewidth(0.6)
     ygrid(ax)
-    letter(ax, "a", -0.32, 1.04)
-    ax = fig.add_axes([0.44, 0.32, 0.25, 0.58])
-    rows = [(x, True) for x in xs]
-    for i, (xv, ccs) in enumerate(rows):
-        parts, full = mfsp_parts(xv, ccs, tp)
-        pos = neg = 0.0
-        for k, v in parts.items():
-            if abs(v) < 1e-6:
-                continue
-            ax.barh(
-                i,
-                v,
-                0.62,
-                left=pos if v >= 0 else neg,
-                color=PARTCOL[k],
-                edgecolor="white",
-                lw=0.5,
-                label=k if i == 0 else None,
-            )
-            if v >= 0:
-                pos += v
-            else:
-                neg += v
-        ax.plot(full, i, "D", ms=6, color="white", mec="#c0392b", mew=1.6, zorder=5)
-        ax.text(pos + 1.0, i, f"{full:.1f}", fontsize=S.FS_XS, fontweight="bold", color="#c0392b", va="center")
-    ax.axvline(0, color="#262626", lw=0.8)
-    ax.set_yticks(range(3), ["0%", "20%", "40%"])
-    ax.set_ylim(2.6, -0.6)
-    ax.set_ylabel("Added plastic")
-    ax.set_xlim(-30, 72)
-    ax.set_xlabel("Contribution (USD$_{2023}$ GJ$^{-1}$)")
-    ax.set_title("Cost structure, with capture", loc="left")
-    hb, lb = ax.get_legend_handles_labels()
-    hb += [Line2D([], [], marker="D", ls="", ms=6, color="white", mec="#c0392b", mew=1.6)]
-    lb += ["Selling price (net)"]
-    lg = fig.legend(
-        hb,
-        lb,
-        loc="lower center",
-        bbox_to_anchor=(0.5, 0.0),
-        ncol=4,
-        fontsize=S.FS_XS - 0.3,
-        columnspacing=1.0,
-        title="Cost items in b",
-        title_fontsize=S.FS_XS - 0.3,
-    )
-    lg.get_frame().set_linewidth(0.6)
-    xgrid(ax)
-    letter(ax, "b", -0.22, 1.04)
-    ax = fig.add_axes([0.79, 0.32, 0.2, 0.58])
-    i_case = MC_CASES.index(f"{US}|{MIX}|True")
-    for j, cf in enumerate(("none", "landfill", "us_mix")):
-        for i, xv in enumerate(xs):
-            k = int(np.argmin(np.abs(MC["x"] - xv)))
-            ci = MC[f"CI_{cf}"][:, i_case, k]
-            mf = MC["MFSP"][:, i_case, k]
-            red = lp["baseline_corsia"] - ci
-            jet_draw = MC["params"][:, list(MC["names"]).index("tea:fossil_jet_price")]
-            ac = np.where(red > 15, (mf - jet_draw) / np.where(red > 15, red, 1) * 1000, np.nan)
-            d = sel(US, MIX, True)
-            r = d.iloc[int(np.argmin(np.abs(d.x - xv)))]
-            red0 = lp["baseline_corsia"] - r[f"CI_{cf}"]
-            if red0 <= 15:
-                continue
-            v = (r.MFSP_USD_GJ - JET) / red0 * 1000
-            lo_, hi_ = np.nanpercentile(ac, [5, 95])
-            xp = i + (j - 1) * 0.25
-            ax.errorbar(
-                [xp],
-                [v],
-                yerr=[[max(v - lo_, 0)], [max(hi_ - v, 0)]],
-                fmt="o",
-                ms=6,
-                color=S.CF[cf],
-                mec="white",
-                mew=0.8,
-                elinewidth=1.2,
-                capsize=2.5,
-                label=S.CF_LAB[cf] if i == 0 else None,
-            )
-    ax.set_xticks(range(3), ["0%", "20%", "40%"])
-    ax.set_xlabel("Added plastic")
+    letter(ax, "a", -0.17, 1.04)
+
+    ax = fig.add_axes([0.53, 0.42, 0.20, 0.46])
+    sw = SW[(SW.archetype == US) & SW.plastic_price.notna()]
+    pp = np.sort(sw.plastic_price.unique())
+    tf = np.sort(sw.tipping_fee.unique())
+    Z = sw.pivot_table(index="tipping_fee", columns="plastic_price", values="dMFSP_20").loc[tf, pp].values
+    vmax = float(np.nanmax(np.abs(Z)))
+    im = ax.pcolormesh(pp, -tf, Z, cmap="RdBu_r", vmin=-vmax, vmax=vmax, shading="gouraud")
+    cs = ax.contour(pp, -tf, Z, levels=[0], colors="#262626", linewidths=1.2)
+    ax.clabel(cs, fmt={0: "no change"}, fontsize=S.FS_XS - 1.0)
+    for v, lab in ((-tp["tipping_fee"], "US average"), (93.1, "Northeast"), (47.6, "Southeast")):
+        ax.axhline(v, color="#4d4d4d", lw=0.6, ls=(0, (2, 2)))
+        ax.text(pp[-1] - 2, v + (0.8 if v < 55 else -0.8), lab, ha="right", va="bottom" if v < 55 else "top", fontsize=S.FS_XS - 1.2, color="#262626")
+    ax.plot(tp["plastic_price"], -tp["tipping_fee"], "o", ms=5, color="white", mec="#262626", mew=1.2, zorder=5)
+    ax.set_xlabel("Plastic price (USD t$^{-1}$, as received)")
+    ax.set_ylabel("Tipping fee (USD t$^{-1}$)")
+    ax.set_title("20% plastic vs none", loc="left")
+    cax = fig.add_axes([0.53, 0.235, 0.20, 0.022])
+    cb = fig.colorbar(im, cax=cax, orientation="horizontal")
+    cb.set_label("Change in selling price (USD GJ$^{-1}$)", fontsize=S.FS_XS - 0.6)
+    cb.ax.tick_params(labelsize=S.FS_XS - 0.8)
+    letter(ax, "b", -0.42, 1.08)
+
+    ax = fig.add_axes([0.82, 0.30, 0.17, 0.58])
+    for j, (cf, lab) in enumerate(LIM_CASES):
+        for k, arch in enumerate((US, US14)):
+            e = E_[(E_.archetype == arch) & (E_.plastic == MIX) & (E_.ccs) & (E_.method == f"CI_{cf}") & (E_.target == "50%")].iloc[0]
+            for ii, xv in enumerate((0.0, float(e.x_star))):
+                d = sel(arch, MIX, True)
+                ci = float(np.interp(xv, d.x, d[f"CI_{cf}"]))
+                mv = float(np.interp(xv, d.x, d.MFSP_USD_GJ))
+                v = (mv - JET) / (lp["baseline_corsia"] - ci) * 1000
+                cid = _mc_at(arch, True, f"CI_{cf}", xv)
+                mfd = _mc_at(arch, True, "MFSP", xv)
+                red = lp["baseline_corsia"] - cid
+                ac = np.where(red > 15, (mfd - jet_draw) / np.where(red > 15, red, 1) * 1000, np.nan)
+                lo_, hi_ = np.nanpercentile(ac, [5, 95])
+                xp = j + (k - 0.5) * 0.34 + (ii - 0.5) * 0.15
+                ax.errorbar([xp], [v], yerr=[[max(v - lo_, 0)], [max(hi_ - v, 0)]], fmt="o" if ii else "s", ms=4.5,
+                            color=S.BASE[arch], mfc=S.BASE[arch] if ii else "white", mec=S.BASE[arch], mew=1.0,
+                            elinewidth=1.0, capsize=2)
+    ax.set_xticks(range(3), [SHORT[c] for c, _ in LIM_CASES], fontsize=S.FS_XS - 0.4)
     ax.set_ylabel("USD per t CO$_2$e avoided")
     ax.set_ylim(0, None)
-    ax.set_ylim(0, ax.get_ylim()[1] * 1.45)
+    ax.set_ylim(0, ax.get_ylim()[1] * 1.3)
     ax.set_title("Abatement cost", loc="left")
-    lg = ax.legend(
-        loc="upper left", fontsize=S.FS_XS - 0.3, title="With capture", title_fontsize=S.FS_XS - 0.3, alignment="left"
-    )
+    hh = [Line2D([], [], marker="s", ls="", ms=4.5, mfc="white", mec="#262626", label="No plastic"),
+          Line2D([], [], marker="o", ls="", ms=4.5, color="#262626", label="At the limit")]
+    lg = ax.legend(handles=hh, loc="upper left", fontsize=S.FS_XS - 0.6, handlelength=1.0)
     lg.get_frame().set_linewidth(0.6)
     ygrid(ax)
-    letter(ax, "c", -0.38, 1.04)
+    letter(ax, "c", -0.5, 1.04)
     save(fig, "Fig11_price_of_the_limit")
 
 

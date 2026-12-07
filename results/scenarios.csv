@@ -133,18 +133,18 @@ agr_090,AGR removes 90 % of CO2,us_residual_2018,corsia_actual_landfill,CORSIA 1
 agr_090,AGR removes 90 % of CO2,us_residual_2018_14C,CI_us_mix,50%,0.3014540129488259,chlorine,0.0,0.3603115063279101,cross,-24.62196822685474
 agr_090,AGR removes 90 % of CO2,us_residual_2018_14C,CI_landfill,50%,0.24309603872426092,cross,0.0,0.24309603872426092,cross,-15.472899283001485
 agr_090,AGR removes 90 % of CO2,us_residual_2018_14C,corsia_actual_landfill,CORSIA 10%,0.137244562742195,cross,0.0,0.137244562742195,cross,63.2026481871197
-slip_plastic,Reformer slip of CH4 and tar rises with the raw-gas hydrocarbons of the blend (relative to MSW alone),us_residual_2018,CI_us_mix,50%,0.27207010373241286,chlorine,0.0,0.3186082072156716,cross,-5.831936405492561
-slip_plastic,Reformer slip of CH4 and tar rises with the raw-gas hydrocarbons of the blend (relative to MSW alone),us_residual_2018,CI_landfill,50%,0.17800791923037143,cross,0.0,0.17800791923037143,cross,8.156638817114949
-slip_plastic,Reformer slip of CH4 and tar rises with the raw-gas hydrocarbons of the blend (relative to MSW alone),us_residual_2018,corsia_actual_landfill,CORSIA 10%,0.05791456486760111,cross,0.0,0.05791456486760111,cross,74.16849107987375
-slip_plastic,Reformer slip of CH4 and tar rises with the raw-gas hydrocarbons of the blend (relative to MSW alone),us_residual_2018_14C,CI_us_mix,50%,0.3014540129488259,chlorine,0.0,0.39333581699096576,cross,-29.742222301190637
-slip_plastic,Reformer slip of CH4 and tar rises with the raw-gas hydrocarbons of the blend (relative to MSW alone),us_residual_2018_14C,CI_landfill,50%,0.26719815939267755,cross,0.0,0.26719815939267755,cross,-20.593153357337382
-slip_plastic,Reformer slip of CH4 and tar rises with the raw-gas hydrocarbons of the blend (relative to MSW alone),us_residual_2018_14C,corsia_actual_landfill,CORSIA 10%,0.15723009905845864,cross,0.0,0.15723009905845864,cross,61.11824051212737
-slip_biomass,Reformer slip of CH4 and tar scaled to raw-gas hydrocarbons relative to the biomass design case,us_residual_2018,CI_us_mix,50%,0.27207010373241286,chlorine,0.0,0.31814348294074196,cross,-8.473246820589143
-slip_biomass,Reformer slip of CH4 and tar scaled to raw-gas hydrocarbons relative to the biomass design case,us_residual_2018,CI_landfill,50%,0.17770575270626116,cross,0.0,0.17770575270626116,cross,6.2630951867592035
-slip_biomass,Reformer slip of CH4 and tar scaled to raw-gas hydrocarbons relative to the biomass design case,us_residual_2018,corsia_actual_landfill,CORSIA 10%,0.02837446252358752,cross,0.0,0.02837446252358752,cross,76.95204821639582
-slip_biomass,Reformer slip of CH4 and tar scaled to raw-gas hydrocarbons relative to the biomass design case,us_residual_2018_14C,CI_us_mix,50%,0.3014540129488259,chlorine,0.0,0.3929523298181411,cross,-32.86721564542752
-slip_biomass,Reformer slip of CH4 and tar scaled to raw-gas hydrocarbons relative to the biomass design case,us_residual_2018_14C,CI_landfill,50%,0.266945222598946,cross,0.0,0.266945222598946,cross,-23.328100099295657
-slip_biomass,Reformer slip of CH4 and tar scaled to raw-gas hydrocarbons relative to the biomass design case,us_residual_2018_14C,corsia_actual_landfill,CORSIA 10%,0.1329844063796501,cross,0.0,0.1329844063796501,cross,62.92564476109687
+slip_plastic,CH4 and tar slip rise with plastic,us_residual_2018,CI_us_mix,50%,0.27207010373241286,chlorine,0.0,0.3186082072156716,cross,-5.831936405492561
+slip_plastic,CH4 and tar slip rise with plastic,us_residual_2018,CI_landfill,50%,0.17800791923037143,cross,0.0,0.17800791923037143,cross,8.156638817114949
+slip_plastic,CH4 and tar slip rise with plastic,us_residual_2018,corsia_actual_landfill,CORSIA 10%,0.05791456486760111,cross,0.0,0.05791456486760111,cross,74.16849107987375
+slip_plastic,CH4 and tar slip rise with plastic,us_residual_2018_14C,CI_us_mix,50%,0.3014540129488259,chlorine,0.0,0.39333581699096576,cross,-29.742222301190637
+slip_plastic,CH4 and tar slip rise with plastic,us_residual_2018_14C,CI_landfill,50%,0.26719815939267755,cross,0.0,0.26719815939267755,cross,-20.593153357337382
+slip_plastic,CH4 and tar slip rise with plastic,us_residual_2018_14C,corsia_actual_landfill,CORSIA 10%,0.15723009905845864,cross,0.0,0.15723009905845864,cross,61.11824051212737
+slip_biomass,CH4 and tar slip above biomass design,us_residual_2018,CI_us_mix,50%,0.27207010373241286,chlorine,0.0,0.31814348294074196,cross,-8.473246820589143
+slip_biomass,CH4 and tar slip above biomass design,us_residual_2018,CI_landfill,50%,0.17770575270626116,cross,0.0,0.17770575270626116,cross,6.2630951867592035
+slip_biomass,CH4 and tar slip above biomass design,us_residual_2018,corsia_actual_landfill,CORSIA 10%,0.02837446252358752,cross,0.0,0.02837446252358752,cross,76.95204821639582
+slip_biomass,CH4 and tar slip above biomass design,us_residual_2018_14C,CI_us_mix,50%,0.3014540129488259,chlorine,0.0,0.3929523298181411,cross,-32.86721564542752
+slip_biomass,CH4 and tar slip above biomass design,us_residual_2018_14C,CI_landfill,50%,0.266945222598946,cross,0.0,0.266945222598946,cross,-23.328100099295657
+slip_biomass,CH4 and tar slip above biomass design,us_residual_2018_14C,corsia_actual_landfill,CORSIA 10%,0.1329844063796501,cross,0.0,0.1329844063796501,cross,62.92564476109687
 alpha_085,FT chain-growth probability 0.85,us_residual_2018,CI_us_mix,50%,0.27207010373241286,chlorine,0.0,0.3192392216923849,cross,-5.8941200701842345
 alpha_085,FT chain-growth probability 0.85,us_residual_2018,CI_landfill,50%,0.17841528435245824,cross,0.0,0.17841528435245824,cross,8.094455152423281
 alpha_085,FT chain-growth probability 0.85,us_residual_2018,corsia_actual_landfill,CORSIA 10%,0.0592726103550459,cross,0.0,0.0592726103550459,cross,74.15168977759933

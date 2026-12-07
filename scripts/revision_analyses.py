@@ -561,7 +561,63 @@ def _le_one(row):
     return abs(j1 - j2) > 1e-9
 
 
-PARTS = ["plant", "fate", "c14", "regime", "cl", "tea", "dense", "dominance", "composition", "convergence", "line159", "lightends"]
+def ledger():
+    """Every emission item of the central case (EPA composition, US resin mix, capture, landfill counterfactual) under
+    each accounting method, g CO2e per MJ jet; each column sums to the carbon intensity the model reports."""
+    MC = 44.009 / 1000
+    rows = []
+    for x in (0.0, 0.2):
+        r = plant.run_case(US, MIX, x, True, p0)
+        jet, liq, prod = policy._products(r)
+        c = r["carbon"]
+        ph = lca.carbon_intensity(r, lp0, "landfill")
+        br = ph["breakdown_g_per_MJ"]
+        it = policy._plant_items(r, lp0, ccs_bio_credit=False)
+        co = policy.corsia(r, lp0, "landfill", "actual")
+        eu = policy.eu(r, lp0, p0, "landfill")
+        g = lambda v: v / prod * 1000
+        agr_all, flue_all = c["agr"] * MC, c["flue"] * MC
+        agr_b = c["biogenic"]["agr"] * MC
+        flue_b = c["biogenic"]["flue"] * MC
+        jet_C_f = c["fossil"]["fuels"] * r["fuels_C_share_jet"] * MC
+        jet_C_all = c["fuels"] * r["fuels_C_share_jet"] * MC
+        common = {k: it[k] for k in ("ccs_ts", "msw_collection", "plastic_collection", "chemicals", "h2", "ash", "power_import")}
+        items = [
+            ("Fossil CO2 in jet fuel, burned", br["fuel_combustion_fossil"], jet_C_f / jet * 1000, 0.0, None),
+            ("Biogenic CO2 in jet fuel, burned", 0.0, 0.0, 0.0, None),
+            ("All CO2 in jet fuel, burned (e_u)", None, None, None, jet_C_all / jet * 1000),
+            ("Fossil CO2 in flue gas", br["flue_fossil"], g(it["flue_fossil"]), 0.0, None),
+            ("Biogenic CO2 in flue gas", 0.0, 0.0, 0.0, None),
+            ("All CO2 in flue gas", None, None, None, g(flue_all)),
+            ("AGR CO2 stored: fossil", 0.0, 0.0, None, 0.0),
+            ("AGR CO2 stored: biogenic (removal)", br["ccs_biogenic_removal"], 0.0, None, 0.0),
+            ("AGR CO2 stored: all carbon (removal)", None, None, g(-agr_all), None),
+            ("CO2 transport and storage", br["ccs_transport_storage"], g(common["ccs_ts"]), g(common["ccs_ts"]), g(common["ccs_ts"])),
+            ("MSW collection", br["msw_collection"], g(common["msw_collection"]), g(common["msw_collection"]), g(common["msw_collection"])),
+            ("Plastic collection and sorting", br.get("plastic_collection_sorting", 0.0), g(common["plastic_collection"]),
+             g(common["plastic_collection"]), g(common["plastic_collection"])),
+            ("Chemicals and catalysts", br["chemicals"], g(common["chemicals"]), g(common["chemicals"]), g(common["chemicals"])),
+            ("Ash disposal", br["ash"], g(common["ash"]), g(common["ash"]), g(common["ash"])),
+            ("Hydrogen import", br["h2_import"], g(common["h2"]), g(common["h2"]), g(common["h2"])),
+            ("Electricity: export displaces grid (physical) or import charged", br["power"], g(common["power_import"]),
+             g(common["power_import"]), g(common["power_import"])),
+            ("Counterfactual: landfill avoided (physical) or LEC (CORSIA)", br["counterfactual_credit"], -co["LEC"], 0.0, 0.0),
+            ("Fuel transport and distribution", br["fuel_td"], lp0["fuel_td"], lp0["fuel_td"], lp0["fuel_td"]),
+        ]
+        tot = {"physical": ph["CI"], "corsia": co["LCEF"], "eu_bio": eu["I_bio"], "eu_rcf": eu["I_rcf"]}
+        for name, a, b, cc, d in items:
+            rows.append({"x": x, "item": name, "physical": a, "corsia": b, "eu_bio": cc, "eu_rcf": d})
+        for k, col in (("physical", 1), ("corsia", 2), ("eu_bio", 3), ("eu_rcf", 4)):
+            s = sum(v[col] for v in items if v[col] is not None)
+            assert abs(s - tot[k]) < 1e-6, (x, k, s, tot[k])
+        rows.append({"x": x, "item": "Total (model)", **tot})
+        rows.append({"x": x, "item": "Allocation basis", "physical": f"jet share of liquids by energy ({jet / liq:.3f})",
+                     "corsia": f"liquids plus exported power ({jet / prod:.3f} to jet)", "eu_bio": "as CORSIA", "eu_rcf": "as CORSIA"})
+    pd.DataFrame(rows).to_csv(RES / "rev_ledger.csv", index=False)
+    print(pd.DataFrame(rows).round(2).to_string())
+
+
+PARTS = ["plant", "fate", "c14", "regime", "cl", "tea", "dense", "dominance", "composition", "convergence", "line159", "lightends", "ledger"]
 
 
 def main():
@@ -599,6 +655,8 @@ def main():
             elif part == "convergence":
                 require("mc_limits.npz", "sobol_evals.npz")
                 convergence()
+            elif part == "ledger":
+                ledger()
             elif part == "lightends":
                 light_ends(pool)
             elif part == "line159":

@@ -5210,73 +5210,73 @@
   "slip_plastic|us_residual_2018|CI_us_mix": {
    "x_star": 0.2720701037324128,
    "status": "chlorine",
-   "label": "Reformer slip of CH4 and tar rises with the raw-gas hydrocarbons of the blend (relative to MSW alone)",
+   "label": "CH4 and tar slip rise with plastic",
    "CI_at_0": -5.831936405492561
   },
   "slip_plastic|us_residual_2018|CI_landfill": {
    "x_star": 0.1780079192303714,
    "status": "cross",
-   "label": "Reformer slip of CH4 and tar rises with the raw-gas hydrocarbons of the blend (relative to MSW alone)",
+   "label": "CH4 and tar slip rise with plastic",
    "CI_at_0": 8.156638817114949
   },
   "slip_plastic|us_residual_2018|corsia_actual_landfill": {
    "x_star": 0.0579145648676011,
    "status": "cross",
-   "label": "Reformer slip of CH4 and tar rises with the raw-gas hydrocarbons of the blend (relative to MSW alone)",
+   "label": "CH4 and tar slip rise with plastic",
    "CI_at_0": 74.16849107987375
   },
   "slip_plastic|us_residual_2018_14C|CI_us_mix": {
    "x_star": 0.3014540129488259,
    "status": "chlorine",
-   "label": "Reformer slip of CH4 and tar rises with the raw-gas hydrocarbons of the blend (relative to MSW alone)",
+   "label": "CH4 and tar slip rise with plastic",
    "CI_at_0": -29.74222230119064
   },
   "slip_plastic|us_residual_2018_14C|CI_landfill": {
    "x_star": 0.2671981593926775,
    "status": "cross",
-   "label": "Reformer slip of CH4 and tar rises with the raw-gas hydrocarbons of the blend (relative to MSW alone)",
+   "label": "CH4 and tar slip rise with plastic",
    "CI_at_0": -20.593153357337386
   },
   "slip_plastic|us_residual_2018_14C|corsia_actual_landfill": {
    "x_star": 0.1572300990584586,
    "status": "cross",
-   "label": "Reformer slip of CH4 and tar rises with the raw-gas hydrocarbons of the blend (relative to MSW alone)",
+   "label": "CH4 and tar slip rise with plastic",
    "CI_at_0": 61.11824051212737
   },
   "slip_biomass|us_residual_2018|CI_us_mix": {
    "x_star": 0.2720701037324128,
    "status": "chlorine",
-   "label": "Reformer slip of CH4 and tar scaled to raw-gas hydrocarbons relative to the biomass design case",
+   "label": "CH4 and tar slip above biomass design",
    "CI_at_0": -8.473246820589143
   },
   "slip_biomass|us_residual_2018|CI_landfill": {
    "x_star": 0.1777057527062611,
    "status": "cross",
-   "label": "Reformer slip of CH4 and tar scaled to raw-gas hydrocarbons relative to the biomass design case",
+   "label": "CH4 and tar slip above biomass design",
    "CI_at_0": 6.263095186759204
   },
   "slip_biomass|us_residual_2018|corsia_actual_landfill": {
    "x_star": 0.0283744625235875,
    "status": "cross",
-   "label": "Reformer slip of CH4 and tar scaled to raw-gas hydrocarbons relative to the biomass design case",
+   "label": "CH4 and tar slip above biomass design",
    "CI_at_0": 76.95204821639582
   },
   "slip_biomass|us_residual_2018_14C|CI_us_mix": {
    "x_star": 0.3014540129488259,
    "status": "chlorine",
-   "label": "Reformer slip of CH4 and tar scaled to raw-gas hydrocarbons relative to the biomass design case",
+   "label": "CH4 and tar slip above biomass design",
    "CI_at_0": -32.86721564542752
   },
   "slip_biomass|us_residual_2018_14C|CI_landfill": {
    "x_star": 0.266945222598946,
    "status": "cross",
-   "label": "Reformer slip of CH4 and tar scaled to raw-gas hydrocarbons relative to the biomass design case",
+   "label": "CH4 and tar slip above biomass design",
    "CI_at_0": -23.328100099295657
   },
   "slip_biomass|us_residual_2018_14C|corsia_actual_landfill": {
    "x_star": 0.1329844063796501,
    "status": "cross",
-   "label": "Reformer slip of CH4 and tar scaled to raw-gas hydrocarbons relative to the biomass design case",
+   "label": "CH4 and tar slip above biomass design",
    "CI_at_0": 62.92564476109687
   },
   "alpha_085|us_residual_2018|CI_us_mix": {

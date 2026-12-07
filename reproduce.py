@@ -20,6 +20,8 @@ def steps(args):
         ["scripts/collect_numbers.py"],
         ["scripts/rec_indicative.py"],
         ["scripts/check_equations.py"],
+        ["scripts/revision_analyses.py"] + (["--jobs", str(args.jobs)] if args.jobs else []),
+        ["scripts/worked_example.py"],
         ["scripts/process_streams.py"],
         ["scripts/make_figures.py"],
         ["scripts/make_tables.py"],

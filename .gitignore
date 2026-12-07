@@ -5,3 +5,4 @@ results/sobol_parts/
 results/ghgrp_14c_wte_samples.csv
 .DS_Store
 Thumbs.db
+manuscript/*.docx

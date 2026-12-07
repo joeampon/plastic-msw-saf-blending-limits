@@ -101,7 +101,7 @@ def table3_limits():
         f"every smaller share (equation (20)); central case, with Monte Carlo 5th–95th percentiles ({N_MC:,} draws) in "
         "parentheses where the 95th percentile is above zero. Column headings give the target as a reduction "
         "below the fossil comparator and the threshold in g CO₂e MJ⁻¹. Physical rows apply each target to the "
-        "physical carbon intensity (equations (8)–(12)); CORSIA rows test eligibility only (equations (13) and (14)), "
+        "physical carbon intensity (equations (8)–(12)); CORSIA rows are carbon-intensity tests under CORSIA's methods (equations (13) and (14)), not certification, "
         "with the landfill emissions credit (LEC). ^Cl^ The 1 wt% chlorine cap binds; the limit set by carbon "
         "intensity lies higher. 0, MSW alone misses the target and no larger share meets it. Without capture, "
         "MSW alone has a carbon intensity of "

@@ -33,7 +33,8 @@ for share in (0.30, 0.48, 0.60):
         f"{100 * (cl_plastic + c * dry_org) / dry_tot:.2f} wt% Cl dry"
     )
 
-c_abs = 0.0042 * dry_tot / dry_org
+# Brooklyn: total chlorine 0.89 mass % of dry waste, plastics 0.46 (NBSIR 85-3213 abstract) -> 0.43 from other components
+c_abs = 0.0043 * dry_tot / dry_org
 fs.set_overrides({"msw.organic_Cl": round(100 * c_abs, 3)})
 p = plant.load_process_params()
 
@@ -48,7 +49,7 @@ for _ in range(30):
     lo, hi = (m, hi) if feed_cl(m) <= 0.01 else (lo, m)
 rows.append(
     {
-        "case": "absolute transfer (0.42 mass % non-plastic chlorine)",
+        "case": "absolute transfer (0.43 mass % non-plastic chlorine)",
         "organic_Cl_wt_pct_dry": 100 * c_abs,
         "US_combusted_MSW_Cl_wt_pct_dry": "",
         "chlorine_cap_plastic_pct": 100 * lo,

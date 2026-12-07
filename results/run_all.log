@@ -87,3 +87,6 @@ run_all.py --only sobol --sobol 1024 --jobs 2 (2026-12-07 16:08)
   sobol block 22/22  511s
 Sobol N=1024 D=84 runs=88064  514s
 input check passed; assumptions and derived values in use: 64
+run_all.py --only scenarios --jobs 2 (2026-12-07 16:31)
+scenarios 206 rows  3s
+input check passed; assumptions and derived values in use: 64

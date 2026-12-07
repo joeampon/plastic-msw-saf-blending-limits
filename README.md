@@ -56,24 +56,26 @@ The steps, one by one:
 
 | Step | Command | Writes |
 |---|---|---|
-| 1 | `python -m unittest discover -s tests` | – (42 unit tests) |
+| 1 | `python -m unittest discover -s tests` | – (46 unit tests) |
 | 2 | `python scripts/calibrate_organic_cl.py` | `results/chlorine_calibration.csv` (the chlorine of non-plastic MSW components used in `data/parameters/feed.csv`) |
 | 3 | `python scripts/validate.py` | `results/validation.csv`, `validation_detail.json` |
-| 4 | `python scripts/run_all.py --mc 2000 --sobol 1024` | `results/grid.csv`, `envelope.csv`, `scenarios.csv`, `landfill_sensitivity.csv`, `mc_curves.npz`, `mc_xstar.csv`, `sobol.csv`, `run_all.log` |
+| 4 | `python scripts/run_all.py --mc 2000 --sobol 1024` | `results/grid.csv`, `envelope.csv`, `scenarios.csv`, `landfill_sensitivity.csv`, `mc_curves.npz`, `mc_xstar.csv`, `mc_limits.npz`, `sobol.csv`, `sobol_evals.npz`, `run_all.log` |
 | 5 | `python scripts/hv_check.py` | `results/hv_check.csv` |
 | 6 | `python scripts/collect_numbers.py` | `results/numbers.json` |
 | 7 | `python scripts/rec_indicative.py` | `results/rec_indicative.csv` |
 | 8 | `python scripts/check_equations.py` | – (codes Methods equations (1)–(22) a second time from their printed form, compares them with the model and checks the input values printed in the Methods; exits with an error on any mismatch) |
-| 9 | `python scripts/process_streams.py` | `results/process_streams.json` |
-| 10 | `python scripts/make_figures.py` | `figures/*.pdf`, `figures/*.png`, `results/Fig1_process_flow_values.csv` |
-| 11 | `python scripts/make_tables.py` | `results/tables.md` |
+| 9 | `python scripts/revision_analyses.py` | `results/rev_*.csv` (the analyses added in revision; see Outputs) |
+| 10 | `python scripts/worked_example.py` | `results/worked_example.json`, `worked_example.txt` (Supplementary Note 1) |
+| 11 | `python scripts/process_streams.py` | `results/process_streams.json` |
+| 12 | `python scripts/make_figures.py` | `figures/*.pdf`, `figures/*.png`, `results/Fig1_process_flow_values.csv` |
+| 13 | `python scripts/make_tables.py` | `results/tables.md` |
 
 Notes on step 4:
 - `--only grid,envelope` (for example) runs only the named parts; the parts are `grid`, `envelope`, `scenarios`, `mc` and `sobol`.
 - It appends progress lines to `results/run_all.log`. The shipped log holds the article's run; a new run adds its lines below.
 - It saves the Sobol work in blocks under `results/sobol_parts/`, so an interrupted run resumes where it stopped. Blocks made with other code or data are discarded, and the folder is removed when the Sobol step finishes.
 
-Later steps read the outputs of earlier ones, so run the steps in order. Step 10 needs a complete step 4, because it reads the Sobol sample size from `run_all.log`.
+Later steps read the outputs of earlier ones, so run the steps in order. Step 12 needs a complete step 4, because it reads the Sobol sample size from `run_all.log`, and step 9, because Figure 12 reads `rev_tea_at_limits.csv` and `rev_tea_sweep.csv`. Step 9 accepts `--only` with the parts `plant`, `fate`, `c14`, `regime`, `cl`, `tea`, `dense`, `dominance`, `composition`, `convergence`, `line159`, `lightends` and `ledger`.
 
 To draw only some figures, name them, for example `python scripts/make_figures.py fig6 sfig2`.
 
@@ -125,11 +127,13 @@ Each figure is saved as a vector PDF with embedded fonts and as a 1,200-dpi PNG.
 - `common.py`, which checks that the results a script needs exist;
 - two scripts that recompute inputs from their raw sources (see below).
 
+`manuscript/` builds the Supplementary Information from the result and parameter files: `build_si.py` writes every table and legend (`si_revision.py` adds Supplementary Tables 11–24 and Supplementary Note 1, `citation_numbers.json` maps references to the article's numbering), and `si_post.py` restores the edited front matter and writes a copy with the changes against the submitted SI highlighted (`python manuscript/si_post.py GENERATED SUBMITTED CLEAN MARKED`). It needs pandoc.
+
 `tests/` holds the unit tests. They cover:
 - thermochemistry against JANAF;
 - element, carbon and energy closure;
 - the rule-book formulas, the landfill emissions credit and its floor, and the refinery basis;
-- the landfill decay caps and the blending-limit rule (crossing, chlorine cap, window);
+- the landfill decay caps and the blending-limit rule (crossing, chlorine cap, window), including the root-finding solver;
 - feed overrides and data-file integrity;
 - the Sobol estimators (Ishigami function), triangular sampling and the mapping of the sampled inputs;
 - the cost model: the central minimum jet selling prices and the plastic price;
@@ -256,6 +260,17 @@ Apart from these values, physical constants (molar masses, heating values of pur
 | `rec_indicative.csv` | Indicative CORSIA recycling credit for the recovered metals (not part of the central case) |
 | `process_streams.json`, `Fig1_process_flow_values.csv` | Stream table of the plant at 0, 20 and 40 wt% plastic, and the values drawn in Figure 1 |
 | `numbers.json` | The computed numbers quoted in the article, collected from the outputs above |
-| `tables.md` | Tables 1 and 3 |
+| `tables.md` | Tables 1 and 3 (the article's Table 3 uses the root-finding limits of `envelope.csv`) |
 | `chlorine_calibration.csv` | Chlorine of non-plastic MSW components for a non-plastic share of MSW chlorine of 30, 48 and 60%, and the absolute-transfer check |
 | `run_all.log` | Progress log of `scripts/run_all.py` |
+| `mc_limits.npz`, `sobol_evals.npz` | Every Monte Carlo limit with its class (from zero, window, none) and every Sobol evaluation, for the convergence check |
+| `rev_grid_check.csv` | Limits on a 0.5-point grid against the 5-point grid for 400 draws (Supplementary Table 11) |
+| `rev_plastic_fate.csv` | Limits with the fates of MSW and added plastic set independently (Supplementary Table 12) |
+| `rev_plant_settings.csv`, `rev_dominance.csv`, `rev_dominance_summary.csv`, `rev_refinery_light_ends.csv`, `rev_ft_h2_limited.csv` | Every Table 3 limit under each plant setting; polymer spread; refinery light ends and FT hydrogen limit (Supplementary Table 13) |
+| `rev_c14.csv` | ¹⁴C weighting choices and spread propagated to the limits (Supplementary Table 14) |
+| `rev_cl_components.csv` | Limits with the NBS component chlorine values (Supplementary Table 15) |
+| `rev_landfill_regime.csv` | Landfill regime matched to each income group (Supplementary Table 16) |
+| `rev_tea_at_limits.csv`, `rev_tea_sweep.csv` | Costs at the limits; plastic price × tipping fee sweep and break-even prices (Figure 12, Supplementary Table 17) |
+| `rev_convergence.csv`, `rev_correlated_composition.csv` | Convergence and joint sampling of the composition (Supplementary Tables 18 and 19) |
+| `rev_ledger.csv` | Every emission item under each accounting method (Supplementary Table 22) |
+| `worked_example.json`, `worked_example.txt` | The worked example of Supplementary Note 1 |

@@ -191,14 +191,14 @@ SCEN = [
     ("agr_090", "AGR removes 90 % of CO2", {"agr_CO2_removal": 0.90}, {}, False),
     (
         "slip_plastic",
-        "Reformer slip of CH4 and tar rises with the raw-gas hydrocarbons of the blend (relative to MSW alone)",
+        "CH4 and tar slip rise with plastic",
         {"reformer_slip_mode": 1},
         {},
         False,
     ),
     (
         "slip_biomass",
-        "Reformer slip of CH4 and tar scaled to raw-gas hydrocarbons relative to the biomass design case",
+        "CH4 and tar slip above biomass design",
         {"reformer_slip_mode": 2},
         {},
         False,
