@@ -168,7 +168,7 @@ def sfig2():
     S.save(fig, FIG / "SFig2_target_probability")
 
 
-def sfig4():
+def fig7():
     panels = [
         ("CI_us_mix", "Physical, US mix\n50% below 89"),
         ("CI_landfill", "Physical, landfill\n50% below 89"),
@@ -255,7 +255,7 @@ def sfig4():
     for k, l in enumerate("abc"):
         bb = axs[k].get_position()
         S.panel_at(fig, bb.x0 - 0.03, bb.y1 + 0.07, l)
-    S.save(fig, FIG / "SFig4_scenarios")
+    S.save(fig, FIG / "Fig7_scenarios")
 
 
 if __name__ == "__main__":
@@ -266,10 +266,10 @@ if __name__ == "__main__":
         "fig1": lambda: diagrams.fig1_process_flow(FIG / "Fig1_process_flow"),
         "fig2": lambda: diagrams.fig2_system_boundary(FIG / "Fig2_system_boundary"),
         **nefigs.FIGS,
+        "fig7": fig7,
         "sfig1": nefigs.sfig1,
         "sfig2": sfig2,
         "sfig3": sfig3,
-        "sfig4": sfig4,
     }
     which = [w.lower() for w in sys.argv[1:]] or list(FIGURES)
     unknown = [w for w in which if w not in FIGURES]

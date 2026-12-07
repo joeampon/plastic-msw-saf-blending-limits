@@ -756,7 +756,7 @@ def _radar(ax):
     return ax
 
 
-def fig7():
+def fig8():
     fig = plt.figure(figsize=(S.W2, 100 * S.MM))
     col = {k: c for k, c, _l, _t in RB}
     top, h = 0.13, 0.65
@@ -853,10 +853,10 @@ def fig7():
     lg.get_frame().set_linewidth(0.6)
     ygrid(ax)
     letter(ax, "c", -0.36, 1.05)
-    save(fig, "Fig7_rule_books")
+    save(fig, "Fig8_rule_books")
 
 
-def fig8():
+def fig9():
     fig = plt.figure(figsize=(S.W2, 175 * S.MM))
     ax = fig.add_axes([0.09, 0.6, 0.89, 0.33])
     archs = S.ARCHS
@@ -930,10 +930,10 @@ def fig8():
     )
     lg.get_frame().set_linewidth(0.6)
     ax.text(-0.2, 1.17, "b", transform=ax.transAxes, fontsize=13, fontweight="bold")
-    save(fig, "Fig8_corsia_by_composition")
+    save(fig, "Fig9_corsia_by_composition")
 
 
-def fig9():
+def fig10():
     grp = [
         ("Food", ["food"], "#1ca37b"),
         ("Paper, card", ["paper_cardboard"], "#69bfe9"),
@@ -1002,7 +1002,7 @@ def fig9():
         xgrid(bx)
         bx.locator_params(axis="x", nbins=3)
     fig.text(0.632, 0.83, "b", fontsize=13, fontweight="bold", va="top")
-    save(fig, "Fig9_msw_compositions")
+    save(fig, "Fig10_msw_compositions")
 
 
 def _xheat(ax, method, target, ccs, show_y=True, vmax=50):
@@ -1043,7 +1043,7 @@ def _xheat(ax, method, target, ccs, show_y=True, vmax=50):
     return im
 
 
-def fig10():
+def fig11():
     fig = plt.figure(figsize=(S.W2, 160 * S.MM))
     ax_a = fig.add_axes([0.135, 0.615, 0.345, 0.3])
     ax_b = fig.add_axes([0.545, 0.615, 0.345, 0.3])
@@ -1101,7 +1101,7 @@ def fig10():
     lg.get_frame().set_linewidth(0.6)
     xgrid(ax)
     letter(ax, "c", -0.41, 1.04)
-    save(fig, "Fig10_what_moves_the_limit")
+    save(fig, "Fig11_what_moves_the_limit")
 
 
 def mfsp_parts(x, ccs, tp):
@@ -1156,7 +1156,7 @@ SHORT = {"none": "None", "landfill": "Landfill", "us_mix": "US mix"}
 LIM_CASES = (("none", "No counterfactual"), ("landfill", "Otherwise landfilled"), ("us_mix", "US fate mix"))
 
 
-def fig11():
+def fig12():
     tp = tea.load_tea_params()
     E_ = pd.read_csv(RES / "envelope.csv")
     SW = pd.read_csv(RES / "rev_tea_sweep.csv")
@@ -1258,7 +1258,7 @@ def fig11():
     lg.get_frame().set_linewidth(0.6)
     ygrid(ax)
     letter(ax, "c", -0.5, 1.04)
-    save(fig, "Fig11_price_of_the_limit")
+    save(fig, "Fig12_price_of_the_limit")
 
 
 def sfig1():
@@ -1382,9 +1382,9 @@ FIGS = {
     "fig4": fig4,
     "fig5": fig5,
     "fig6": fig6,
-    "fig7": fig7,
     "fig8": fig8,
     "fig9": fig9,
     "fig10": fig10,
     "fig11": fig11,
+    "fig12": fig12,
 }

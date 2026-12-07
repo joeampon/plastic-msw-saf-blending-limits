@@ -93,12 +93,13 @@ Files are named by their number in the article.
 | `Fig4_blending_physics` | Figure 4, plastic adds fuel and hydrogen, but every added carbon atom is fossil |
 | `Fig5_ci_breakdown` | Figure 5, where the emissions come from |
 | `Fig6_blending_envelope` | Figure 6, the blending envelope under physical accounting |
-| `Fig7_rule_books` | Figure 7, one plant, three rule books |
-| `Fig8_corsia_by_composition` | Figure 8, CORSIA values and blending limits by waste composition |
-| `Fig9_msw_compositions` | Figure 9, waste compositions |
-| `Fig10_what_moves_the_limit` | Figure 10, what moves the limit |
-| `Fig11_price_of_the_limit` | Figure 11, the price of the limit |
-| `SFig1_system_and_limit` … `SFig4_scenarios` | Supplementary Figures 1–4 |
+| `Fig7_scenarios` | Figure 7, scenarios: the limit when one setting is changed |
+| `Fig8_rule_books` | Figure 8, one plant, three rule books |
+| `Fig9_corsia_by_composition` | Figure 9, CORSIA values and blending limits by waste composition |
+| `Fig10_msw_compositions` | Figure 10, waste compositions |
+| `Fig11_what_moves_the_limit` | Figure 11, what moves the limit |
+| `Fig12_price_of_the_limit` | Figure 12, the price of the limit |
+| `SFig1_system_and_limit` … `SFig3_landfill_sensitivity` | Supplementary Figures 1–3 |
 
 Each figure is saved as a vector PDF with embedded fonts and as a 1,200-dpi PNG. Every value drawn is read from `results/` or recomputed with the model.
 
@@ -123,11 +124,9 @@ Each figure is saved as a vector PDF with embedded fonts and as a 1,200-dpi PNG.
 | `envelope.py`, `uncertainty.py` | Targets and thresholds; the blending limit with the chlorine cap; triangular sampling; Sobol indices |
 
 `scripts/` holds the analysis steps listed above and these other files:
-- the figure code: `make_figures.py` (the driver, and Supplementary Figures 2–4), `nefigs.py` (Figures 3–11 and Supplementary Figure 1), `diagrams.py` (Figures 1 and 2), `figdata.py` (data and helpers shared by the figure scripts), `figstyle.py` and `pfd_kit.py`;
+- the figure code: `make_figures.py` (the driver, Figure 7 and Supplementary Figures 2–3), `nefigs.py` (Figures 3–6 and 8–12 and Supplementary Figure 1), `diagrams.py` (Figures 1 and 2), `figdata.py` (data and helpers shared by the figure scripts), `figstyle.py` and `pfd_kit.py`;
 - `common.py`, which checks that the results a script needs exist;
 - two scripts that recompute inputs from their raw sources (see below).
-
-`manuscript/` builds the Supplementary Information from the result and parameter files: `build_si.py` writes every table and legend (`si_revision.py` adds Supplementary Tables 11–24 and Supplementary Note 1, `citation_numbers.json` maps references to the article's numbering), and `si_post.py` restores the edited front matter and writes a copy with the changes against the submitted SI highlighted (`python manuscript/si_post.py GENERATED SUBMITTED CLEAN MARKED`). It needs pandoc.
 
 `tests/` holds the unit tests. They cover:
 - thermochemistry against JANAF;
