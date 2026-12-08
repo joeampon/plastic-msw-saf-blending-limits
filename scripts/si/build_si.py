@@ -26,6 +26,10 @@ def tidy(v):
                  ("/MJ", " MJ⁻¹"), ("/kWh", " kWh⁻¹"), ("/GJ", " GJ⁻¹"), ("deg C", "°C")):
         s = s.replace(a, b)
     s = re.sub(r"(\d) C\b", r"\1 °C", s)
+    s = re.sub(r"\bH2\b", "H₂", s)
+    s = re.sub(r"\bN2\b", "N₂", s)
+    s = s.replace(" -> ", " → ")
+    s = re.sub(r"(?<=[A-Za-z₂₄)])/(kg|t|h|d|GJ|MJ|kWh|MWh|mol|yr)\b", lambda m: f" {m.group(1)}⁻¹", s)
     s = re.sub(r"(\d) %", r"\1%", s)
     return s
 
@@ -48,6 +52,7 @@ def md_table(df, widths=None, raw=("Parameter", "Input", "File", "Component", "R
         cell = lambda c: ("" if pd.isna(r[c]) else str(r[c])) if c in raw else tidy("" if pd.isna(r[c]) else r[c])
         vals = [cell(c).replace("|", "/").replace("\n", " ") for c in cols]
         vals = [STAT.get(v, v) if c.lower() == "status" else v for c, v in zip(cols, vals)]
+        vals = [re.sub(r"(?<![\w.\-/])-(?=\d)", "\u2212", v) for v in vals]  # true minus sign for negative numbers
         body.append(vals)
     heads = [tidy(c) for c in cols]
     # column widths from the content: never narrower than the longest word, otherwise in proportion to the text
@@ -56,7 +61,7 @@ def md_table(df, widths=None, raw=("Parameter", "Input", "File", "Component", "R
         texts = [h] + [b[j] for b in body]
         longest = max([len(t) for x in texts[1:] for t in (x.split() or [""])] + [len(t) * 1.25 for t in h.split()])
         mean = sum(len(x) for x in texts[1:]) / max(1, len(texts) - 1)
-        w.append(max(longest * 1.7 + 5, min(mean * 0.55, 38), 8))
+        w.append(max(longest * 2.4 + 6, min(mean * 0.55, 38), 8))
     w = widths or w
     out = ["| " + " | ".join(heads) + " |", "|" + "|".join("-" * max(3, int(round(x))) for x in w) + "|"]
     out += ["| " + " | ".join(v) + " |" for v in body]
@@ -121,9 +126,9 @@ rows = []
 vlab = {"central": "Central (EPA composition)", "inert": "Lowered with fines and grit", "wet": "Lowered with wetter food waste and fines"}
 for _, r in hv.iterrows():
     rows.append({"Variant": vlab[r.variant], "Baseline": ARCH[r.archetype],
-                 "HHV, combusted MSW (MJ/kg)": f"{r.HHV_ar_combusted:.1f}", "LHV, plant feed (MJ/kg)": f"{r.LHV_ar_plant_feed:.1f}",
+                 "HHV, combusted MSW as received (MJ/kg)": f"{r.HHV_ar_combusted:.1f}", "LHV, plant feed as received (MJ/kg)": f"{r.LHV_ar_plant_feed:.1f}",
                  "Jet (GJ per dry t)": f"{r.jet_GJ_per_t_dry_feed:.2f}", "MFSP with capture (USD/GJ)": f"{r.MFSP_x0_capture:.1f}",
-                 "Limit, US mix 50%": pct(r["xstar|CI_us_mix|50%"]), "Limit, landfill 50%": pct(r["xstar|CI_landfill|50%"]),
+                 "Limit, US fate mix, 50%": pct(r["xstar|CI_us_mix|50%"]), "Limit, landfill, 50%": pct(r["xstar|CI_landfill|50%"]),
                  "Limit, CORSIA (central reading)": pct(r["xstar|corsia_actual_lec|CORSIA 10%"]),
                  "Limit, CORSIA (credited)": pct(r["xstar|corsia_actual_lec_biocredit|CORSIA 10%"])})
 parts += ["## Supplementary Table 2 | Heating-value check",
@@ -187,7 +192,7 @@ parts += ["## Supplementary Table 5 | Waste component properties",
 arch = pd.DataFrame(params.load("msw_archetypes"))
 from wsaf import feedstock as _fs
 _c14 = {{v: k for k, v in _fs.C14_SWAP.items()}.get(k, k): v for k, v in _fs.archetype(US14).items()}
-arch = pd.concat([arch, pd.DataFrame([{"archetype": US14, **{k: round(v, 2) for k, v in _c14.items()}}])], ignore_index=True)
+arch = pd.concat([arch, pd.DataFrame([{"archetype": US14, **{k: round(v, 1) for k, v in _c14.items()}}])], ignore_index=True)
 keep = ["archetype", "food", "paper_cardboard", "yard_green", "wood", "textiles", "rubber_leather", "plastic", "glass", "metal", "misc_inorganic", "nappies", "other"]
 parts += ["## Supplementary Table 6 | Waste compositions (wt%, as received)",
           "", md_table(arch[[c for c in keep if c in arch.columns]].assign(archetype=lambda d: d.archetype.map(lambda a: {**ARCH, "us_generation_2018": "US generation 2018 (EPA)", "us_combusted_2018": "US combusted 2018 (EPA)"}.get(a, a)))
@@ -211,6 +216,7 @@ for f, name, lo, mode, hi in spec:
 parts += ["## Supplementary Table 7 | Uncertain inputs and total-order Sobol indices",
           "",
           f"All {len(spec)} inputs with a range, sampled from triangular distributions (low, mode, high). Input names are those of the parameter files (Supplementary Table 8). "
+          "A negative tipping fee is a fee received by the plant. "
           f"Columns at right give the total-order Sobol index of the blending limit for each case (Saltelli design, 1,024 base samples, {1024 * (len(spec) + 2):,} evaluations): "
           "EPA or ¹⁴C-anchored composition, accounting method and target.",
           "", md_table(pd.DataFrame(rows)), ""]
@@ -274,7 +280,7 @@ SROWS = [("S1", "Residual MSW (as received)", "raw_msw", "t/h", 1), ("S2", "Meta
          ("", "  biogenic share of S12", "co2_agr_bio_share", "%", 0), ("S13", "Clean syngas to FT", "clean_syngas", "t/h", 1),
          ("S14", "Jet fuel", "jet", "t/h", 2), ("", "  jet fuel energy (LHV)", "jet_MW", "MW", 0), ("S15", "Naphtha", "naphtha", "t/h", 2), ("S21", "FT reaction water to treatment", "ft_water", "t/h", 1),
          ("S22", "FT tail gas and refinery light ends to boiler (by mass balance)", "fuel_gas", "t/h", 1),
-         ("S16", "Flue CO2 (vented)", "flue_co2", "t/h", 1), ("S17", "Ash", "ash", "t/h", 1),
+         ("S16", "Flue CO₂ (vented)", "flue_co2", "t/h", 1), ("S17", "Ash", "ash", "t/h", 1),
          ("", "Net power export", "net_power_MW", "MW", 1), ("", "Fossil share of feed carbon", "fossil_C_share_feed", "%", 0)]
 for c in PS["cases"]:
     c["ww_total"] = c["condensate"] + c["HCl_NH3"]
@@ -288,12 +294,13 @@ for sid, name, key, unit, dec in SROWS:
     rows.append({"Stream": sid, "Description": name, "Unit": unit, "0 wt%": vals[0], "20 wt%": vals[1], "40 wt%": vals[2]})
 parts += ["## Supplementary Table 10 | Stream table of the process flow diagram (Figure 1)",
           "", f"Plant of {PS['basis']['plant_dry_t_per_h']*24:,.0f} dry t/d of feed; US residual MSW (EPA composition) with the US resin "
-          "mix added at 0, 20 and 40 wt% of plant feed; CO2 captured. Computed by `scripts/process_streams.py` from the plant model.",
+          "mix added at 0, 20 and 40 wt% of plant feed; CO₂ captured. Computed by `scripts/process_streams.py` from the plant model.",
           "", md_table(pd.DataFrame(rows)), ""]
 
 from si_revision import revision_parts
 parts += revision_parts(R, ROOT, ref, md_table)
 md = "\n".join(parts)
+md = re.sub(r"(?<=[\s(])-(?=\d)", "\u2212", md)  # true minus sign for negative numbers in the notes as well
 if "--md-only" in sys.argv:
     # the tables and notes of the Supplementary Information as Markdown, without Word formatting
     (R / "si_tables.md").write_text(md.replace(str(ROOT) + "/", ""), encoding="utf-8")
@@ -314,6 +321,16 @@ d = (work / "word" / "document.xml").read_text(encoding="utf-8")
 SECT = ('<w:sectPr><w:pgSz w:w="15840" w:h="12240" w:orient="landscape"/>'
         '<w:pgMar w:top="1080" w:right="1080" w:bottom="1080" w:left="1080" w:header="720" w:footer="720" w:gutter="0"/></w:sectPr>')
 d = re.sub(r"<w:sectPr\s*/>|<w:sectPr\b.*?</w:sectPr>", SECT, d, count=1, flags=re.S)
+
+
+# tables span the text width (13,680 twips): scale pandoc's relative grid so that every renderer, not only Word, uses it
+def _grid(m):
+    cols = [int(v) for v in re.findall(r'w:w="(\d+)"', m.group(0))]
+    tot = sum(cols) or 1
+    return "<w:tblGrid>" + "".join(f'<w:gridCol w:w="{round(c * 13680 / tot)}" />' for c in cols) + "</w:tblGrid>"
+
+
+d = re.sub(r"<w:tblGrid>.*?</w:tblGrid>", _grid, d, flags=re.S)
 
 
 # pandoc caps images at 5.83 in; show each Supplementary Figure at its drawn size (171 mm = 6.73 in)

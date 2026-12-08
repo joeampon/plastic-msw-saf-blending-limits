@@ -142,7 +142,7 @@ def fig1_process_flow(out):
     e.text(94, y1 + 1.4, f"S7  {v('S7', 'dried_feed')}", ha="center", va="bottom")
     e.flag(88.6, 140, "O$_2$", "r", "proc", w=8.4)
     e.stream([(97.0, 140), (100, 140)], "proc")
-    e.text(98.6, 142.4, f"S8  oxidant {v('S8', 'oxidant')}", ha="right", va="bottom")
+    e.text(98.6, 142.4, f"S8  oxidant\n{v('S8', 'oxidant')}", ha="right", va="bottom")
     e.flag(88.6, 116, "Steam", "r", "proc", w=10.2)
     e.stream([(98.8, 116), (100, 116)], "proc")
     e.text(93.7, 113.4, f"S9  {v('S9', 'steam')}", ha="center", va="top")
@@ -183,9 +183,10 @@ def fig1_process_flow(out):
     e.column(104, y2 - 12, 8, 24, trays=7)
     e.tag(108, y2 - 13.6, "T-102", "Acid-gas\nremoval", va="top")
     e.stream([(128, y2), (112.2, y2)], "proc")
-    e.stream([(104, y2 - 12.5 + 1.2), (96.2, y2 - 12.5 + 1.2)], "liq")
-    e.flag(88.0, y2 - 11.3, "WW", "l", "liq", w=8.0)
-    e.text(92.0, y2 - 14.6, f"S20  {v('S20', 'shift_condensate')}", ha="center", va="top")
+    # S20: shift knock-out water, separated from the shifted gas before acid-gas removal
+    e.stream([(120, y2), (120, y2 - 3.6)], "liq", arrow=False)
+    e.flag(120, y2 - 9.2, "WW", "d", "liq", w=8.0)
+    e.text(120, y2 - 10.6, f"S20  {v('S20', 'shift_condensate')}", ha="center", va="top")
     e.compressor(84, y2 + 3.5, 12, 9, flip=True)
     e.tag(90, y2 + 1.8, "C-102", "CO$_2$ to 110 bar", va="top")
     e.stream([(104, y2 + 8), (96.2, y2 + 8)], "proc")
@@ -231,11 +232,11 @@ def fig1_process_flow(out):
     e.tank(96, y3 - 5, 14, 10)
     e.tag(111.6, y3, "", "Jet fuel", ha="left", va="center")
     e.stream([(72, y3), (96, y3)], "prod")
-    e.text(84, y3 + 1.6, f"S14  jet\n{v('S14', 'jet', f2)}", ha="center", va="bottom")
+    e.text(84, y3 + 1.6, f"S14  jet\n{v('S14', 'jet')}", ha="center", va="bottom")
     e.tank(96, y3 - 25, 14, 9)
     e.tag(111.6, y3 - 20.5, "", "Naphtha", ha="left", va="center")
     e.stream([(72, y3 - 12), (90, y3 - 12), (90, y3 - 20.5), (96, y3 - 20.5)], "liq")
-    e.text(73.6, y3 - 10.4, f"S15  naphtha {v('S15', 'naphtha', f2)}", va="bottom")
+    e.text(73.6, y3 - 10.4, f"S15  naphtha {v('S15', 'naphtha')}", va="bottom")
     e.text(111.6, y3 - 4.4, f"{c['jet_MW']:.0f} MW (LHV)", va="center", color=GREY)
     used.append(("S14", "jet_MW", c["jet_MW"]))
     e.boiler(132, y3 - 18, 16, 30)
@@ -387,9 +388,9 @@ def fig2_system_boundary(out):
     sec(24, 101, 30, 68, "prep", "WASTE SUPPLY")
     sec(56, 101, 92, 68, "gas", "CONVERSION PLANT", tx=112)
     sec(150, 101, 29, 68, "syn", "FUEL USE")
-    sec(24, 67, 30, 31, "util", "UPSTREAM INPUTS")
+    sec(24, 67, 30, 31, "util", "INPUTS")
     sec(56, 67, 62, 31, "ccs", "CO₂ TRANSPORT, STORAGE")
-    sec(121, 67, 58, 31, "util", "")
+    sec(121, 67, 58, 31, "util", "CO-PRODUCTS", tx=141.5)
 
     bx(26, 142.5, 26, 15, "MSW\ncollection", key="prep")
     bx(26, 108, 26, 22, "Plastic\ncollection,\nsorting", key="prep")
@@ -450,7 +451,7 @@ def fig2_system_boundary(out):
     ax.text(
         110.5,
         104.5,
-        "AGR CO₂",
+        "AGR CO₂\n(vented if\nno capture)",
         fontsize=LB,
         fontweight="bold",
         color=S.shade(L["co2"], 0.25),

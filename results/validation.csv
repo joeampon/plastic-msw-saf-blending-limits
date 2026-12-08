@@ -1,5 +1,5 @@
 test,quantity,model,reference,unit,abs_diff,source,note
-V1 closure,"max relative carbon closure error, 224 cases",4.130312805043014e-16,0.0,-,4.130312805043014e-16,mass balance,target < 1e-4
+V1 closure,"max relative carbon closure error over a 224-case sweep of compositions, polymers, plastic shares and capture (closure is also asserted in every model run)",4.130312805043014e-16,0.0,-,4.130312805043014e-16,mass balance,target < 1e-4
 V2 thermo,K_WGS at 1000 K,1.438464021336381,1.438,-,0.0004640213363811263,"NIST-JANAF 1000 K: dfG CO -200.275, H2O -192.590, CO2 -395.886 kJ/mol -> dG -3.021 kJ/mol",
 "V3 Swanson HT (1300 C, O2 0.35, steam 0.48 kg/kg)",H2 wet mol frac,0.2808610352178843,0.31,mol/mol,-0.029138964782115695,Swanson et al. 2010 NREL/TP-6A20-46587 Table 6,equilibrium check; same O2 and steam as reference
 "V3 Swanson HT (1300 C, O2 0.35, steam 0.48 kg/kg)",CO wet mol frac,0.2920760680431053,0.264,mol/mol,0.028076068043105307,Swanson et al. 2010 NREL/TP-6A20-46587 Table 6,equilibrium check; same O2 and steam as reference

@@ -133,7 +133,11 @@ def fig3():
     letter(ax, "a", -0.16, 1.06)
     ax = axs[1]
     v = V[V.test.str.startswith("V4")]
-    rows = [("H2/CO", "H$_2$/CO"), ("CO2/CO", "CO$_2$/CO"), ("O2 demand", "O$_2$/feed\n(kg kg$^{-1}$ ×10)")]
+    rows = [
+        ("H2/CO", "H$_2$/CO\n(mol mol$^{-1}$)"),
+        ("CO2/CO", "CO$_2$/CO\n(mol mol$^{-1}$)"),
+        ("O2 demand", "O$_2$/feed\n(kg kg$^{-1}$ ×10)"),
+    ]
     w = 0.36
     for i, (q, _) in enumerate(rows):
         r = v[v.quantity.str.startswith(q)].iloc[0]
@@ -163,7 +167,7 @@ def fig3():
         )
     ax.set_xticks(range(3), [r[1] for r in rows], fontsize=S.FS_S)
     ax.set_ylim(0, 4.2)
-    ax.set_ylabel("Ratio (mol mol$^{-1}$)")
+    ax.set_ylabel("Ratio")
     ax.set_title("Steam–O$_2$ RDF pilot (Swindon)", loc="left")
     lg = ax.legend(loc="upper center", ncol=2, fontsize=S.FS_XS - 0.3, borderpad=0.35)
     lg.get_frame().set_linewidth(0.6)
@@ -601,7 +605,7 @@ def fig6():
     cb.ax.tick_params(labelsize=S.FS_XS)
     letter(ax_a, "a", -0.62, 1.2)
     letter(ax_b, "b", -0.08, 1.2)
-    ax = fig.add_axes([0.085, 0.075, 0.38, 0.4])
+    ax = fig.add_axes([0.095, 0.075, 0.37, 0.4])
     xmax = 60
     ax.set_xlim(0, xmax)
     ax.set_ylim(-100, 130)
@@ -684,10 +688,7 @@ def fig6():
     ax.set_xticks(
         range(len(rows)),
         [
-            S.CF_LAB[r]
-            .replace("Otherwise ", "Otherwise\n")
-            .replace("No counterfactual", "No counter-\nfactual")
-            .replace("US fate mix", "US fate\nmix")
+            {"none": "None", "landfill": "Landfill", "us_mix": "US fate\nmix", "incineration": "Incineration"}[r]
             for r in rows
         ],
         fontsize=S.FS_XS,
@@ -753,6 +754,9 @@ def _radar(ax):
     ax.set_ylim(0, 50)
     ax.set_yticks([10, 20, 30, 40, 50], ["10", "20", "30", "40", "50%"], fontsize=S.FS_XS - 0.3, color="#7f7f7f")
     ax.set_rlabel_position(30)
+    for t in ax.get_yticklabels():
+        t.set_bbox(dict(boxstyle="square,pad=0.1", fc="white", ec="none", alpha=0.9))
+        t.set_zorder(10)
     ax.grid(color="#d9d9d9", lw=0.6)
     ax.spines["polar"].set_color("#bfbfbf")
     return ax
@@ -837,14 +841,26 @@ def fig8():
             lw=1.4 if arch == US else 1.1,
             ls=(0, (4, 2)) if arch == US else (2, (4, 2)),
         )
-    ax.plot([], [], color="#6f6f6f", lw=1.4, ls=(0, (4, 2)), label="both, broad reading")
     ax.set_xlim(0, 60)
     ax.set_ylim(0, 105)
     cl_shade(ax, 60, 48, US)
     ax.set_xlabel("Added plastic (wt%)")
     ax.set_ylabel("Fuel creditable under EU rules (%)")
     ax.set_title("EU, with capture", loc="left")
+    from matplotlib.legend_handler import HandlerTuple
+
+    hh, ll = ax.get_legend_handles_labels()
+    hh.append(
+        (
+            Line2D([], [], color=S.BASE[US], lw=1.4, ls=(0, (4, 2))),
+            Line2D([], [], color=S.BASE[US14], lw=1.4, ls=(3, (4, 2))),
+        )
+    )
+    ll.append("both, broad reading")
     lg = ax.legend(
+        hh,
+        ll,
+        handler_map={tuple: HandlerTuple(ndivide=None, pad=0)},
         loc="upper right",
         bbox_to_anchor=(1.0, 0.92),
         fontsize=S.FS_XS - 0.5,
@@ -883,7 +899,7 @@ def fig9():
             ax.text(
                 x,
                 max(v, 0) + 2,
-                f"{v:.0f}" if abs(v - THR["CORSIA 10%"]) > 1 else f"{v:.1f}",
+                "0" if abs(v) < 0.05 else f"{v:.1f}",
                 ha="center",
                 va="bottom",
                 rotation=90,
@@ -988,7 +1004,7 @@ def fig10():
     specs = [
         ("fossil_C_share", 100, "Fossil share\nof carbon (%)", (0, 65), "#4a4a4a"),
         ("moisture_ar", 100, "Moisture\n(wt%)", (0, 50), "#69bfe9"),
-        ("feed_LHV_dry", 1, "LHV, dry\n(MJ kg$^{-1}$)", (0, 26), "#e9a23b"),
+        ("feed_LHV_dry", 1, "Dry LHV\n(MJ kg$^{-1}$)", (0, 26), "#e9a23b"),
     ]
     for k, (cl, sc, lab, xl, c) in enumerate(specs):
         bx = fig.add_axes([0.675 + k * 0.108, 0.12, 0.085, 0.61])
@@ -1000,7 +1016,7 @@ def fig10():
         bx.set_ylim(len(vals) - 0.5, -0.5)
         bx.set_yticks([])
         bx.spines["left"].set_visible(False)
-        bx.set_title(lab, fontsize=S.FS_S, linespacing=1.1)
+        bx.set_title(lab, fontsize=S.FS_S, linespacing=1.35)
         xgrid(bx)
         bx.locator_params(axis="x", nbins=3)
     fig.text(0.632, 0.83, "b", fontsize=13, fontweight="bold", va="top")
@@ -1053,7 +1069,7 @@ def fig11():
     im = _xheat(ax_a, "CI_landfill", "50%", True)
     _xheat(ax_b, "corsia_actual_landfill", "CORSIA 10%", True, show_y=False)
     ax_a.set_title("Physical, landfill: 50% below 89", loc="left", fontsize=S.FS)
-    ax_b.set_title("CORSIA actual value (central reading)", loc="left", fontsize=S.FS)
+    ax_b.set_title(f"CORSIA actual value ≤ {THR['CORSIA 10%']:.1f} (central reading)", loc="left", fontsize=S.FS)
     cb = fig.colorbar(im, cax=cax)
     cb.outline.set_visible(False)
     cb.set_label("Blending limit (wt% plastic)")
@@ -1062,7 +1078,7 @@ def fig11():
     letter(ax_b, "b", -0.06, 1.08)
     ax = fig.add_axes([0.29, 0.07, 0.68, 0.385])
     cases = [
-        ("us_residual_2018|CI_landfill|50%", "Physical, landfilled (EPA)", S.CF["landfill"]),
+        ("us_residual_2018|CI_landfill|50%", "Physical, landfill (EPA)", S.CF["landfill"]),
         ("us_residual_2018|CI_us_mix|50%", "Physical, US fate mix (EPA)", S.CF["us_mix"]),
         ("us_residual_2018_14C|CI_us_mix|50%", "Physical, US fate mix (¹⁴C)", S.BASE[US14]),
         ("us_residual_2018_14C|corsia_actual_lec|CORSIA 10%", "CORSIA threshold (¹⁴C)", S.CAP[True]),
@@ -1096,7 +1112,7 @@ def fig11():
     lg = ax.legend(
         loc="lower right",
         fontsize=S.FS_XS,
-        title=f"Case (N = {SOB_N}; bars: 95% bootstrap interval)",
+        title=f"Case (N = {SOB_N:,}; bars: 95% bootstrap interval)",
         title_fontsize=S.FS_XS,
         alignment="left",
     )
@@ -1205,7 +1221,7 @@ def fig12():
     ax.set_ylim(0, 56)
     ax.set_title("Selling price, with capture", loc="left")
     h = ax.get_legend_handles_labels()[0] + [Patch(facecolor="white", edgecolor="#262626", hatch="////", label="Chlorine cap sets the limit"), Patch(color="#c0392b", alpha=0.25, label="Fossil jet, 2023–24")]
-    lg = fig.legend(handles=h, loc="lower left", bbox_to_anchor=(0.01, 0.0), fontsize=S.FS_XS - 0.6, ncol=3, handlelength=1.2, columnspacing=0.8)
+    lg = fig.legend(handles=h, loc="lower left", bbox_to_anchor=(0.01, 0.0), fontsize=S.FS_XS - 0.2, ncol=3, handlelength=1.2, columnspacing=0.8)
     lg.get_frame().set_linewidth(0.6)
     ygrid(ax)
     letter(ax, "a", -0.17, 1.04)
@@ -1221,10 +1237,16 @@ def fig12():
     ax.clabel(cs, fmt={0: "no change"}, fontsize=S.FS_XS - 1.0)
     for v, lab in ((-tp["tipping_fee"], "US average"), (93.1, "Northeast"), (47.6, "Southeast")):
         ax.axhline(v, color="#4d4d4d", lw=0.6, ls=(0, (2, 2)))
-        if v < 55:
-            ax.text(pp[-1] - 3, v + 0.8, lab, ha="right", va="bottom", fontsize=S.FS_XS - 1.2, color="#262626")
-        else:
-            ax.text(pp[0] + 3, v + 0.8, lab, ha="left", va="bottom", fontsize=S.FS_XS - 1.2, color="#262626")
+        ax.text(
+            pp[0] + 3,
+            v + 0.8,
+            lab,
+            ha="left",
+            va="bottom",
+            fontsize=S.FS_XS - 1.0,
+            color="#262626",
+            bbox=dict(boxstyle="square,pad=0.08", fc="white", ec="none", alpha=0.75),
+        )
     ax.set_ylim(44.5, 97)
     ax.plot(tp["plastic_price"], -tp["tipping_fee"], "o", ms=5, color="white", mec="#262626", mew=1.2, zorder=5)
     ax.set_xlabel("Plastic price (USD t$^{-1}$)")
@@ -1232,7 +1254,7 @@ def fig12():
     ax.set_title("20% plastic vs none", loc="left")
     cax = fig.add_axes([0.535, 0.235, 0.19, 0.022])
     cb = fig.colorbar(im, cax=cax, orientation="horizontal")
-    cb.set_label("Change in selling price (USD GJ$^{-1}$)", fontsize=S.FS_XS - 0.6)
+    cb.set_label("Change in selling price (USD GJ$^{-1}$)", fontsize=S.FS_XS - 0.2)
     cb.ax.tick_params(labelsize=S.FS_XS - 0.8)
     letter(ax, "b", -0.42, 1.08)
 
@@ -1275,9 +1297,9 @@ def sfig1():
     ax.set_xlim(0, xmax)
     ax.set_ylim(-50, 160)
     t50 = THR["50%"]
-    ax.axhspan(-50, t50, color="#e3f2f3", lw=0, zorder=0)
+    ax.axhspan(-50, t50, color="#eeeeee", lw=0, zorder=0)
     thr(ax, t50, f"50% below 89 = {t50:.1f}", ha="right", x=xmax - 1)
-    thr(ax, 89, "fossil jet, 89", ha="left", col="#262626", ls="-", lw=0.8)
+    thr(ax, 89, "fossil jet, 89", ha="right", x=xmax - 1, col="#262626", ls="-", lw=0.8)
     cl_shade(ax, xmax, 150)
     for ccs in (False, True):
         d = sel(US, MIX, ccs)
@@ -1295,11 +1317,11 @@ def sfig1():
     ys = float(np.interp(xs, dd.x * 100, dd.CI_us_mix))
     ax.plot([xs, xs], [-50, ys], color="#c0392b", lw=1.2, ls=(0, (2, 1.5)), zorder=4)
     ax.plot(xs, ys, "o", ms=8, color="#c0392b", mec="white", mew=1.2, zorder=5)
-    lab = f"Blending limit\n{xs:.0f} wt% plastic" + ("\n(chlorine cap binds)" if e_.status == "chlorine" else "")
+    lab = f"Blending limit\n{xs:.0f} wt% plastic" + ("\n(Cl cap binds)" if e_.status == "chlorine" else "")
     ax.annotate(
         lab,
         (xs, ys),
-        xytext=(xs - 14, 128),
+        xytext=(xs - 11, 126),
         fontsize=S.FS_S,
         fontweight="bold",
         color="#c0392b",
@@ -1324,7 +1346,7 @@ def sfig1():
     ax.set_title("How the blending limit is defined", loc="left")
     h = ax.get_legend_handles_labels()[0] + [
         Patch(color=S.CAP[True], alpha=0.18, label=f"5–95% of {MC['params'].shape[0]:,} draws"),
-        Patch(color="#d3ecee", label="Budget for 50% below 89"),
+        Patch(color="#eeeeee", label="Below the 50% target"),
     ]
     lg = ax.legend(handles=h, loc="lower right", fontsize=S.FS_XS)
     lg.get_frame().set_linewidth(0.6)

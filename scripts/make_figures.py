@@ -13,7 +13,7 @@ from wsaf import envelope as ev
 def sfig3():
     order = [
         ("base", "Central case"),
-        ("lf_ipcc", "IPCC bulk decay (DOCf 0.5)"),
+        ("lf_ipcc", "IPCC bulk decay (DOC$_f$ 0.5)"),
         ("lf_minimal", "Minimal gas collection"),
         ("lf_active", "Active gas collection"),
         ("lf_nostorage", "Landfill carbon storage not counted"),
@@ -74,7 +74,7 @@ def sfig3():
         ax.text((lo + hi) / 2, -1.62, lab, ha="center", va="bottom", fontsize=S.FS_XS, color=S.INK2, clip_on=False)
     cb = fig.colorbar(im, cax=cax)
     cb.outline.set_visible(False)
-    cb.set_label("Blending limit (wt%)", fontsize=S.FS_S)
+    cb.set_label("Blending limit (wt% plastic)", fontsize=S.FS_S)
     cb.ax.tick_params(labelsize=S.FS_XS, length=1.8)
     fig.text(
         0.015,
@@ -175,7 +175,10 @@ def fig7():
         ("corsia_actual_landfill", f"CORSIA threshold\nactual value, {THR['CORSIA 10%']:.1f}"),
     ]
     keys = [k for k in SCN.scenario.unique() if k != "base"]
-    lab = {k: v.replace("CH4", "CH$_4$") for k, v in zip(SCN.scenario, SCN.label)}
+    lab = {
+        k: v.replace("CH4", "CH$_4$").replace("DOCf", "DOC$_f$").replace("bio-C", "biogenic C")
+        for k, v in zip(SCN.scenario, SCN.label)
+    }
 
     def delta(k):
         out = []
@@ -247,10 +250,16 @@ def fig7():
     h += [
         Line2D([], [], color=S.INK2, marker="s", ms=4.4, ls="", label="chlorine cap binds"),
         Line2D([], [], color=S.INK2, marker="x", ms=4.6, mew=1.2, ls="", label="MSW alone misses the target"),
-        Line2D([], [], color=S.MUTED, lw=0.7, label="central case"),
+        (
+            Line2D([], [], color=S.tint(S.BASE[US], 0.4), lw=0.9),
+            Line2D([], [], color=S.tint(S.BASE[US14], 0.4), lw=0.9),
+        ),
     ]
+    from matplotlib.legend_handler import HandlerTuple
+
+    labs = [x.get_label() for x in h[:-1]] + ["central case (each baseline)"]
     fig.legend(
-        handles=h, loc="upper center", bbox_to_anchor=(0.5, 1.0), ncol=3, fontsize=S.FS_XS - 0.3, columnspacing=1.0
+        h, labs, handler_map={tuple: HandlerTuple(ndivide=None, pad=0.3)}, loc="upper center", bbox_to_anchor=(0.5, 1.0), ncol=3, fontsize=S.FS_XS - 0.3, columnspacing=1.0
     )
     for k, l in enumerate("abc"):
         bb = axs[k].get_position()

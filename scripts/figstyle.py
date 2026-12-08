@@ -21,7 +21,7 @@ CF_LAB = {
     "us_mix": "US fate mix",
 }
 BASE = {"us_residual_2018": "#1f5fa6", "us_residual_2018_14C": "#d6609a"}
-BASE_SHORT = {"us_residual_2018": "EPA material flow", "us_residual_2018_14C": "¹⁴C-anchored"}
+BASE_SHORT = {"us_residual_2018": "EPA baseline", "us_residual_2018_14C": "¹⁴C-anchored"}
 BASE_LAB = {"us_residual_2018": "EPA material-flow baseline", "us_residual_2018_14C": "¹⁴C-anchored baseline"}
 CAP = {False: "#9aa0a6", True: "#13958f"}
 CORSIA_DEF = "#7b52ab"

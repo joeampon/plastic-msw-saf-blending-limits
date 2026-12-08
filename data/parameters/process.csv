@@ -1,27 +1,27 @@
 name,value,unit,low,high,dist,source,verified,note
 moisture_after_dryer,0.10,kg/kg wet,0.08,0.15,tri,Swanson et al. 2010 NREL/TP-6A20-46587 p.19-23 (dried to 10% moisture),TRUE,
-T_gasifier_out,1173.15,K,1143.15,1223.15,tri,"design choice for the gasifier + autothermal reformer block outlet, within reported practice: Swanson 2010 LT SMR 870 C; Zhang et al. 2025 SI Table 2 RunTsing O2-steam gasifier 900 C",ASSUMPTION,block = gasifier + autothermal reformer at equilibrium
-wgs_approach,0.0,K,-50,50,tri,modelling choice: WGS at equilibrium at the block outlet (as Swanson 2010 models SMR/SWGS); +-50 K approach varied; +-100 K tested as scenarios,ASSUMPTION,
+T_gasifier_out,1173.15,K,1143.15,1223.15,tri,"design choice for the gasifier + autothermal reformer block outlet, within reported practice: Swanson et al. 2010 (NREL/TP-6A20-46587) LT SMR 870 C; Zhang et al. 2025 SI Table 2 RunTsing O2-steam gasifier 900 C",ASSUMPTION,block = gasifier + autothermal reformer at equilibrium
+wgs_approach,0.0,K,-50,50,tri,modelling choice: WGS at equilibrium at the block outlet (as Swanson et al. 2010 (NREL/TP-6A20-46587) models SMR/SWGS); +-50 K approach varied; +-100 K tested as scenarios,ASSUMPTION,
 steam_to_dry_feed,0.17,kg/kg dry,0.10,0.30,tri,Swanson et al. 2010 NREL/TP-6A20-46587 LT design: steam:O2 = 40:60 by mass with O2 0.26 kg/kg dry -> 0.17 kg/kg dry,DERIVED,binds only for the income-group feeds at low plastic shares and for PVC blends; min_steam_to_C sets the steam otherwise
 min_steam_to_C,0.4,mol H2O (steam + feed moisture) per mol feed C,0.3,0.6,tri,"engineering assumption: minimum steam-to-carbon for O2/steam gasification + reforming; with feed moisture counted, it sets the steam for the US feeds and most blends; steam_to_dry_feed binds instead for the income-group feeds at low plastic shares and for PVC blends",ASSUMPTION,steam is further raised automatically if needed to moderate T_out
-T_steam,573.15,K,523.15,673.15,tri,engineering assumption: process steam ~300 C (Swanson 2010 dryer steam 200 C; gasifier steam typically 250-400 C),ASSUMPTION,
-O2_purity,0.95,mol/mol,0.90,0.995,tri,"Swanson 2010 (95% O2, cryogenic ASU)",TRUE,balance treated as N2
+T_steam,573.15,K,523.15,673.15,tri,engineering assumption: process steam ~300 C (Swanson et al. 2010 (NREL/TP-6A20-46587) dryer steam 200 C; gasifier steam typically 250-400 C),ASSUMPTION,
+O2_purity,0.95,mol/mol,0.90,0.995,tri,"Swanson et al. 2010 (NREL/TP-6A20-46587) (95% O2, cryogenic ASU)",TRUE,balance treated as N2
 heat_loss_frac,0.02,of dry feed LHV,0.01,0.04,tri,engineering assumption: refractory-lined fluid bed + ATR heat loss 1-4% of fuel input,ASSUMPTION,
-char_C_frac_bio,0.05,of biogenic C,0.02,0.1,tri,engineering assumption; consistent with Swanson 2010 LT char = 6.3% of feed energy (Table 15),ASSUMPTION,
+char_C_frac_bio,0.05,of biogenic C,0.02,0.1,tri,engineering assumption; consistent with Swanson et al. 2010 (NREL/TP-6A20-46587) LT char = 6.3% of feed energy (Table 15),ASSUMPTION,
 char_C_frac_fossil,0.01,of fossil C,0.0,0.03,tri,"engineering assumption informed by Parrillo et al. 2024 Energy Fuels 38:22172 Table 2 (elutriated carbon fines 0.05-0.2 kg C/h from ~26 kg C/h fed, <1%)",ASSUMPTION,
-ch4_C_frac,0.02,of gas C after reformer,0.01,0.05,tri,"engineering assumption informed by Swanson 2010 p.27 (SMR at 870 C, steam:CH4 6, about 1.5 mol% CH4 in the reformer exit gas); expressed here as a share of gas carbon",ASSUMPTION,
-tar_C_frac,0.002,of gas C after reformer,0.0005,0.005,tri,engineering assumption: >99% tar conversion in catalytic/thermal reformer (Swanson 2010 LT; Amponsah et al. 2026 Frontiers in Fuels 4:1871799),ASSUMPTION,
-hc_C_frac_raw_bio,0.16,of gas C at gasifier exit (CH4+C2+tar),0.10,0.25,tri,"Swanson 2010 Table 6 low-temperature (LT) fluidised-bed syngas: CH4 5.5%, C2H6 0.61%, C2H4 1.3%, tar 0.05% (taken as a C14 species) -> 16% of gas C",DERIVED,sizes the reformer; linear mixing by fossil share assumed
+ch4_C_frac,0.02,of gas C after reformer,0.01,0.05,tri,"engineering assumption informed by Swanson et al. 2010 (NREL/TP-6A20-46587) p.27 (SMR at 870 C, steam:CH4 6, about 1.5 mol% CH4 in the reformer exit gas); expressed here as a share of gas carbon",ASSUMPTION,
+tar_C_frac,0.002,of gas C after reformer,0.0005,0.005,tri,engineering assumption: >99% tar conversion in catalytic/thermal reformer (Swanson et al. 2010 (NREL/TP-6A20-46587) LT; Amponsah et al. 2026 Frontiers in Fuels 4:1871799),ASSUMPTION,
+hc_C_frac_raw_bio,0.16,of gas C at gasifier exit (CH4+C2+tar),0.10,0.25,tri,"Swanson et al. 2010 (NREL/TP-6A20-46587) Table 6 low-temperature (LT) fluidised-bed syngas: CH4 5.5%, C2H6 0.61%, C2H4 1.3%, tar 0.05% (taken as a C14 species) -> 16% of gas C",DERIVED,sizes the reformer; linear mixing by fossil share assumed
 hc_C_frac_raw_fossil,0.52,of gas C at gasifier exit (CH4+CnHm+BTX),0.40,0.60,tri,"Parrillo 2024 Fig.6 (850 C, dry N2-free): CO2 ~39.5, CO ~16, CH4 ~10.5, CnHm ~17.5 (taken as C2.5), BTX ~1 (C6.5) -> 52% of gas C",DERIVED,read from Parrillo 2024 Fig. 6 (+-1-2 points) and CnHm taken as C2.5; sizes the reformer cost only
 N_to_NH3,0.5,mol/mol fuel N,0.2,0.8,tri,engineering assumption: fuel-N to NH3 in O2/steam fluid beds 20-80%,ASSUMPTION,
 P_gasifier,1.5,bar,1.1,3.0,tri,engineering assumption: near-atmospheric fluid bed (Zhang 2025 SI: 10 kPa gauge),ASSUMPTION,
-P_FT,25.0,bar,20,30,tri,Swanson 2010 (25 bar); Zhang 2025 SI Table 2 (2.5 MPa),TRUE,
+P_FT,25.0,bar,20,30,tri,Swanson et al. 2010 (NREL/TP-6A20-46587) (25 bar); Zhang 2025 SI Table 2 (2.5 MPa),TRUE,
 compressor_eff,0.75,isothermal-equivalent,0.7,0.8,tri,"engineering assumption: multistage intercooled, isothermal-equivalent efficiency",ASSUMPTION,
-H2_CO_target,2.05,mol/mol,2.0,2.1,tri,Swanson 2010 (2.1); Zhang 2025 SI Table 2 (2.0),TRUE,
-agr_CO2_removal,0.95,frac,0.90,0.99,tri,"engineering assumption: physical-solvent AGR (Rectisol/Selexol-type, as in Zhang et al. 2025 Nat. Sustain. SI) removing 90-99% of CO2; Swanson 2010 amine design 90%",ASSUMPTION,
-ft_CO_conv,0.70,overall with recycle,0.60,0.85,tri,Zhang 2025 SI Table 2 (70%); Swanson 2010 overall 66-67% with recycle ratio 1.95,TRUE,
+H2_CO_target,2.05,mol/mol,2.0,2.1,tri,Swanson et al. 2010 (NREL/TP-6A20-46587) (2.1); Zhang 2025 SI Table 2 (2.0),TRUE,
+agr_CO2_removal,0.95,frac,0.90,0.99,tri,"engineering assumption: physical-solvent AGR (Rectisol/Selexol-type, as in Zhang et al. 2025 Nat. Sustain. SI) removing 90-99% of CO2; Swanson et al. 2010 (NREL/TP-6A20-46587) amine design 90%",ASSUMPTION,
+ft_CO_conv,0.70,overall with recycle,0.60,0.85,tri,Zhang 2025 SI Table 2 (70%); Swanson et al. 2010 (NREL/TP-6A20-46587) overall 66-67% with recycle ratio 1.95,TRUE,
 ft_H2_conv_max,0.95,frac,0.9,0.98,tri,engineering assumption: H2 utilisation cap in FT loop with recycle,ASSUMPTION,
-ft_alpha,0.90,ASF,0.85,0.92,tri,Swanson 2010 p.28 (alpha ~0.9 at 200 C; >=0.85 needed),TRUE,
+ft_alpha,0.90,ASF,0.85,0.92,tri,Swanson et al. 2010 (NREL/TP-6A20-46587) p.28 (alpha ~0.9 at 200 C; >=0.85 needed),TRUE,
 ft_CH4_sel,0.07,C-basis,0.04,0.12,tri,engineering assumption: Co LTFT methane selectivity 4-12% (carbon basis),ASSUMPTION,
 boiler_eff,0.88,LHV,0.85,0.9,tri,"engineering assumption: tail-gas/char boiler, LHV basis",ASSUMPTION,
 eta_HP,0.33,power/heat,0.3,0.38,tri,engineering assumption: Rankine cycle on HP steam from syngas cooler and boiler,ASSUMPTION,
@@ -29,14 +29,14 @@ eta_MP,0.20,power/heat,0.15,0.25,tri,engineering assumption: power from FT react
 eta_LP_penalty,0.15,power/heat,0.1,0.2,tri,engineering assumption: lost power per unit LP/process heat extracted,ASSUMPTION,
 T_syngas_cooled,473.15,K,453.15,523.15,tri,engineering assumption: syngas cooler exit before quench,ASSUMPTION,
 dry_heat_per_kg_water,3.0,MJ/kg evaporated,2.8,3.5,tri,engineering assumption: steam/belt dryer specific heat demand,ASSUMPTION,
-asu_kwh_per_kg_O2,0.27,kWh/kg,0.22,0.38,tri,"Swanson 2010 Table 14 LT: ASU air compressor 6.31 MW for 569 t/d O2 = 0.27 kWh/kg (low-pressure gasifier, no O2 compression); 0.38 incl. O2 compression to 28 bar",TRUE,
+asu_kwh_per_kg_O2,0.27,kWh/kg,0.22,0.38,tri,"Swanson et al. 2010 (NREL/TP-6A20-46587) Table 14 LT: ASU air compressor 6.31 MW for 569 t/d O2 = 0.27 kWh/kg (low-pressure gasifier, no O2 compression); 0.38 incl. O2 compression to 28 bar",TRUE,
 agr_kwh_per_kg_CO2,0.06,kWh/kg,0.03,0.15,tri,"engineering assumption: physical-solvent AGR power (refrigeration, pumps)",ASSUMPTION,
 co2_comp_kwh_per_kg,0.11,kWh/kg CO2 to 110 bar,0.09,0.13,tri,"engineering assumption: CO2 drying and compression to 110 bar, 0.09-0.13 kWh/kg",ASSUMPTION,
-shred_kwh_per_t,20.0,kWh/t wet,14,30,tri,"engineering assumption; Swanson 2010 Table 14 chopper+grinder = 14 kWh/t stover, MSW shredding higher",ASSUMPTION,
+shred_kwh_per_t,20.0,kWh/t wet,14,30,tri,"engineering assumption; Swanson et al. 2010 (NREL/TP-6A20-46587) Table 14 chopper+grinder = 14 kWh/t stover, MSW shredding higher",ASSUMPTION,
 bop_frac,0.03,of gross power,0.02,0.05,tri,engineering assumption: balance-of-plant power share,ASSUMPTION,
 mrf_recovery_metal,0.90,frac,0.85,0.95,tri,engineering assumption: MRF recovery of metals 85-95% (eddy-current and magnetic separation); same value as used in Amponsah et al. 2026 Frontiers in Fuels 4:1871799,ASSUMPTION,
 mrf_recovery_glass,0.85,frac,0.7,0.95,tri,engineering assumption: MRF glass recovery,ASSUMPTION,
-feed_Cl_max_dry,0.010,kg Cl/kg dry feed,,,,"EN 15359 / EN ISO 21640 SRF chlorine class 3 (<= 1.0 wt% dry, mean) used as design limit for gasifier feed",ASSUMPTION,"design constraint, held fixed in the uncertainty analysis; 0.6 and 1.5 wt% tested as scenarios (upper limits of SRF classes 2 and 4)"
+feed_Cl_max_dry,0.010,kg Cl/kg dry feed,,,,"EN ISO 21640:2021 (which replaced EN 15359) SRF chlorine class 3 (<= 1.0 wt% dry, mean) used as design limit for gasifier feed",ASSUMPTION,"design constraint, held fixed in the uncertainty analysis; 0.6 and 1.5 wt% tested as scenarios (upper limits of SRF classes 2 and 4)"
 ref_jet,0.627,"mass frac of total LTFT product (excl. H2, CO, CO2, H2O)",0.570,0.627,tri,"de Klerk 2011 Energy Environ. Sci. 4:1177 Table 20 (uncomplicated LTFT jet-fuel refinery, % of total product excluding H2, CO, CO2 and H2O); low = Table 22 (57.0%)",TRUE,
 ref_gasoline,0.218,mass frac of total LTFT product,0.196,0.218,tri,de Klerk 2011 Table 20 (21.8%); low = Table 22 (19.6%),TRUE,
 ref_diesel,0.0,mass frac of total LTFT product,0.0,0.12,tri,de Klerk 2011 Table 20 jet-maximising design: no diesel. High end 0.12 is an assumption for a design that keeps some diesel (Zhang et al. 2025 SI Table 10 reports diesel as 12% of liquid energy),ASSUMPTION,

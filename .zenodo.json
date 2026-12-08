@@ -34,6 +34,6 @@
     "CORSIA",
     "techno-economic analysis"
   ],
-  "version": "v1.1.1",
+  "version": "v1.1.2",
   "notes": "Code (src/, scripts/, tests/) is released under the MIT licence (LICENSE); data, results and figures under CC BY 4.0 (LICENSE-data)."
 }

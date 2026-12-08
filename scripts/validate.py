@@ -34,7 +34,7 @@ for a in ("us_residual_2018", "us_residual_2018_14C", "waw3_LMIC", "waw3_HIC"):
             for ccs in (False, True):
                 r = plant.run_case(a, pl, x, ccs, p0)
                 worst = max(worst, abs(r["carbon"]["closure"]) / r["carbon"]["feed"])
-add("V1 closure", "max relative carbon closure error, 224 cases", worst, 0.0, "-", "mass balance", "target < 1e-4")
+add("V1 closure", "max relative carbon closure error over a 224-case sweep of compositions, polymers, plastic shares and capture (closure is also asserted in every model run)", worst, 0.0, "-", "mass balance", "target < 1e-4")
 
 add(
     "V2 thermo",

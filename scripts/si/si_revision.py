@@ -24,6 +24,20 @@ MNAME = {
 }
 
 
+
+def sym_md(t):
+    """ASCII symbol notation (x_sub, x^sup) to pandoc markdown with true sub- and superscripts; single Latin letters in italics."""
+    import re as _re
+
+    def one(m):
+        base, prime, sub, sup = m.group(1), m.group(2) or "", m.group(3), m.group(4)
+        b = f"*{base}*" if (len(base) == 1 and base.isascii() and base.isalpha()) else base
+        out = b + prime + (f"~{sub}~" if sub else "") + (f"^{sup}^" if sup else "")
+        return out
+
+    return _re.sub(r"(?<![\w~*])([A-Za-zΓφωημλβ]+|CH₄|CO₂|1)(′)?(?:_((?:[^\s,^/()]|,(?=\S))+))?(?:\^([^\s,/()]+))?(?![\w])",
+                   lambda m: one(m) if (m.group(3) or m.group(4)) else m.group(0), t)
+
 def f1(v):
     return "–" if v is None or pd.isna(v) else f"{v:.1f}".replace("-", "−")
 
@@ -101,7 +115,7 @@ def revision_parts(R, ROOT, ref, md_table):
         frows.append(row)
     add(["## Supplementary Table 12 | Blending limits when the fate of the added plastic differs from that of the MSW", "",
          "Physical accounting with capture, US resin mix; blending limit in wt% of plant feed for each target and baseline. The MSW "
-         "counterfactual and the plastic counterfactual of equation (12) are set independently (ω_M and ω_P). Rows where the two fates are "
+         "counterfactual and the plastic counterfactual of equation (12) are set independently (ω~M~ and ω~P~). Rows where the two fates are "
          "equal reproduce Table 3. (Cl): the chlorine cap binds, with the limit set by carbon intensity alone in brackets.", "",
          md_table(pd.DataFrame(frows)), ""])
 
@@ -386,12 +400,12 @@ def revision_parts(R, ROOT, ref, md_table):
             return "not counted" if (v is None or (isinstance(v, float) and pd.isna(v)) or str(v) in ("", "nan", "None")) else str(v)
     lgrows = []
     for _, r in LG.iterrows():
-        lgrows.append({"Plastic (%)": f"{100 * r.x:.0f}", "Item": r["item"].replace("CO2", "CO₂"), "Physical (landfill counterfactual)": cell(r.physical),
+        lgrows.append({"Plastic (%)": f"{100 * r.x:.0f}", "Item": r["item"].replace("CO2", "CO₂").replace("(e_u)", "(*e*~u~)"), "Physical (landfill counterfactual)": cell(r.physical),
                        "CORSIA actual value with LEC (central reading)": cell(r.corsia), "EU biofuel part": cell(r.eu_bio), "EU RCF part": cell(r.eu_rcf)})
     add(["## Supplementary Table 22 | Accounting ledger", "",
          "Every emission item of the central case (US residual MSW, EPA composition, US resin mix, capture, waste otherwise landfilled) under "
-         "each accounting method, g CO₂e per MJ of jet fuel; each column sums to the carbon intensity that the model reports (Total). 'not counted': "
-         "the item does not exist in that method. Physical accounting allocates plant items over the liquid fuels by energy and credits exported "
+         "each accounting method, g CO₂e per MJ of jet fuel; each column sums, to rounding, to the carbon intensity that the model reports (Total). "
+         "‘–’: the item does not exist in that method or is treated as carbon neutral. Physical accounting allocates plant items over the liquid fuels by energy and credits exported "
          "power by displacement; CORSIA and EU allocate over liquids and exported power. The EU biofuel part treats all carbon as biogenic "
          "(stored CO₂ is a removal); the RCF part treats all carbon as fossil and has no landfill credit (equations (13)–(16)).", "",
          md_table(pd.DataFrame(lgrows)), ""])
@@ -434,8 +448,9 @@ def revision_parts(R, ROOT, ref, md_table):
         ("ω_j, f_LF^j, f_WtE^j", "landfilled share of landfilled plus incinerated waste; national shares", "–", "12"),
         ("1_CCS, S_EU", "1 with capture, else 0; share of the fuel counted towards EU targets", "–", "15, 16"),
     ]
+    U = [(sym_md(a), b, c, d) for a, b, c, d in U]
     add(["## Supplementary Table 23 | Symbols and units of equations (8)–(16)", "",
-         "Every symbol of the life-cycle equations with its unit; 'per kg dry plant feed' refers to the dried blend entering the gasifier.", "",
+         "Every symbol of the life-cycle equations with its unit; ‘per kg dry plant feed’ refers to the dried blend entering the gasifier.", "",
          md_table(pd.DataFrame(U, columns=["Symbol", "Meaning", "Unit", "Equation"])), ""])
 
     # ---------------- Supplementary Table 24
@@ -464,7 +479,7 @@ def structural_table(R, md_table):
     HV = pd.read_csv(R / "hv_check.csv")
     POL = E[(E.ccs == True) & (E.archetype == US) & (E.plastic.isin(["PE", "PP", "PS", "PET"]))]  # noqa: E712
     COLS = [("CI_landfill", "50%", "corsia_actual_landfill"), ("CI_us_mix", "50%", "CI_us_mix"), ("corsia_actual_lec", "CORSIA 10%", "corsia_actual_landfill")]
-    HEAD = ["Landfill, 50% below 89", "US fate mix, 50% below 89", "CORSIA actual value with LEC"]
+    HEAD = ["Landfill, 50% below 89", "US fate mix, 50% below 89", "CORSIA actual value with LEC, 80.1 (central reading)"]
     MC_M = {"corsia_actual_lec": "corsia_actual_lec"}
     rows = []
 
@@ -488,7 +503,7 @@ def structural_table(R, md_table):
     row("Fossil baseline of US waste (EPA material flow or ¹⁴C-anchored)", "both reported",
         [_rng([Ec.loc[(a, m2, t)].x_star for a in (US, US14)]) for m, t, m2 in [("", "50%", "CI_landfill"), ("", "50%", "CI_us_mix"), ("", "CORSIA 10%", "corsia_actual_landfill")]])
     c = C14[C14.item.isin(["IQR upper biogenic", "IQR lower biogenic", "P95 biogenic", "P5 biogenic"])]
-    row("Measured ¹⁴C spread (5th–95th percentiles of samples)", "scenario",
+    row("Measured ¹⁴C spread (5th–95th percentiles of samples; ¹⁴C-calibrated compositions, not the EPA baseline)", "scenario",
         [_rng(c[f"xstar|{m}|{t}"]) for m, t in (("CI_landfill", "50%"), ("CI_us_mix", "50%"), ("corsia_actual_lec", "CORSIA 10%"))])
     row("Counterfactual (none, landfill, incineration, US fate mix)", "all reported",
         [_rng([Ec.loc[(US, f"CI_{cf}", "50%")].x_star for cf in ("none", "landfill", "incineration", "us_mix")])] * 2 +
@@ -526,7 +541,7 @@ def structural_table(R, md_table):
     row("CORSIA reading of stored biogenic CO₂ (credited instead of not credited)", "alternative reading reported", ["not applicable", "not applicable",
         _rng([Ec.loc[(US, 'corsia_actual_landfill', 'CORSIA 10%')].x_star, Ec.loc[(US, 'corsia_actual_biocredit_landfill', 'CORSIA 10%')].x_star])])
     return ["## Supplementary Table 24 | Parameter and structural uncertainty side by side", "",
-            "Range of the blending limit (wt% of plant feed; US residual MSW, EPA baseline, US resin mix, capture) from each source of uncertainty, "
+            "Range of the blending limit (wt% of plant feed; US residual MSW, EPA baseline unless the row says otherwise, US resin mix, capture) from each source of uncertainty, "
             "with the other inputs at their central values. Sampled inputs are given by the 5th–95th percentiles of the Monte Carlo draws; structural "
             "choices by the range over the scenarios or alternatives listed, which need not include the central case where every alternative "
             "moves the limit the same way. Where the chlorine cap binds the range "

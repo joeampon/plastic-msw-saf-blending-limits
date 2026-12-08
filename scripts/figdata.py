@@ -84,7 +84,7 @@ def mc_band(arch, ccs, key, q=(5, 95)):
 PNICE = {
     "msw.organic_Cl": "Chlorine of non-plastic MSW",
     "lf_capture": "Landfill-gas collection (scale)",
-    "lf_docf_scale": "Landfill decay fraction (DOCf)",
+    "lf_docf_scale": "Landfill decay fraction (DOC$_f$)",
     "msw.plastic_factor": "Plastic share of MSW",
     "msw.food_factor": "Food share of MSW",
     "textiles.bio_C": "Biogenic share of textiles",

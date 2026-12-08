@@ -1,45 +1,45 @@
 name,value,unit,low,high,dist,source,verified,note
-plant_dry_tpd,2000,dry t/d,,,,Swanson 2010 design scale (2000 dry t/d),TRUE,
-online_frac,0.90,,0.85,0.92,tri,"Davis et al. 2018 NREL/TP-5100-71949 (0.90, 7884 h/yr); Swanson 2010 used 0.85",TRUE,
+plant_dry_tpd,2000,dry t/d,,,,Swanson et al. 2010 (NREL/TP-6A20-46587) design scale (2000 dry t/d),TRUE,
+online_frac,0.90,,0.85,0.92,tri,"Davis et al. 2018 NREL/TP-5100-71949 (0.90, 7884 h/yr); Swanson et al. 2010 (NREL/TP-6A20-46587) used 0.85",TRUE,
 cepci_ratio_2007_to_2023,1.519,,,,,Chemical Engineering Plant Cost Index annual values 2007 and 2023 (Chemical Engineering magazine; index values not reproduced here under the publisher terms),TRUE,
 cepci_ratio_2015_to_2023,1.433,,,,,Chemical Engineering Plant Cost Index annual values 2015 and 2023 (Chemical Engineering magazine; index values not reproduced here under the publisher terms),TRUE,
-cap_A100_preprocessing,23,MUSD2007 installed @ 2667 wet t/d,,,,Swanson 2010 Table 17 LT (A100); basis stream 1 = 2667 Mg/d stover at 25% moisture,TRUE,scale on wet t/d into dryer
-cap_A200_gasification,28,MUSD2007 installed @ 395 MW feed LHV,,,,Swanson 2010 Table 17 LT (A200); basis 2000 dry t/d x 17.05 MJ/kg LHV (Channiwala-Parikh on Table 5 stover),TRUE,
-cap_A300_cleaning_agr,29,MUSD2007 installed @ 2930 t/d raw syngas,,,,"Swanson 2010 Table 17 LT (A300, incl. quench, amine AGR, LO-CAT); basis Fig.10 stream 13 = 2930 Mg/d",TRUE,
-cap_A400_synthesis,59,MUSD2007 installed @ 2930 t/d raw syngas,,,,"Swanson 2010 Table 17 LT (A400: compression, ZnO, SMR, WGS, PSA, FT)",TRUE,
-cap_A500_hydroprocessing,30,MUSD2007 installed @ 145 MW liquids,,,,Swanson 2010 Table 17 LT (A500); basis 32.3 MMGGE/yr x 120.3 MJ/GGE over 310 d,TRUE,
-cap_A600_power,39,MUSD2007 installed @ 31.4 MW gross,,,,Swanson 2010 Table 17 LT (A600); Table 14 gross 31.42 MW,TRUE,
-cap_A700_asu,20,MUSD2007 installed @ 569 t/d O2,,,,Swanson 2010 Table 17 LT (A700); Fig.10 stream 7 = 569 Mg/d O2,TRUE,
-bop_frac_of_installed,0.119,of other installed,,,,Swanson 2010 Table 17 LT: BOP 27 / 227,TRUE,
+cap_A100_preprocessing,23,MUSD2007 installed @ 2667 wet t/d,,,,Swanson et al. 2010 (NREL/TP-6A20-46587) Table 17 LT (A100); basis stream 1 = 2667 Mg/d stover at 25% moisture,TRUE,scale on wet t/d into dryer
+cap_A200_gasification,28,MUSD2007 installed @ 395 MW feed LHV,,,,Swanson et al. 2010 (NREL/TP-6A20-46587) Table 17 LT (A200); basis 2000 dry t/d x 17.05 MJ/kg LHV (Channiwala-Parikh on Table 5 stover),TRUE,
+cap_A300_cleaning_agr,29,MUSD2007 installed @ 2930 t/d raw syngas,,,,"Swanson et al. 2010 (NREL/TP-6A20-46587) Table 17 LT (A300, incl. quench, amine AGR, LO-CAT); basis Fig.10 stream 13 = 2930 Mg/d",TRUE,
+cap_A400_synthesis,59,MUSD2007 installed @ 2930 t/d raw syngas,,,,"Swanson et al. 2010 (NREL/TP-6A20-46587) Table 17 LT (A400: compression, ZnO, SMR, WGS, PSA, FT)",TRUE,
+cap_A500_hydroprocessing,30,MUSD2007 installed @ 145 MW liquids,,,,Swanson et al. 2010 (NREL/TP-6A20-46587) Table 17 LT (A500); basis 32.3 MMGGE/yr x 120.3 MJ/GGE over 310 d,TRUE,
+cap_A600_power,39,MUSD2007 installed @ 31.4 MW gross,,,,Swanson et al. 2010 (NREL/TP-6A20-46587) Table 17 LT (A600); Table 14 gross 31.42 MW,TRUE,
+cap_A700_asu,20,MUSD2007 installed @ 569 t/d O2,,,,Swanson et al. 2010 (NREL/TP-6A20-46587) Table 17 LT (A700); Fig.10 stream 7 = 569 Mg/d O2,TRUE,
+bop_frac_of_installed,0.119,of other installed,,,,Swanson et al. 2010 (NREL/TP-6A20-46587) Table 17 LT: BOP 27 / 227,TRUE,
 reformer_share_A400,0.30,of A400,0.17,0.4,tri,assumption: SMR + heat-exchange share of Swanson A400; (59-49)/59 = 0.17 is the LT-HT difference (lower bound),ASSUMPTION,
 ref_hc_C_frac_raw,0.16,,,,,Swanson LT reference hydrocarbon carbon share at gasifier exit (process.csv hc_C_frac_raw_bio),TRUE,
 cap_mrf,90,MUSD2015 @ 2500 t/d feedstock,45,135,tri,Zhang et al. 2025 Nat. Sustain. SI Table 17: RDF preparation 82 + mechanical biological treatment 8 (equipment investment) for 2500 t/d plant (SI Table 15),DERIVED,"equipment investment treated as installed cost (assumption); basis assumed wet MSW; sampled +-50% because the cost basis (installed or equipment, scope overlap with area A100) is uncertain"
 cap_co2_compression,25,MUSD2023 @ 2000 t/d CO2,15,40,tri,"assumption: CO2 drying + compression to 110 bar, 25 MUSD2023 at 2000 t/d, exponent 0.7",ASSUMPTION,
 cap_chlorine,4,MUSD2023 @ 10 t/d HCl,2,8,tri,"assumption: HCl scrubbing/caustic system, 4 MUSD2023 at 10 t/d HCl",ASSUMPTION,
-scale_exp,0.7,,0.6,0.8,tri,Swanson 2010 Eq. 12 uses 0.6-1.0 by equipment; 0.7 for the gasifier and 0.72 for the FT reactor (values cited there),TRUE,
-ic_frac_of_tic,0.421,of TIC,,,,Swanson 2010 Tables 10 & 17: IC = 89% of TPEC = 107/254 of TIC,TRUE,
-contingency,0.20,of TDIC,0.10,0.30,tri,Swanson 2010 Table 9/10,TRUE,
-working_capital,0.15,of FCI,,,,Swanson 2010 Table 9,TRUE,
-irr,0.10,,,,,Davis et al. 2018 NREL/TP-5100-71949 (10% IRR); Swanson 2010,TRUE,
-life_yr,30,yr,,,,Davis et al. 2018 NREL/TP-5100-71949 (30-year plant life); Swanson 2010 used 20,TRUE,
-equity_frac,0.40,,,,,"Davis et al. 2018 NREL/TP-5100-71949 (40% equity, 60% debt); Swanson 2010 used 100% equity",TRUE,
+scale_exp,0.7,,0.6,0.8,tri,Swanson et al. 2010 (NREL/TP-6A20-46587) Eq. 12 uses 0.6-1.0 by equipment; 0.7 for the gasifier and 0.72 for the FT reactor (values cited there),TRUE,
+ic_frac_of_tic,0.421,of TIC,,,,Swanson et al. 2010 (NREL/TP-6A20-46587) Tables 10 & 17: IC = 89% of TPEC = 107/254 of TIC,TRUE,
+contingency,0.20,of TDIC,0.10,0.30,tri,Swanson et al. 2010 (NREL/TP-6A20-46587) Table 9/10,TRUE,
+working_capital,0.15,of FCI,,,,Swanson et al. 2010 (NREL/TP-6A20-46587) Table 9,TRUE,
+irr,0.10,,,,,Davis et al. 2018 NREL/TP-5100-71949 (10% IRR); Swanson et al. 2010 (NREL/TP-6A20-46587),TRUE,
+life_yr,30,yr,,,,Davis et al. 2018 NREL/TP-5100-71949 (30-year plant life); Swanson et al. 2010 (NREL/TP-6A20-46587) used 20,TRUE,
+equity_frac,0.40,,,,,"Davis et al. 2018 NREL/TP-5100-71949 (40% equity, 60% debt); Swanson et al. 2010 (NREL/TP-6A20-46587) used 100% equity",TRUE,
 loan_rate,0.08,,0.06,0.1,tri,Davis et al. 2018 NREL/TP-5100-71949 (8% loan interest); range assumed,ASSUMPTION,
 loan_term,10,yr,,,,Davis et al. 2018 NREL/TP-5100-71949 (10-year loan),TRUE,
 tax_rate,0.21,,,,,"US federal corporate rate since 2018 (21%), as in Davis et al. 2018 NREL/TP-5100-71949",TRUE,
 tipping_fee,-62.6,USD/t raw MSW (metric),-93.1,-47.6,tri,"EREF 2023 MSW landfill tipping fees per US short ton: national unweighted average $56.80 (342 facilities); Southeast $43.18, Northeast $84.44; converted to metric tonnes (/0.90718)",TRUE,negative = revenue; 2023 USD; also charged for landfilling the glass recovered in the MRF
 plastic_price,20,USD/t wet plastic,-50,100,tri,assumption: MRF residue / mixed plastic waste price (negative = gate fee received),ASSUMPTION,
 metal_credit,300,USD/t recovered metal,150,500,tri,assumption: blended ferrous/non-ferrous scrap value at the MRF,ASSUMPTION,
-ash_disposal,40,USD/t ash,20,60,tri,assumption; Swanson 2010 Table 11 $23.52/t (2007) escalated,ASSUMPTION,
+ash_disposal,40,USD/t ash,20,60,tri,assumption; Swanson et al. 2010 (NREL/TP-6A20-46587) Table 11 $23.52/t (2007) escalated,ASSUMPTION,
 naoh_price,0.50,USD/kg,0.35,0.7,tri,assumption: caustic soda 2023 bulk price,ASSUMPTION,
-ft_catalyst,0.80,USD/GJ liquids,,,,"derived: Swanson 2010 Table 19 LT Co catalyst 6.13 MUSD2007 per 3-yr change = 2.04 MUSD/yr x CEPCI 1.519 / 3.88 PJ liquids per yr (145 MW, 310 d)",DERIVED,USD2023 per GJ liquids
+ft_catalyst,0.80,USD/GJ liquids,,,,"derived: Swanson et al. 2010 (NREL/TP-6A20-46587) Table 19 LT Co catalyst 6.13 MUSD2007 per 3-yr change = 2.04 MUSD/yr x CEPCI 1.519 / 3.88 PJ liquids per yr (145 MW, 310 d)",DERIVED,USD2023 per GJ liquids
 other_varopex,0.50,USD/GJ liquids,0.3,1.0,tri,"assumption: water, solvents, other chemicals",ASSUMPTION,
-hydroprocessing_opex,4.0,USD2007/bbl liquids,,,,Swanson 2010 Table 11 ($4.00/barrel produced),TRUE,
+hydroprocessing_opex,4.0,USD2007/bbl liquids,,,,Swanson et al. 2010 (NREL/TP-6A20-46587) Table 11 ($4.00/barrel produced),TRUE,
 elec_price_export,0.04,USD/kWh,0.03,0.08,tri,assumption informed by EIA Short-Term Energy Outlook 2024 as reported by the American Public Power Association (APPA): wholesale prices in most of the Eastern Interconnection $30-40/MWh (2023 similar); Pacific Northwest $82/MWh,ASSUMPTION,price received for exported power
 diesel_price,20.0,USD/GJ,17.3,21.2,tri,"EIA US Gulf Coast ULSD spot 2023 annual $2.734/gal (2024: $2.365) / GREET 2025 ULSD LHV 129,488 Btu/gal (136.6 MJ/gal)",TRUE,USD2023/GJ
 naphtha_price,17,USD/GJ,14,21,tri,"derived: EIA USGC conventional gasoline spot 2023 $2.485/gal / 118.4 MJ/gal = $21.0/GJ; FT naphtha (paraffinic, low octane) taken at ~80% of gasoline",ASSUMPTION,discount to gasoline assumed
 labor,4.0,MUSD2024/yr,3.0,8.0,tri,"assumption: 60 FTE, $4.0M/yr including 55% overhead (as in Amponsah et al. 2026 Frontiers in Fuels 4:1871799)",ASSUMPTION,"upper end allows for a larger staff or higher burdened salaries; used without deflation to 2023 USD (about 3% difference)"
-maintenance,0.02,of TIC/yr,,,,Swanson 2010 p.33 (2% of total installed equipment cost),TRUE,
-insurance_tax,0.02,of TIC/yr,,,,Swanson 2010 p.33 (2% of total installed equipment cost),TRUE,
+maintenance,0.02,of TIC/yr,,,,Swanson et al. 2010 (NREL/TP-6A20-46587) p.33 (2% of total installed equipment cost),TRUE,
+insurance_tax,0.02,of TIC/yr,,,,Swanson et al. 2010 (NREL/TP-6A20-46587) p.33 (2% of total installed equipment cost),TRUE,
 ccs_ts_cost,10.0,USD/t CO2,10.0,16.5,tri,"NETL QGESS CO2 T&S costs (Jul 2024): Midwest $10.00/t (transport 2.35 + storage 7.65), Texas 10.34, North Dakota 12.17, Montana 16.48; real 2023 USD",TRUE,
 jet_MJ_per_gal,126.4,MJ LHV/gal,,,,"GREET 2025 Rev1 Fuel_Specs: SPK (FT jet/HRJ) LHV 119,777 Btu/gal, density 2865.6 g/gal",TRUE,reporting only
 mrf_opex,30,USD/t raw MSW,20,45,tri,assumption: MRF/RDF preparation operating cost,ASSUMPTION,
