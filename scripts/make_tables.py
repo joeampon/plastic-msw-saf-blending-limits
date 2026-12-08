@@ -92,32 +92,17 @@ def table3_limits():
         for _, a in BASES
         for m in ("CI_none", "CI_landfill", "CI_incineration", "CI_us_mix")
     }
-    title = (
-        "**Table 3 | Blending limits for US residual MSW with added plastic (US resin mix), with capture of the "
-        "AGR CO₂.**"
-    )
-    note = (
-        "Limits are the plastic share of the as-received plant feed (%) up to which the fuel meets each target at "
-        f"every smaller share (equation (20)); central case, with Monte Carlo 5th–95th percentiles ({N_MC:,} draws) in "
-        "parentheses where the 95th percentile is above zero. Column headings give the target as a reduction "
-        "below the fossil comparator and the threshold in g CO₂e MJ⁻¹. Physical rows apply each target to the "
-        "physical carbon intensity (equations (8)–(12)); CORSIA rows are carbon-intensity tests under CORSIA's methods (equations (13) and (14)), not certification, "
-        "with the landfill emissions credit (LEC). ^Cl^ The 1 wt% chlorine cap binds; the limit set by carbon "
-        "intensity lies higher. 0, MSW alone misses the target and no larger share meets it. Without capture, "
-        "MSW alone has a carbon intensity of "
-        f"{ci0[('us_residual_2018', 'CI_none')]:.1f}, {ci0[('us_residual_2018', 'CI_landfill')]:.1f}, "
-        f"{ci0[('us_residual_2018', 'CI_incineration')]:.1f} and {ci0[('us_residual_2018', 'CI_us_mix')]:.1f} "
-        "g CO₂e MJ⁻¹ with no counterfactual, landfill, incineration and the US fate mix on the EPA composition "
-        f"({ci0[('us_residual_2018_14C', 'CI_none')]:.1f}, {ci0[('us_residual_2018_14C', 'CI_landfill')]:.1f}, "
-        f"{ci0[('us_residual_2018_14C', 'CI_incineration')]:.1f} and {ci0[('us_residual_2018_14C', 'CI_us_mix')]:.1f} "
-        "on the ¹⁴C-anchored composition). The limits for incineration then reach the chlorine cap "
-        f"({p(xcl['us_residual_2018'])}% and {p(xcl['us_residual_2018_14C'])}%) for every target except 70% below 94, "
-        "and on the ¹⁴C-anchored composition the 10% threshold admits "
-        f"{p(oth.get('CI_landfill', 0))}% plastic with landfill and {p(oth.get('CI_us_mix', 0))}% with the US fate mix; "
-        "all other physical and CORSIA actual-value limits without capture are zero (the CORSIA default value does "
-        "not depend on capture)."
-    )
-    return "\n".join([title, "", *lines, "", note])
+    # the article's Table 3 and its note come from article_tables.py; check the note's numbers against the results
+    from article_tables import TABLE3_NOTE, table3_markdown
+
+    expect = [f"{ci0[(a, m)]:.1f}" for _, a in BASES for m in ("CI_none", "CI_landfill", "CI_incineration", "CI_us_mix")]
+    expect += [p(xcl["us_residual_2018"]), p(xcl["us_residual_2018_14C"])]
+    expect += [p(oth.get("CI_landfill", 0)), p(oth.get("CI_us_mix", 0))]
+    missing = [v for v in expect if v not in TABLE3_NOTE]
+    if missing:
+        raise RuntimeError(f"Table 3 note does not match results/envelope.csv: {missing}")
+    return table3_markdown()
+
 
 
 def load(f):
@@ -281,5 +266,5 @@ def plain(md):
 
 
 if __name__ == "__main__":
-    OUT.write_text(plain(table1_design() + "\n\n\n" + table3_limits()) + "\n", encoding="utf-8", newline="\n")
+    OUT.write_text(plain(table1_design()) + "\n\n\n" + table3_limits() + "\n", encoding="utf-8", newline="\n")
     print("Tables 1 and 3 written to results/tables.md")

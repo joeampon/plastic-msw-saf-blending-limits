@@ -82,9 +82,26 @@ def _legend_rows(ax, rows, y0, dy, x0=3.0, fs=FN_):
             xx += 7.2 + 1.5 * len(name.replace("$_2$", "2")) + 4.5
 
 
+def _fit_width(fig, width_mm=171.0, scale_all=False):
+    """Set the drawing to the RSC double-column width (17.1 cm). By default text keeps its point size; with
+    scale_all, text and line widths shrink with the drawing (used where the smallest text stays at or above 7 pt)."""
+    from matplotlib.text import Text
+    from matplotlib.lines import Line2D as _L
+    from matplotlib.patches import Patch as _P
+
+    w, h = fig.get_size_inches()
+    k = width_mm * S.MM / w
+    fig.set_size_inches(w * k, h * k)
+    if scale_all:
+        for t in fig.findobj(Text):
+            t.set_fontsize(t.get_fontsize() * k)
+        for o in fig.findobj(lambda o: isinstance(o, (_L, _P))):
+            o.set_linewidth(o.get_linewidth() * k)
+
+
 def fig1_process_flow(out):
     import csv
-    from pfd_kit import PFD, GREY
+    from pfd_kit import PFD, GREY, INK as INK_
 
     js = json.loads((RES / "process_streams.json").read_text(encoding="utf-8"))
     c = js["cases"][1]
@@ -99,7 +116,7 @@ def fig1_process_flow(out):
         used.append((sid, key, c[key]))
         return fmt(key)
 
-    e = PFD(183, 159, ybot=-20.5)
+    e = PFD(183, 159, ybot=-24.0)
     y1 = 128
     cv = e.conveyor(13, y1 - 3.2, 15, 6.4)
     e.tag(20.5, y1 + 5.2, "M-101", "Materials\nrecovery")
@@ -135,11 +152,18 @@ def fig1_process_flow(out):
     e.vessel(132, 116, 10, 26, "cat")
     e.tag(137, 113.6, "R-102", "Autothermal\nreformer", va="top")
     e.stream([(112, 137), (132, 137)], "proc")
-    e.text(122, 138.6, "raw syngas", ha="center", va="bottom")
+    e.text(122, 138.6, "gasifier gas", ha="center", va="bottom")
     e.column(158, 114, 8, 26, trays=7)
     e.tag(162, 141.8, "T-101", "Quench,\nscrubber")
     e.stream([(142, 129), (158, 129)], "proc")
-    e.text(150, 130.6, f"S10  {v('S10', 'raw_syngas')}", ha="center", va="bottom")
+    # E-101: raw-gas cooler; the model recovers this heat as steam for B-301/G-301
+    from matplotlib.patches import Circle as _Circ
+
+    e.ax.add_patch(_Circ((150, 129), 2.5, fc="white", ec=INK_, lw=0.85, zorder=4))
+    e.ax.plot([147.5, 148.6, 149.5, 150.5, 151.4, 152.5], [129, 130.6, 127.4, 130.6, 127.4, 129], color=INK_, lw=0.8, zorder=5)
+    e.text(150, 131.9, "E-101", ha="center", va="bottom", bold=True)
+    e.text(150, 125.8, "Syngas\ncooler", ha="center", va="top")
+    e.text(150, 119.6, f"S10  {v('S10', 'raw_syngas')}", ha="center", va="top")
     e.stream([(162, 114), (162, 110.4)], "liq", arrow=False)
     e.flag(162, 104.8, "WW", "d", "liq", w=8.0)
     c["ww_total"] = c["condensate"] + c["HCl_NH3"]
@@ -179,7 +203,7 @@ def fig1_process_flow(out):
     )
     used.append(("S13", "H2_CO_clean", c["H2_CO_clean"]))
     e.column(14, y2 - 2, 8, 22, trays=6)
-    e.tag(23.6, y2 + 9, "A-101", "Air separation,\n95% O$_2$", ha="left", va="center")
+    e.tag(23.6, y2 + 9, "A-101", "Air separation,\n95% O₂", ha="left", va="center")
     e.flag(2.5, y2 + 2, "Air", "r", "proc", w=8.0)
     e.stream([(10.5, y2 + 2), (14, y2 + 2)], "proc")
     e.stream([(14, y2 + 14), (8.5, y2 + 14)], "proc")
@@ -217,7 +241,7 @@ def fig1_process_flow(out):
     e.boiler(132, y3 - 18, 16, 30)
     e.tag(130.4, y3 + 11.0, "B-301", "Boiler", ha="right", va="bottom")
     e.flag(120.6, y3 + 4, "FG", "r", "fuel", w=8.0)
-    e.text(120.8, y3 + 6.4, f"S22  {v('S22', 'fuel_gas')}", ha="left", va="bottom")
+    e.text(130.4, y3 + 6.4, f"S22  {v('S22', 'fuel_gas')}", ha="right", va="bottom")
     e.stream([(128.6, y3 + 4), (132, y3 + 4)], "fuel")
     e.flag(114.0, y3 - 10, "Char, ash", "r", "solid", w=14.0)
     e.stream([(128.0, y3 - 10), (132, y3 - 10)], "solid")
@@ -232,38 +256,24 @@ def fig1_process_flow(out):
     used.append(("power", "net_power_MW", c["net_power_MW"]))
     e.stream([(148, y3 - 16.5), (152.8, y3 - 16.5)], "proc")
     e.flag(153, y3 - 16.5, "Steam", "r", "proc", w=10.2)
-    e.text(164.6, y3 - 16.5, "to R-101, R-103", va="center", color=GREY)
+    e.text(164.4, y3 - 16.5, "to R-101/103", va="center", color=GREY)
     e.stream([(140, y3 - 18), (140, y3 - 21.5)], "solid", arrow=False)
     e.flag(140, y3 - 27.1, "Ash", "d", "solid", w=8.0)
     e.text(145.0, y3 - 24.3, f"S17  {v('S17', 'ash')}", va="center")
     e.legend(2, -4.0, ("proc", "liq", "solid", "fuel", "prod", "power"))
-    e.text(
-        2,
-        -8.6,
-        f"Flows in t h$^{{-1}}$ at 20 wt% added plastic, {D * 24:,.0f} dry t d$^{{-1}}$, CO$_2$ captured. "
-        "R-101 and R-102 are modelled as one adiabatic block at 900 °C.",
-        color=GREY,
-    )
-    e.text(
-        2,
-        -11.8,
-        "Flags join streams across the sheet. S8, oxidant (95 mol% O$_2$, rest N$_2$ and Ar); FG, fuel-gas header "
-        "to B-301 (S22, FT tail gas and refinery light ends);",
-        color=GREY,
-    )
-    e.text(
-        2,
-        -15.0,
-        "WW, water to treatment: S11 quench and scrubber water (condensate with the HCl and NH$_3$ removed), "
-        "S20 shift knock-out water, S21 FT reaction water.",
-        color=GREY,
-    )
-    e.text(
-        2,
-        -18.2,
-        f"Tar ({c['tar']:.1f}) goes to B-301 and H$_2$S ({c['h2s']:.1f}) to sulfur recovery.",
-        color=GREY,
-    )
+    foot = [
+        f"Flows in t h$^{{-1}}$ at 20 wt% added plastic, {D * 24:,.0f} dry t d$^{{-1}}$, CO$_2$ captured. R-101 and R-102 are "
+        "modelled as one adiabatic block",
+        "at 900 °C; E-101 recovers heat as steam. Flags join streams across the sheet. S8, oxidant (95 mol% O$_2$, "
+        "rest N$_2$ and Ar);",
+        "FG, fuel-gas header to B-301 (S22, FT tail gas and refinery light ends); WW, water to treatment: S11 quench "
+        "and scrubber",
+        "water (condensate with the HCl and NH$_3$ removed), S20 shift knock-out water, S21 FT reaction water. "
+        f"Tar ({c['tar']:.1f}) goes to",
+        f"B-301 and H$_2$S ({c['h2s']:.1f}) to sulfur recovery.",
+    ]
+    for k_, line in enumerate(foot):
+        e.text(2, -8.6 - 3.1 * k_, line, color=GREY)
     with open(RES / "Fig1_process_flow_values.csv", "w", newline="", encoding="utf-8") as fh:
         w_ = csv.writer(fh, lineterminator="\n")
         w_.writerow(["stream", "quantity", "value", "unit"])
@@ -276,6 +286,7 @@ def fig1_process_flow(out):
                     "MW" if key.endswith("_MW") else ("mol/mol" if key == "H2_CO_clean" else "t/h"),
                 ]
             )
+    _fit_width(e.fig)
     S.save(e.fig, out)
 
 
@@ -402,7 +413,7 @@ def fig2_system_boundary(out):
     bx(26, 80, 26, 11, "Chemicals,\ncatalysts", key="util", tfs=TB - 0.4)
     bx(26, 69, 26, 9.5, "Grid power\n(if net import)", key="util", tfs=TB - 0.8)
     bx(62.0, 72, 52, 16, "Compression, pipeline,\ngeological injection", key="ccs")
-    bx(127.0, 71, 25, 17, "Exported\npower", "co-product", key="util")
+    bx(127.0, 71, 25, 17, "Exported\npower", "displaces grid", key="util")
     bx(155.0, 71, 23, 17, "Naphtha", "co-product", key="util")
 
     k = L["mat"]
@@ -622,4 +633,5 @@ def fig2_system_boundary(out):
         ],
     ]
     _legend_rows(ax, rows, 6.6, 4.8, fs=LB)
+    _fit_width(fig, scale_all=True)
     S.save(fig, out)

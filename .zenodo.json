@@ -3,12 +3,37 @@
   "upload_type": "software",
   "description": "Model, input data, results and scripts that reproduce every number, table and figure of the article \"Plastic blending limits for sustainable aviation fuel from municipal solid waste\" (Sustainable Energy & Fuels, manuscript SE-ART-10-2026-001335), including the analyses added in revision. Run python reproduce.py; see README.md.",
   "creators": [
-    {"name": "Amponsah, Joseph", "affiliation": "Department of Mechanical Engineering, Iowa State University"},
-    {"name": "Dubey, Pallavi", "affiliation": "Department of Mechanical Engineering, Iowa State University"},
-    {"name": "Shi, Jian", "affiliation": "Department of Biosystems and Agricultural Engineering, University of Kentucky"},
-    {"name": "Mba Wright, Mark", "affiliation": "Department of Mechanical Engineering, Iowa State University"}
+    {
+      "name": "Amponsah, Joseph",
+      "affiliation": "Department of Mechanical Engineering, Iowa State University",
+      "orcid": "0000-0002-7492-1887"
+    },
+    {
+      "name": "Dubey, Pallavi",
+      "affiliation": "Department of Mechanical Engineering, Iowa State University"
+    },
+    {
+      "name": "Shi, Jian",
+      "affiliation": "Department of Biosystems and Agricultural Engineering, University of Kentucky",
+      "orcid": "0000-0003-3022-4446"
+    },
+    {
+      "name": "Mba Wright, Mark",
+      "affiliation": "Department of Mechanical Engineering, Iowa State University",
+      "orcid": "0000-0003-1468-2391"
+    }
   ],
   "license": "MIT",
-  "keywords": ["sustainable aviation fuel", "municipal solid waste", "plastic", "gasification", "Fischer-Tropsch", "life-cycle assessment", "CORSIA", "techno-economic analysis"],
-  "version": "v1.1.0"
+  "keywords": [
+    "sustainable aviation fuel",
+    "municipal solid waste",
+    "plastic",
+    "gasification",
+    "Fischer-Tropsch",
+    "life-cycle assessment",
+    "CORSIA",
+    "techno-economic analysis"
+  ],
+  "version": "v1.1.1",
+  "notes": "Code (src/, scripts/, tests/) is released under the MIT licence (LICENSE); data, results and figures under CC BY 4.0 (LICENSE-data)."
 }

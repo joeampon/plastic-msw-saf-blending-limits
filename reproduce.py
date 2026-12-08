@@ -25,6 +25,7 @@ def steps(args):
         ["scripts/process_streams.py"],
         ["scripts/make_figures.py"],
         ["scripts/make_tables.py"],
+        ["scripts/si/build_si.py", "--md-only"],
     ]
 
 

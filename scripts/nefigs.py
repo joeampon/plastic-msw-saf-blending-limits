@@ -108,11 +108,11 @@ def fig3():
     ]
     ax = axs[0]
     sets = [
-        ("V3", "Swanson et al. design case", "o", "#2b7bba", 100),
-        ("V4 Swindon pilot (fixed", "Swindon RDF pilot", "s", "#e9a23b", 100),
-        ("V5", "Commercial MSW gasifier", "D", "#1ca37b", 1),
+        ("V3", "Swanson design case", "o", "#2b7bba", 100),
+        ("V4 Swindon pilot (fixed", "Swindon pilot", "s", "#e9a23b", 100),
+        ("V5", "Commercial gasifier", "D", "#1ca37b", 1),
     ]
-    lim = (0, 50)
+    lim = (0, 55)
     ax.fill_between(lim, [l - 5 for l in lim], [l + 5 for l in lim], color="#eef1f4", lw=0, zorder=0)
     ax.plot(lim, lim, color="#3d3d3d", lw=0.9, zorder=1)
     for key, lab, mk, c, sc in sets:
@@ -120,7 +120,7 @@ def fig3():
         if key.startswith("V4"):
             v = v[v.quantity.str.startswith("H2O share")]
         ax.plot(v.reference * sc, v.model * sc, mk, ms=6, color=c, mec="white", mew=0.7, ls="", label=lab, zorder=4)
-    ax.text(48, 2, "1:1 ± 5 points", fontsize=S.FS_XS, color="#6f6f6f", va="bottom", ha="right", style="italic")
+    ax.text(53, 2, "1:1 ± 5 points", fontsize=S.FS_XS, color="#6f6f6f", va="bottom", ha="right", style="italic")
     ax.set_xlim(*lim)
     ax.set_ylim(*lim)
     ax.set_xlabel("Reference (mol%)")
@@ -189,7 +189,7 @@ def fig3():
     )
     ax.set_xlabel("Non-biogenic share of feed carbon (%)")
     ax.set_ylabel("Core value (g CO$_2$e MJ$^{-1}$)")
-    ax.set_title("CORSIA core value", loc="left")
+    ax.set_title("CORSIA default value (core LCA)", loc="left")
     ax.set_ylim(0, 240)
     ax.set_xlim(0, 100)
     ax.text(
@@ -259,8 +259,10 @@ def _xcl_pvc():
     return float(np.interp(CLMAX, d.Cl_dry, d.x)) * 100
 
 
-def _poly(ax, col, sc, xmax=90):
+def _poly(ax, col, sc, xmax=90, pvc=True):
     for pl in S.POLY:
+        if pl == "PVC" and not pvc:
+            continue
         d = sel(US, pl, False)
         d = d[d.x <= (xmax if pl != "PVC" else 5.0) / 100]
         x, y = d.x.values * 100, d[col].values * sc
@@ -292,7 +294,7 @@ def _poly(ax, col, sc, xmax=90):
 
 def fig4():
     fig, axs = plt.subplots(2, 2, figsize=(S.W2, 128 * S.MM))
-    fig.subplots_adjust(left=0.085, right=0.985, top=0.9, bottom=0.085, wspace=0.28, hspace=0.42)
+    fig.subplots_adjust(left=0.085, right=0.985, top=0.86, bottom=0.085, wspace=0.28, hspace=0.42)
     specs = [
         ("jet_MJ", 1.0, "GJ per dry tonne of feed", (3.5, 13), "Jet fuel yield"),
         ("carbon_eff", 100, "% of feed carbon", (24, 39), "Carbon recovered in liquid fuels"),
@@ -311,9 +313,9 @@ def fig4():
                 d.x * 100, CD_A + CD_B * d.fossil_C_share, color=S.CORSIA_DEF, lw=1.5, ls=(0, (5, 2, 1, 2)), zorder=2
             )
             ax.text(
-                60, 128, "ICAO default value\n(US resin mix)", fontsize=S.FS_XS, color=S.CORSIA_DEF, ha="left", va="top"
+                52, 128, "ICAO default value\n(US resin mix)", fontsize=S.FS_XS, color=S.CORSIA_DEF, ha="left", va="top"
             )
-        _poly(ax, col, sc)
+        _poly(ax, col, sc, pvc=False)
         ax.set_xlabel("Added plastic (wt% of feed)")
         ax.set_ylabel(lab)
         ax.set_title(title, loc="left")
@@ -326,7 +328,7 @@ def fig4():
     ]
     h += [
         Line2D(
-            [], [], color=S.POLY_COL["PVC"], lw=1.3, ls=(0, (1.5, 1.5)), label=f"PVC (over Cl cap at {_xcl_pvc():.1f}%)"
+            [], [], color="none", lw=0, label=f"PVC: over Cl cap at {_xcl_pvc():.1f}%, not drawn"
         ),
         Line2D(
             [],
@@ -341,7 +343,7 @@ def fig4():
             label="beyond 1 wt% Cl cap",
         ),
     ]
-    box_legend(fig, h, loc="upper center", bbox_to_anchor=(0.53, 1.0), ncol=6, fontsize=S.FS_XS)
+    box_legend(fig, h, loc="upper center", bbox_to_anchor=(0.53, 1.01), ncol=3, fontsize=S.FS_XS)
     save(fig, "Fig4_blending_physics")
 
 
@@ -386,7 +388,7 @@ def _ci_bars(ax, arch, show_y):
                 neg += v
         ax.plot(r.CI_landfill, y, "D", ms=6, color="white", mec="#c0392b", mew=1.6, zorder=6)
         ax.text(pos + 4, y, num(r.CI_landfill), fontsize=S.FS_XS, fontweight="bold", va="center", color="#c0392b")
-        labs.append((y, f"{x * 100:.0f}% plastic"))
+        labs.append((y, f"{x * 100:.0f}% plastic" + ("*" if x * 100 > 30.2 else "")))
     ax.axvline(0, color="#262626", lw=0.8)
     ax.axvline(THR["50%"], color="#6f6f6f", lw=1.0, ls=(0, (4, 2.5)))
     ax.text(THR["50%"] + 2, -0.75, "50% below 89", fontsize=S.FS_XS, color="#6f6f6f", va="center")
@@ -552,7 +554,7 @@ def _heat(ax, arch, show_y):
                 color=c,
             )
             if st == "chlorine":
-                ax.text(j + 0.44, i - 0.4, "Cl", ha="right", va="top", fontsize=S.FS_XS - 0.3, color=c)
+                ax.text(j + 0.44, i - 0.33, "Cl", ha="right", va="top", fontsize=S.FS_XS - 0.3, color=c)
     for k in range(1, Mx.shape[1]):
         ax.axvline(k - 0.5, color="white", lw=1.6)
     for k in range(1, Mx.shape[0]):
@@ -696,7 +698,7 @@ def fig6():
     ax.set_xlim(-0.55, 3.55)
     ax.set_ylim(0, 58)
     ax.set_ylabel("Blending limit (wt% plastic)")
-    ax.set_title("50% below 89 g CO$_2$e MJ$^{-1}$, with capture", loc="left")
+    ax.set_title("50% below 89, with capture", loc="left")
     h = [
         Line2D([], [], marker="o", ls="", ms=7, color=S.BASE[US], mec="white", label="EPA baseline"),
         Line2D([], [], marker="D", ls="", ms=6.5, color=S.BASE[US14], mec="white", label="¹⁴C-anchored"),
@@ -714,7 +716,7 @@ RB = [
     ("cdef", S.CORSIA_DEF, "-", "CORSIA default − landfill credit"),
     ("cact1", S.CAP[True], "-", "CORSIA actual − credit, capture"),
     ("cact1nb", S.CAP[True], (0, (4, 2)), "same, biogenic storage credited"),
-    ("cact0", "#5b6b7c", "-", "CORSIA actual − credit, no capture"),
+    ("cact0", "#5b6b7c", (0, (1, 1.2)), "CORSIA actual − credit, no capture"),
 ]
 
 
@@ -770,14 +772,14 @@ def fig8():
         d = sel(arch, MIX, True)
         d0 = sel(arch, MIX, False)
         ax.set_xlim(0, 60)
-        ax.set_ylim(-10, 185)
+        ax.set_ylim(-25, 185)
         thr(ax, THR["CORSIA 10%"], None)
         thr(ax, THR["50%"], None)
         for yv, t in ((THR["CORSIA 10%"], f"{THR['CORSIA 10%']:.1f}"), (THR["50%"], f"{THR['50%']:.1f}")):
             ax.text(61, yv, t, fontsize=S.FS_XS, color="#6f6f6f", va="center", ha="left", clip_on=False)
         ax.axhline(0, color="#262626", lw=0.7)
-        ax.plot(d0.x * 100, d0.corsia_actual_landfill, color=col["cact0"], lw=2.0)
-        ax.plot(d0.x * 100, d0.corsia_default_landfill, color=col["cdef"], lw=2.0)
+        ax.plot(d0.x * 100, d0.corsia_actual_landfill, color=col["cact0"], lw=2.0, ls=(0, (1, 1.2)))
+        ax.plot(d.x * 100, d.corsia_default_landfill, color=col["cdef"], lw=2.0)
         ax.plot(d.x * 100, d.corsia_actual_landfill, color=col["cact1"], lw=2.0)
         ax.plot(d.x * 100, d.corsia_actual_biocredit_landfill, color=col["cact1"], lw=1.6, ls=(0, (4, 2)))
         ax.plot(d.x * 100, d.CI_landfill, color=col["phys"], lw=2.0)
@@ -785,7 +787,7 @@ def fig8():
             ("corsia_actual_landfill", True, col["cact1"]),
             ("corsia_actual_biocredit_landfill", True, col["cact1"]),
             ("CI_landfill", True, col["phys"]),
-            ("corsia_default_landfill", False, col["cdef"]),
+            ("corsia_default_landfill", True, col["cdef"]),
         ):
             e = env(arch, mth, "CORSIA 10%", ccs)
             if e.status == "cross":
@@ -858,12 +860,12 @@ def fig8():
 
 def fig9():
     fig = plt.figure(figsize=(S.W2, 175 * S.MM))
-    ax = fig.add_axes([0.09, 0.6, 0.89, 0.33])
+    ax = fig.add_axes([0.125, 0.6, 0.86, 0.33])
     archs = S.ARCHS
     ww = 0.2
     ser = [
         ("Default value", lambda r0, r1: CD_A + CD_B * r0.fossil_C_share, S.tint(S.CORSIA_DEF, 0.45)),
-        ("Default − landfill credit", lambda r0, r1: r0.corsia_default_landfill, S.CORSIA_DEF),
+        ("Default − landfill credit", lambda r0, r1: r1.corsia_default_landfill, S.CORSIA_DEF),
         ("Actual − credit, capture", lambda r0, r1: r1.corsia_actual_landfill, S.CAP[True]),
         (
             "same, biogenic storage credited",
@@ -906,7 +908,7 @@ def fig9():
     lg.get_frame().set_linewidth(0.6)
     ygrid(ax)
     ax.tick_params(axis="x", length=0)
-    letter(ax, "a", -0.08, 1.04)
+    letter(ax, "a", -0.115, 1.04)
     ax.set_ylim(0, 155)
     ax = fig.add_axes([0.1, 0.05, 0.4, 0.4], projection="polar")
     _radar(ax)
@@ -1020,7 +1022,7 @@ def _xheat(ax, method, target, ccs, show_y=True, vmax=50):
             c = "white" if v > 26 else S.INK
             ax.text(j, i, t, ha="center", va="center", fontsize=S.FS, fontweight="bold", color=c)
             if st == "chlorine":
-                ax.text(j + 0.44, i - 0.4, "Cl", ha="right", va="top", fontsize=S.FS_XS - 0.3, color=c)
+                ax.text(j + 0.44, i - 0.33, "Cl", ha="right", va="top", fontsize=S.FS_XS - 0.3, color=c)
     for k in range(1, Mx.shape[1]):
         ax.axvline(k - 0.5, color="white", lw=1.5 if k != 2 else 5)
     for k in range(1, Mx.shape[0]):
@@ -1035,7 +1037,7 @@ def _xheat(ax, method, target, ccs, show_y=True, vmax=50):
     for sp in ax.spines.values():
         sp.set_visible(False)
     nr = len(S.POLY)
-    for lo, hi, lab in ((-0.45, 1.45, "US residual"), (1.55, 5.45, "Income group (What a Waste 3.0)")):
+    for lo, hi, lab in ((-0.45, 1.45, "US residual"), (1.55, 5.45, "Income group")):
         ax.plot([lo, hi], [nr + 0.5, nr + 0.5], color="#7f7f7f", lw=0.8, clip_on=False)
         ax.text((lo + hi) / 2, nr + 0.62, lab, ha="center", va="top", fontsize=S.FS_XS, clip_on=False)
     ax.set_xlim(-0.5, 5.5)
@@ -1094,7 +1096,7 @@ def fig11():
     lg = ax.legend(
         loc="lower right",
         fontsize=S.FS_XS,
-        title=f"Case (N = {SOB_N}; bars: 95% bootstrap CI)",
+        title=f"Case (N = {SOB_N}; bars: 95% bootstrap interval)",
         title_fontsize=S.FS_XS,
         alignment="left",
     )
@@ -1152,7 +1154,7 @@ def _mc_at(arch, ccs, key, xv):
     return np.array([np.interp(xv, MC["x"], row) for row in arr])
 
 
-SHORT = {"none": "None", "landfill": "Landfill", "us_mix": "US mix"}
+SHORT = {"none": "None", "landfill": "Landfill", "us_mix": "US fate mix"}
 LIM_CASES = (("none", "No counterfactual"), ("landfill", "Otherwise landfilled"), ("us_mix", "US fate mix"))
 
 
@@ -1162,8 +1164,8 @@ def fig12():
     SW = pd.read_csv(RES / "rev_tea_sweep.csv")
     HV = pd.read_csv(RES / "hv_check.csv")
     jet_draw = MC["params"][:, list(MC["names"]).index("tea:fossil_jet_price")]
-    fig = plt.figure(figsize=(S.W2, 105 * S.MM))
-    ax = fig.add_axes([0.075, 0.30, 0.33, 0.58])
+    fig = plt.figure(figsize=(S.W2, 112 * S.MM))
+    ax = fig.add_axes([0.085, 0.30, 0.33, 0.58])
     labels, w = [], 0.36
     xpos = 0
     for k, arch in enumerate((US, US14)):
@@ -1192,8 +1194,9 @@ def fig12():
                    hatch="////" if e.status == "chlorine" else None)
             lo_, hi_ = np.percentile(b, [5, 95])
             ax.errorbar([xp], [mv], yerr=[[mv - lo_], [hi_ - mv]], fmt="none", ecolor="#262626", elinewidth=0.9, capsize=2.5)
-            ax.text(xp, 9.0, f"{mv:.1f}", ha="center", va="bottom", fontsize=S.FS_XS - 1.2, color="white", rotation=90, fontweight="bold")
-            ax.text(xp, 1.2, f"{100 * xs_:.0f}%", ha="center", va="bottom", fontsize=S.FS_XS - 1.2, color="white", rotation=90)
+            bb = dict(boxstyle="square,pad=0.12", fc=S.BASE[arch], ec="none") if e.status == "chlorine" else None
+            ax.text(xp, 9.0, f"{mv:.1f}", ha="center", va="bottom", fontsize=S.FS_XS - 1.2, color="white", rotation=90, fontweight="bold", bbox=bb)
+            ax.text(xp, 1.2, f"{100 * xs_:.0f}%", ha="center", va="bottom", fontsize=S.FS_XS - 1.2, color="white", rotation=90, bbox=bb)
         labels.append(SHORT[cf])
     ax.axhspan(JET_LO, JET_HI, color="#c0392b", alpha=0.18, lw=0, zorder=0)
     ax.set_xticks(range(4), labels, fontsize=S.FS_XS - 0.4)
@@ -1207,7 +1210,7 @@ def fig12():
     ygrid(ax)
     letter(ax, "a", -0.17, 1.04)
 
-    ax = fig.add_axes([0.53, 0.42, 0.20, 0.46])
+    ax = fig.add_axes([0.535, 0.44, 0.19, 0.44])
     sw = SW[(SW.archetype == US) & SW.plastic_price.notna()]
     pp = np.sort(sw.plastic_price.unique())
     tf = np.sort(sw.tipping_fee.unique())
@@ -1218,18 +1221,22 @@ def fig12():
     ax.clabel(cs, fmt={0: "no change"}, fontsize=S.FS_XS - 1.0)
     for v, lab in ((-tp["tipping_fee"], "US average"), (93.1, "Northeast"), (47.6, "Southeast")):
         ax.axhline(v, color="#4d4d4d", lw=0.6, ls=(0, (2, 2)))
-        ax.text(pp[-1] - 2, v + (0.8 if v < 55 else -0.8), lab, ha="right", va="bottom" if v < 55 else "top", fontsize=S.FS_XS - 1.2, color="#262626")
+        if v < 55:
+            ax.text(pp[-1] - 3, v + 0.8, lab, ha="right", va="bottom", fontsize=S.FS_XS - 1.2, color="#262626")
+        else:
+            ax.text(pp[0] + 3, v + 0.8, lab, ha="left", va="bottom", fontsize=S.FS_XS - 1.2, color="#262626")
+    ax.set_ylim(44.5, 97)
     ax.plot(tp["plastic_price"], -tp["tipping_fee"], "o", ms=5, color="white", mec="#262626", mew=1.2, zorder=5)
-    ax.set_xlabel("Plastic price (USD t$^{-1}$, as received)")
+    ax.set_xlabel("Plastic price (USD t$^{-1}$)")
     ax.set_ylabel("Tipping fee (USD t$^{-1}$)")
     ax.set_title("20% plastic vs none", loc="left")
-    cax = fig.add_axes([0.53, 0.235, 0.20, 0.022])
+    cax = fig.add_axes([0.535, 0.235, 0.19, 0.022])
     cb = fig.colorbar(im, cax=cax, orientation="horizontal")
     cb.set_label("Change in selling price (USD GJ$^{-1}$)", fontsize=S.FS_XS - 0.6)
     cb.ax.tick_params(labelsize=S.FS_XS - 0.8)
     letter(ax, "b", -0.42, 1.08)
 
-    ax = fig.add_axes([0.82, 0.30, 0.17, 0.58])
+    ax = fig.add_axes([0.845, 0.30, 0.145, 0.58])
     for j, (cf, lab) in enumerate(LIM_CASES):
         for k, arch in enumerate((US, US14)):
             e = E_[(E_.archetype == arch) & (E_.plastic == MIX) & (E_.ccs) & (E_.method == f"CI_{cf}") & (E_.target == "50%")].iloc[0]
@@ -1247,8 +1254,8 @@ def fig12():
                 ax.errorbar([xp], [v], yerr=[[max(v - lo_, 0)], [max(hi_ - v, 0)]], fmt="o" if ii else "s", ms=4.5,
                             color=S.BASE[arch], mfc=S.BASE[arch] if ii else "white", mec=S.BASE[arch], mew=1.0,
                             elinewidth=1.0, capsize=2)
-    ax.set_xticks(range(3), [SHORT[c] for c, _ in LIM_CASES], fontsize=S.FS_XS - 0.4)
-    ax.set_ylabel("USD per t CO$_2$e avoided")
+    ax.set_xticks(range(3), [SHORT[c] for c, _ in LIM_CASES], fontsize=S.FS_XS - 0.4, rotation=35, ha="right", rotation_mode="anchor")
+    ax.set_ylabel("USD t$^{-1}$ CO$_2$e avoided")
     ax.set_ylim(0, None)
     ax.set_ylim(0, ax.get_ylim()[1] * 1.3)
     ax.set_title("Abatement cost", loc="left")
@@ -1257,7 +1264,7 @@ def fig12():
     lg = ax.legend(handles=hh, loc="upper left", fontsize=S.FS_XS - 0.6, handlelength=1.0)
     lg.get_frame().set_linewidth(0.6)
     ygrid(ax)
-    letter(ax, "c", -0.5, 1.04)
+    letter(ax, "c", -0.55, 1.04)
     save(fig, "Fig12_price_of_the_limit")
 
 
@@ -1353,7 +1360,7 @@ def sfig1():
     ax.text(
         102, -0.62, "fossil\nshare", ha="left", va="center", fontsize=S.FS_XS - 0.3, color="#6f6f6f", linespacing=1.0
     )
-    ax.set_yticks(range(3), ["MSW alone", "+20 wt%\nplastic", "+40 wt%\nplastic"])
+    ax.set_yticks(range(3), ["MSW alone", "+20 wt%\nplastic", "+40 wt%\nplastic*"])
     ax.set_ylim(2.5, -0.9)
     ax.set_xlim(0, 100)
     ax.set_xlabel("Share of feed carbon (%)")

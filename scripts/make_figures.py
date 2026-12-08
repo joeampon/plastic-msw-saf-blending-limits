@@ -99,11 +99,11 @@ def p_comply(arch, ccs, key, target):
 
 def sfig2():
     fig, axs = plt.subplots(2, 3, figsize=(S.W2, 110 * S.MM), sharex=True, sharey=True)
-    fig.subplots_adjust(left=0.175, right=0.75, top=0.9, bottom=0.11, wspace=0.16, hspace=0.32)
+    fig.subplots_adjust(left=0.175, right=0.75, top=0.86, bottom=0.11, wspace=0.16, hspace=0.36)
     cols = [
-        ("CI_landfill", "Physical (landfill)"),
-        ("CI_us_mix", "Physical (US mix)"),
-        ("corsia", "CORSIA threshold"),
+        ("CI_landfill", "Physical,\nlandfill"),
+        ("CI_us_mix", "Physical,\nUS fate mix"),
+        ("corsia", "CORSIA\nthreshold"),
     ]
     for r, arch in enumerate((US, US14)):
         for c, (key, title) in enumerate(cols):
@@ -170,12 +170,12 @@ def sfig2():
 
 def fig7():
     panels = [
-        ("CI_us_mix", "Physical, US mix\n50% below 89"),
+        ("CI_us_mix", "Physical, US fate mix\n50% below 89"),
         ("CI_landfill", "Physical, landfill\n50% below 89"),
         ("corsia_actual_landfill", f"CORSIA threshold\nactual value, {THR['CORSIA 10%']:.1f}"),
     ]
     keys = [k for k in SCN.scenario.unique() if k != "base"]
-    lab = dict(zip(SCN.scenario, SCN.label))
+    lab = {k: v.replace("CH4", "CH$_4$") for k, v in zip(SCN.scenario, SCN.label)}
 
     def delta(k):
         out = []

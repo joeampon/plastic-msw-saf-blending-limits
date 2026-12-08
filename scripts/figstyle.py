@@ -8,7 +8,7 @@ from matplotlib.colors import LinearSegmentedColormap, to_rgb
 
 FONT_DIR = Path(__file__).resolve().parents[1] / "fonts"
 MM = 1 / 25.4
-W2 = 183 * MM
+W2 = 171 * MM
 
 INK, INK2, MUTED, PAPER = "#1a1a1a", "#3d3d3d", "#7f7f7f", "#f2f4f7"
 FS, FS_S, FS_XS = 9.5, 9.0, 8.5
