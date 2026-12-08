@@ -227,7 +227,7 @@ def fig7():
         "cl_org_low": "Cl of non-plastic MSW 0.24 wt%",
         "cl_org_high": "Cl of non-plastic MSW 0.83 wt%",
         "gas_commercial": "Gasifier calibrated to commercial plant",
-        "lf_storage_allC": "Landfill: all undecomposed bio-C stored",
+        "lf_storage_allC": "Landfill: all undecomposed biogenic C stored",
         "hv_inert": "MSW HHV 11.6 MJ kg⁻¹ (more fines)",
         "hv_wet": "MSW HHV 11.6 MJ kg⁻¹ (wetter, more fines)",
         "grid_clean": "Clean grid (0.10 kg CO₂e kWh⁻¹)",

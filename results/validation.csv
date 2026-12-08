@@ -1,10 +1,10 @@
 test,quantity,model,reference,unit,abs_diff,source,note
 V1 closure,"max relative carbon closure error over a 224-case sweep of compositions, polymers, plastic shares and capture (closure is also asserted in every model run)",4.130312805043014e-16,0.0,-,4.130312805043014e-16,mass balance,target < 1e-4
 V2 thermo,K_WGS at 1000 K,1.438464021336381,1.438,-,0.0004640213363811263,"NIST-JANAF 1000 K: dfG CO -200.275, H2O -192.590, CO2 -395.886 kJ/mol -> dG -3.021 kJ/mol",
-"V3 Swanson HT (1300 C, O2 0.35, steam 0.48 kg/kg)",H2 wet mol frac,0.2808610352178843,0.31,mol/mol,-0.029138964782115695,Swanson et al. 2010 NREL/TP-6A20-46587 Table 6,equilibrium check; same O2 and steam as reference
-"V3 Swanson HT (1300 C, O2 0.35, steam 0.48 kg/kg)",CO wet mol frac,0.2920760680431053,0.264,mol/mol,0.028076068043105307,Swanson et al. 2010 NREL/TP-6A20-46587 Table 6,equilibrium check; same O2 and steam as reference
-"V3 Swanson HT (1300 C, O2 0.35, steam 0.48 kg/kg)",CO2 wet mol frac,0.11022199645262312,0.137,mol/mol,-0.02677800354737689,Swanson et al. 2010 NREL/TP-6A20-46587 Table 6,equilibrium check; same O2 and steam as reference
-"V3 Swanson HT (1300 C, O2 0.35, steam 0.48 kg/kg)",H2O wet mol frac,0.30587880774028725,0.28,mol/mol,0.025878807740287224,Swanson et al. 2010 NREL/TP-6A20-46587 Table 6,equilibrium check; same O2 and steam as reference
+"V3 Swanson HT (1300 C, O2 0.35, steam 0.48 kg/kg)",H2 wet mol frac,0.2808610352178843,0.31,mol/mol,-0.029138964782115695,Swanson et al. 2010 (NREL/TP-6A20-46587) Table 6,equilibrium check; same O2 and steam as reference
+"V3 Swanson HT (1300 C, O2 0.35, steam 0.48 kg/kg)",CO wet mol frac,0.2920760680431053,0.264,mol/mol,0.028076068043105307,Swanson et al. 2010 (NREL/TP-6A20-46587) Table 6,equilibrium check; same O2 and steam as reference
+"V3 Swanson HT (1300 C, O2 0.35, steam 0.48 kg/kg)",CO2 wet mol frac,0.11022199645262312,0.137,mol/mol,-0.02677800354737689,Swanson et al. 2010 (NREL/TP-6A20-46587) Table 6,equilibrium check; same O2 and steam as reference
+"V3 Swanson HT (1300 C, O2 0.35, steam 0.48 kg/kg)",H2O wet mol frac,0.30587880774028725,0.28,mol/mol,0.025878807740287224,Swanson et al. 2010 (NREL/TP-6A20-46587) Table 6,equilibrium check; same O2 and steam as reference
 "V4 Swindon pilot (fixed O2, steam)",H2/CO,1.9393945700880448,2.536585365853659,mol/mol,-0.5971907957656142,Sebastiani et al. 2021 Fuel Process. Technol. 216:106783 Fig. 5 (digitised),"raw BFB, no reformer; tests WGS-equilibrium assumption"
 "V4 Swindon pilot (fixed O2, steam)",CO2/CO,2.5238556014314315,2.5731707317073176,mol/mol,-0.04931513027588608,same,
 "V4 Swindon pilot (fixed O2, steam)",H2O share of H2+CO+CO2+CH4+H2O,0.3847943278549529,0.3411371237458194,mol/mol,0.043657204109133485,same,

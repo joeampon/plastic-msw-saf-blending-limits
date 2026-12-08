@@ -752,11 +752,11 @@ def _radar(ax):
     )
     ax.tick_params(axis="x", pad=7)
     ax.set_ylim(0, 50)
-    ax.set_yticks([10, 20, 30, 40, 50], ["10", "20", "30", "40", "50%"], fontsize=S.FS_XS - 0.3, color="#7f7f7f")
-    ax.set_rlabel_position(30)
-    for t in ax.get_yticklabels():
-        t.set_bbox(dict(boxstyle="square,pad=0.1", fc="white", ec="none", alpha=0.9))
-        t.set_zorder(10)
+    ax.set_yticks([10, 20, 30, 40, 50], [""] * 5)
+    # radial labels drawn on top of the polygons, in the sector between the two US spokes
+    for rv, lab in zip((10, 20, 30, 40, 50), ("10", "20", "30", "40", "50%")):
+        ax.text(np.deg2rad(30), rv, lab, fontsize=S.FS_XS - 0.3, color="#6f6f6f", ha="center", va="center", zorder=20,
+                bbox=dict(boxstyle="square,pad=0.08", fc="white", ec="none", alpha=0.9))
     ax.grid(color="#d9d9d9", lw=0.6)
     ax.spines["polar"].set_color("#bfbfbf")
     return ax
@@ -1331,7 +1331,7 @@ def sfig1():
     if e_.status == "chlorine" and pd.notna(e_.get("x_star_carbon_only", np.nan)):
         xc_ = float(e_.x_star_carbon_only) * 100
         if xc_ <= xmax:
-            ax.plot(xc_, t50, "o", ms=6.5, mfc="white", mec="#c0392b", mew=1.2, zorder=5)
+            ax.plot(xc_, t50, "o", ms=6.5, mfc="white", mec="#c0392b", mew=1.2, zorder=8)
             ax.annotate(
                 f"target alone:\n{xc_:.0f} wt%",
                 (xc_, t50),

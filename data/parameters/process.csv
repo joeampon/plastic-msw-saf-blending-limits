@@ -1,8 +1,8 @@
 name,value,unit,low,high,dist,source,verified,note
-moisture_after_dryer,0.10,kg/kg wet,0.08,0.15,tri,Swanson et al. 2010 NREL/TP-6A20-46587 p.19-23 (dried to 10% moisture),TRUE,
+moisture_after_dryer,0.10,kg/kg wet,0.08,0.15,tri,Swanson et al. 2010 (NREL/TP-6A20-46587) p.19-23 (dried to 10% moisture),TRUE,
 T_gasifier_out,1173.15,K,1143.15,1223.15,tri,"design choice for the gasifier + autothermal reformer block outlet, within reported practice: Swanson et al. 2010 (NREL/TP-6A20-46587) LT SMR 870 C; Zhang et al. 2025 SI Table 2 RunTsing O2-steam gasifier 900 C",ASSUMPTION,block = gasifier + autothermal reformer at equilibrium
 wgs_approach,0.0,K,-50,50,tri,modelling choice: WGS at equilibrium at the block outlet (as Swanson et al. 2010 (NREL/TP-6A20-46587) models SMR/SWGS); +-50 K approach varied; +-100 K tested as scenarios,ASSUMPTION,
-steam_to_dry_feed,0.17,kg/kg dry,0.10,0.30,tri,Swanson et al. 2010 NREL/TP-6A20-46587 LT design: steam:O2 = 40:60 by mass with O2 0.26 kg/kg dry -> 0.17 kg/kg dry,DERIVED,binds only for the income-group feeds at low plastic shares and for PVC blends; min_steam_to_C sets the steam otherwise
+steam_to_dry_feed,0.17,kg/kg dry,0.10,0.30,tri,Swanson et al. 2010 (NREL/TP-6A20-46587) LT design: steam:O2 = 40:60 by mass with O2 0.26 kg/kg dry -> 0.17 kg/kg dry,DERIVED,binds only for the income-group feeds at low plastic shares and for PVC blends; min_steam_to_C sets the steam otherwise
 min_steam_to_C,0.4,mol H2O (steam + feed moisture) per mol feed C,0.3,0.6,tri,"engineering assumption: minimum steam-to-carbon for O2/steam gasification + reforming; with feed moisture counted, it sets the steam for the US feeds and most blends; steam_to_dry_feed binds instead for the income-group feeds at low plastic shares and for PVC blends",ASSUMPTION,steam is further raised automatically if needed to moderate T_out
 T_steam,573.15,K,523.15,673.15,tri,engineering assumption: process steam ~300 C (Swanson et al. 2010 (NREL/TP-6A20-46587) dryer steam 200 C; gasifier steam typically 250-400 C),ASSUMPTION,
 O2_purity,0.95,mol/mol,0.90,0.995,tri,"Swanson et al. 2010 (NREL/TP-6A20-46587) (95% O2, cryogenic ASU)",TRUE,balance treated as N2

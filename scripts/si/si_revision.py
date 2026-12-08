@@ -222,7 +222,7 @@ def revision_parts(R, ROOT, ref, md_table):
          "the resulting limits with capture, US resin mix. The calibration uses EPA's composition of combusted waste (fossil share of carbon "
          f"{tr.fossil_C_share.iloc[1]:.3f} before calibration); the plant feed uses EPA's composition of landfilled waste ({tr.fossil_C_share.iloc[0]:.3f}). "
          f"MSW alone meets the CORSIA threshold under the default value with the landfill emissions credit when its carbon is at least "
-         f"{100 * crit.biogenic_fraction_measured:.1f}% biogenic. Swiss plants: {ref('o54')}.", "",
+         f"{100 * crit.biogenic_fraction_measured:.1f}% biogenic. Swiss plants: {ref('o54')}. (Cl): chlorine cap binds; (–): MSW alone misses the target.", "",
          md_table(pd.DataFrame(crows)), ""])
 
     # ---------------- Supplementary Table 15
@@ -531,7 +531,7 @@ def structural_table(R, md_table):
                       _rng(ps[(ps.method == "corsia_actual_lec")].x_star)])
     wg = SC[(SC.archetype == US) & SC.scenario.isin(["wgs_m100", "wgs_p100"])]
     row("Equilibrium approach of the shift (±100 K)", "scenarios", [_rng(wg[wg.method == m].x_star) for m in ("CI_landfill", "CI_us_mix", "corsia_actual_landfill")])
-    hv = HV[HV.archetype == US]
+    hv = HV[(HV.archetype == US) & (HV.variant != "central")]  # the two alternatives; the central case is the row above
     row("Heating value of the waste (EPA reporting default, two ways; Supplementary Table 2)", "scenarios",
         [_rng(hv["xstar|CI_landfill|50%"]), _rng(hv["xstar|CI_us_mix|50%"]), _rng(hv["xstar|corsia_actual_lec|CORSIA 10%"])])
     row("Polymer (PE, PP, PS, PET instead of the US resin mix)", "all reported",
@@ -580,15 +580,15 @@ def worked_note(R, md_table):
         carb.append({"Carbon (mol per kg dry plant feed)": lab, **{x: f"{p['products_MJ_per_kg_dry'][k]:.3f}" for x, p in zip(X, pts)}})
     lf = []
     for k in pts[0]["landfill_counterfactual_kg_CO2e_per_kg_dry"]:
-        lf.append({"Landfill counterfactual, Γ_LF (kg CO₂e per kg dry plant feed)": k.replace("CH4", "CH₄").replace(" x GWP", " × GWP"),
+        lf.append({"Landfill counterfactual, Γ~LF~ (kg CO₂e per kg dry plant feed)": k.replace("CH4", "CH₄").replace(" x GWP", " × GWP"),
                    **{x: f"{p['landfill_counterfactual_kg_CO2e_per_kg_dry'][k]:+.4f}".replace("-", "−") for x, p in zip(X, pts)}})
-    lf.append({"Landfill counterfactual, Γ_LF (kg CO₂e per kg dry plant feed)": "Γ_LF, sum (equation (10))",
+    lf.append({"Landfill counterfactual, Γ~LF~ (kg CO₂e per kg dry plant feed)": "Γ~LF~, sum (equation (10))",
                **{x: f"{p['landfill_counterfactual_total']:+.4f}".replace("-", "−") for x, p in zip(X, pts)}})
     IL = {"fuel_combustion_fossil": "fossil CO₂ from burning the jet fuel", "flue_fossil": "fossil CO₂ in flue gas",
           "agr_vent_fossil": "fossil AGR CO₂ vented", "ccs_biogenic_removal": "biogenic AGR CO₂ stored (removal)",
           "ccs_transport_storage": "CO₂ transport and storage", "msw_collection": "MSW collection",
           "plastic_collection_sorting": "plastic collection and sorting", "chemicals": "chemicals and catalysts", "ash": "ash disposal",
-          "h2_import": "hydrogen import", "power": "exported power (displaced grid)", "counterfactual_credit": "landfill counterfactual, −Γ_LF",
+          "h2_import": "hydrogen import", "power": "exported power (displaced grid)", "counterfactual_credit": "landfill counterfactual, −Γ~LF~",
           "fuel_td": "fuel transport and distribution"}
     ci = []
     for k, lab in IL.items():

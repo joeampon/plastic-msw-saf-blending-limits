@@ -22,15 +22,22 @@ def tidy(v):
     """Typeset units and symbols that the data files write in ASCII."""
     s = str(v)
     for a, b in (("CO2e", "CO₂e"), ("CO2", "CO₂"), ("CH4", "CH₄"), ("H2O", "H₂O"), ("H2/CO", "H₂/CO"), ("H2S", "H₂S"),
-                 ("NH3", "NH₃"), ("O2", "O₂"), (" H2 ", " H₂ "), ("+-", "±"), (">=", "≥"), ("<=", "≤"), ("14C", "¹⁴C"),
-                 ("/MJ", " MJ⁻¹"), ("/kWh", " kWh⁻¹"), ("/GJ", " GJ⁻¹"), ("deg C", "°C")):
+                 ("NH3", "NH₃"), ("N2O", "N₂O"), ("C2H6", "C₂H₆"), ("C2H4", "C₂H₄"), ("O2", "O₂"), (" H2 ", " H₂ "), ("+-", "±"),
+                 (">=", "≥"), ("<=", "≤"), ("deg C", "°C"), ("(59-49)/59", "(59 − 49)/59"), ("(1-DOCf)", "(1 − DOCf)"),
+                 ("(1 - DOCf", "(1 − DOCf")):
         s = s.replace(a, b)
+    s = re.sub(r"(?<![\w])14C", "¹⁴C", s)  # not inside identifiers such as textiles_14C
+    s = re.sub(r"\bDOCf\b", "DOC~f~", s)
+    s = re.sub(r"\bK_WGS\b", "*K*~WGS~", s)
+    s = re.sub(r"(?<=[\w)\]%]) x (?=[\w(])", " × ", s)  # multiplication sign
     s = re.sub(r"(\d) C\b", r"\1 °C", s)
     s = re.sub(r"\bH2\b", "H₂", s)
     s = re.sub(r"\bN2\b", "N₂", s)
     s = s.replace(" -> ", " → ")
-    s = re.sub(r"(?<=[A-Za-z₂₄)])/(kg|t|h|d|GJ|MJ|kWh|MWh|mol|yr)\b", lambda m: f" {m.group(1)}⁻¹", s)
+    # units: "MJ/kg" -> "MJ kg⁻¹", with a no-break space so that a unit never splits across lines
+    s = re.sub(r"(?<=[A-Za-z0-9₂₄)])/(kg|t|h|d|GJ|MJ|kWh|MWh|mol|yr)\b", lambda m: f"\u00a0{m.group(1)}⁻¹", s)
     s = re.sub(r"(\d) %", r"\1%", s)
+    s = re.sub(r"(below|above) (\d)", "\\1\u00a0\\2", s)  # keep "below 89" together
     return s
 
 
@@ -61,7 +68,7 @@ def md_table(df, widths=None, raw=("Parameter", "Input", "File", "Component", "R
         texts = [h] + [b[j] for b in body]
         longest = max([len(t) for x in texts[1:] for t in (x.split() or [""])] + [len(t) * 1.25 for t in h.split()])
         mean = sum(len(x) for x in texts[1:]) / max(1, len(texts) - 1)
-        w.append(max(longest * 2.4 + 6, min(mean * 0.55, 38), 8))
+        w.append(max(longest * 2.4 + 6, min(mean * 0.55, 38), 11))
     w = widths or w
     out = ["| " + " | ".join(heads) + " |", "|" + "|".join("-" * max(3, int(round(x))) for x in w) + "|"]
     out += ["| " + " | ".join(v) + " |" for v in body]
@@ -99,10 +106,13 @@ SLEG = {int(m.group(1)): m.group(0) for m in re.finditer(r"(?m)^\*\*Supplementar
 SFILES = {1: "SFig1_system_and_limit", 2: "SFig2_target_probability", 3: "SFig3_landfill_sensitivity"}
 SLEG = {k: v for k, v in SLEG.items() if k in SFILES}
 assert sorted(SLEG) == sorted(SFILES)
-parts += ["## Supplementary Figures", ""]
+# the heading starts a new page and stays with the first figure
+parts += ["```{=openxml}", '<w:p><w:pPr><w:pStyle w:val="Heading2"/><w:pageBreakBefore/></w:pPr><w:r><w:t>Supplementary Figures</w:t></w:r></w:p>',
+          "```", ""]
 for n in sorted(SFILES):
-    parts += ["```{=openxml}", '<w:p><w:r><w:br w:type="page"/></w:r></w:p>', "```", "",
-              f"![]({ROOT / 'figures' / (SFILES[n] + '.png')}){{width=6.73in}}", "", SLEG[n], ""]
+    if n > 1:
+        parts += ["```{=openxml}", '<w:p><w:r><w:br w:type="page"/></w:r></w:p>', "```", ""]
+    parts += [f"![]({ROOT / 'figures' / (SFILES[n] + '.png')}){{width=6.73in}}", "", SLEG[n], ""]
 parts += ["```{=openxml}", '<w:p><w:r><w:br w:type="page"/></w:r></w:p>', "```", ""]
 
 # ---- S1 rule text
@@ -127,15 +137,15 @@ vlab = {"central": "Central (EPA composition)", "inert": "Lowered with fines and
 for _, r in hv.iterrows():
     rows.append({"Variant": vlab[r.variant], "Baseline": ARCH[r.archetype],
                  "HHV, combusted MSW as received (MJ/kg)": f"{r.HHV_ar_combusted:.1f}", "LHV, plant feed as received (MJ/kg)": f"{r.LHV_ar_plant_feed:.1f}",
-                 "Jet (GJ per dry t)": f"{r.jet_GJ_per_t_dry_feed:.2f}", "MFSP with capture (USD/GJ)": f"{r.MFSP_x0_capture:.1f}",
+                 "Jet (GJ per dry\u00a0t)": f"{r.jet_GJ_per_t_dry_feed:.2f}", "MFSP with capture (USD/GJ)": f"{r.MFSP_x0_capture:.1f}",
                  "Limit, US fate mix, 50%": pct(r["xstar|CI_us_mix|50%"]), "Limit, landfill, 50%": pct(r["xstar|CI_landfill|50%"]),
                  "Limit, CORSIA (central reading)": pct(r["xstar|corsia_actual_lec|CORSIA 10%"]),
                  "Limit, CORSIA (credited)": pct(r["xstar|corsia_actual_lec_biocredit|CORSIA 10%"])})
 parts += ["## Supplementary Table 2 | Heating-value check",
           "",
-          f"Reference higher heating values of US MSW as received: EPA GHGRP default {ref_hv['GHGRP_default_HHV']:.2f} MJ/kg ({ref('ghgrp_c1')}); "
-          f"EIA composite from EPA composition for 2005 {ref_hv['EIA2007_composite_2005_HHV']:.2f} MJ/kg ({ref('eia2007')}); "
-          f"US DOE range {ref_hv['DOE2019_range_HHV'][0]:.1f}–{ref_hv['DOE2019_range_HHV'][1]:.1f} MJ/kg ({ref('doe2019')}). "
+          f"Reference higher heating values of US MSW as received: EPA GHGRP default {ref_hv['GHGRP_default_HHV']:.2f} MJ kg⁻¹ ({ref('ghgrp_c1')}); "
+          f"EIA composite from EPA composition for 2005 {ref_hv['EIA2007_composite_2005_HHV']:.2f} MJ kg⁻¹ ({ref('eia2007')}); "
+          f"US DOE range {ref_hv['DOE2019_range_HHV'][0]:.1f}–{ref_hv['DOE2019_range_HHV'][1]:.1f} MJ kg⁻¹ ({ref('doe2019')}). "
           "With capture; blending limit (Limit) in wt% of plant feed; MFSP at no added plastic.",
           "", md_table(pd.DataFrame(rows)), ""]
 
@@ -293,7 +303,7 @@ for sid, name, key, unit, dec in SROWS:
         vals.append("–" if (key == "plastic" and c["x"] == 0) else f"{v:,.{dec}f}")
     rows.append({"Stream": sid, "Description": name, "Unit": unit, "0 wt%": vals[0], "20 wt%": vals[1], "40 wt%": vals[2]})
 parts += ["## Supplementary Table 10 | Stream table of the process flow diagram (Figure 1)",
-          "", f"Plant of {PS['basis']['plant_dry_t_per_h']*24:,.0f} dry t/d of feed; US residual MSW (EPA composition) with the US resin "
+          "", f"Plant of {PS['basis']['plant_dry_t_per_h']*24:,.0f} dry t d⁻¹ of feed; US residual MSW (EPA composition) with the US resin "
           "mix added at 0, 20 and 40 wt% of plant feed; CO₂ captured. Computed by `scripts/process_streams.py` from the plant model.",
           "", md_table(pd.DataFrame(rows)), ""]
 

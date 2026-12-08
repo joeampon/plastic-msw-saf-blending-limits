@@ -67,7 +67,7 @@ for k, v in ref.items():
         g[k] / tot,
         v,
         "mol/mol",
-        "Swanson et al. 2010 NREL/TP-6A20-46587 Table 6",
+        "Swanson et al. 2010 (NREL/TP-6A20-46587) Table 6",
         "equilibrium check; same O2 and steam as reference",
     )
 
