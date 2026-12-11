@@ -10,7 +10,7 @@ from figdata import FIG, LFS, MC, MC_CASES, MIX, SCN, THR, US, US14, env
 from wsaf import envelope as ev
 
 
-def sfig3():
+def sfig2():
     order = [
         ("base", "Central case"),
         ("lf_ipcc", "IPCC bulk decay (DOC$_f$ 0.5)"),
@@ -85,7 +85,7 @@ def sfig3():
         ha="left",
         fontweight="bold",
     )
-    S.save(fig, FIG / "SFig3_landfill_sensitivity")
+    S.save(fig, FIG / "SFig2_landfill_sensitivity")
 
 
 def p_comply(arch, ccs, key, target):
@@ -97,7 +97,7 @@ def p_comply(arch, ccs, key, target):
     return MC["x"] * 100, ((ci <= thr) & (cl <= clm)).mean(axis=0)
 
 
-def sfig2():
+def sfig1():
     fig, axs = plt.subplots(2, 3, figsize=(S.W2, 110 * S.MM), sharex=True, sharey=True)
     fig.subplots_adjust(left=0.175, right=0.75, top=0.86, bottom=0.11, wspace=0.16, hspace=0.36)
     cols = [
@@ -165,10 +165,10 @@ def sfig2():
     for k, ax in enumerate(axs.flat):
         bb = ax.get_position()
         S.panel_at(fig, bb.x0 - (0.065 if k % 3 == 0 else 0.035), bb.y1 + 0.06, "abcdef"[k])
-    S.save(fig, FIG / "SFig2_target_probability")
+    S.save(fig, FIG / "SFig1_target_probability")
 
 
-def fig7():
+def fig8():
     panels = [
         ("CI_us_mix", "Physical, US fate mix\n50% below 89"),
         ("CI_landfill", "Physical, landfill\n50% below 89"),
@@ -264,7 +264,7 @@ def fig7():
     for k, l in enumerate("abc"):
         bb = axs[k].get_position()
         S.panel_at(fig, bb.x0 - 0.03, bb.y1 + 0.07, l)
-    S.save(fig, FIG / "Fig7_scenarios")
+    S.save(fig, FIG / "Fig8_scenarios")
 
 
 if __name__ == "__main__":
@@ -272,13 +272,13 @@ if __name__ == "__main__":
     import nefigs
 
     FIGURES = {
-        "fig1": lambda: diagrams.fig1_process_flow(FIG / "Fig1_process_flow"),
-        "fig2": lambda: diagrams.fig2_system_boundary(FIG / "Fig2_system_boundary"),
+        "fig2": lambda: diagrams.fig2_process_flow(FIG / "Fig2_process_flow"),
+        "fig3": lambda: diagrams.fig3_system_boundary(FIG / "Fig3_system_boundary"),
         **nefigs.FIGS,
-        "fig7": fig7,
-        "sfig1": nefigs.sfig1,
+        "fig8": fig8,
+        "fig1": nefigs.fig1,
+        "sfig1": sfig1,
         "sfig2": sfig2,
-        "sfig3": sfig3,
     }
     which = [w.lower() for w in sys.argv[1:]] or list(FIGURES)
     unknown = [w for w in which if w not in FIGURES]

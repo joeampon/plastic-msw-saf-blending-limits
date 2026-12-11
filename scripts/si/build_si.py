@@ -1,6 +1,6 @@
-"""Supplementary Information, generated from the result and parameter files (no values typed by hand,
-except the verbatim rule-text quotations in Table S1, which are copied from ICAO Document 07, Nov 2025).
-Usage: python build_si.py [--md-only]  ->  P2_Supplementary_Information.docx, or results/si_tables.md with --md-only"""
+"""Supplementary Tables 1-24 and Supplementary Note 1, generated from the result and parameter files (no values typed
+by hand, except the verbatim rule-text quotations in Table S1, which are copied from ICAO Document 07, Nov 2025).
+Usage: python scripts/si/build_si.py  ->  results/si_tables.md"""
 import sys, json, re, subprocess
 from pathlib import Path
 import pandas as pd
@@ -80,40 +80,15 @@ def pct(v, st=None):
     return s + (" (Cl)" if st == "chlorine" else " (–)" if st == "none" else "")
 
 
-parts = ["# Supplementary Information",
+parts = ["# Supplementary Tables",
          "",
          "**Plastic blending limits for sustainable aviation fuel from municipal solid waste**",
-         "",
-         "Joseph Amponsah^1^, Pallavi Dubey^1^, Jian Shi^2^, Mark Mba Wright^1\\*^",
-         "",
-         "^1^ Department of Mechanical Engineering, Iowa State University, Ames, IA, USA. ^2^ Department of Biosystems and "
-         "Agricultural Engineering, University of Kentucky, Lexington, KY, USA.",
-         "",
-         "\\*Corresponding author: markmw@iastate.edu",
          "",
          "Reference numbers refer to the reference list of the main article. Every value in these tables is read from the "
          "model's parameter and result files by `scripts/si/build_si.py`. The blending limit is the largest share of added plastic "
          "(wt% of plant feed as received) at which the fuel still meets a target, with every smaller share also meeting it and the "
          "dry feed at or below 1 wt% chlorine (the chlorine cap).",
          ""]
-
-# ---- Supplementary figures (numbered in order of first citation in the main text)
-_LC = N["landfill_convention"][US]
-_leg = (HERE / "supplementary_figures.md").read_text(encoding="utf-8")
-_leg = _leg.replace("{LF_CREDIT_COUNTED}", f"{_LC['credit_x0_storage_counted_g_MJ']:.1f}".replace("-", "−")).replace(
-    "{LF_CREDIT_NOT_COUNTED}", f"{_LC['credit_x0_storage_not_counted_g_MJ']:.0f}".replace("-", "−"))
-SLEG = {int(m.group(1)): m.group(0) for m in re.finditer(r"(?m)^\*\*Supplementary Fig\. (\d+) \|.*$", _leg)}
-SFILES = {1: "SFig1_system_and_limit", 2: "SFig2_target_probability", 3: "SFig3_landfill_sensitivity"}
-SLEG = {k: v for k, v in SLEG.items() if k in SFILES}
-assert sorted(SLEG) == sorted(SFILES)
-# the heading starts a new page and stays with the first figure
-parts += ["```{=openxml}", '<w:p><w:pPr><w:pStyle w:val="Heading2"/><w:pageBreakBefore/></w:pPr><w:r><w:t>Supplementary Figures</w:t></w:r></w:p>',
-          "```", ""]
-for n in sorted(SFILES):
-    if n > 1:
-        parts += ["```{=openxml}", '<w:p><w:r><w:br w:type="page"/></w:r></w:p>', "```", ""]
-    parts += [f"![]({ROOT / 'figures' / (SFILES[n] + '.png')}){{width=6.73in}}", "", SLEG[n], ""]
-parts += ["```{=openxml}", '<w:p><w:r><w:br w:type="page"/></w:r></w:p>', "```", ""]
 
 # ---- S1 rule text
 parts += ["## Supplementary Table 1 | CORSIA rule text that sets the central reading",
@@ -164,7 +139,7 @@ parts += ["## Supplementary Table 3 | Scenario results",
           "",
           "Blending limit (wt% of plant feed) with capture and the US resin mix, one setting changed from the central case. (Cl): chlorine cap binds; (–): MSW alone misses the target. "
           "Chlorine of non-plastic MSW, low and high: 0.24 and 0.83 wt% dry instead of 0.51. Storage of all undecomposed biogenic carbon: the landfill stores all biogenic carbon that does not decompose, "
-          "not only the degradable organic carbon. Gasifier calibrated to a commercial plant: heat loss raised until the CO₂ share of the dry gas matches the commercial MSW gasifier of Figure 3a. "
+          "not only the degradable organic carbon. Gasifier calibrated to a commercial plant: heat loss raised until the CO₂ share of the dry gas matches the commercial MSW gasifier of Figure 4a. "
           "CH₄ and tar slip: methane and tar after the reformer scale with the hydrocarbons in the raw gas, relative to MSW alone (rise with plastic) or to the biomass design case (above biomass design; Methods). "
           "FT chain-growth probability and methane selectivity: the ends of their sampled ranges. Every limit under each plant setting is in Supplementary Table 13.",
           "", md_table(pd.DataFrame(piv)), ""]
@@ -268,7 +243,7 @@ parts += ["## Supplementary Table 9 | Model checks: verification and validation"
           "", "a, Verification: the code solves the equations as written (closure, thermodynamic data and an independent re-coding of the "
           "equations). Computed by `scripts/validate.py` and `scripts/check_equations.py`.", "",
           md_table(VV.rename(columns=_ren)), "",
-          "b, Validation: model predictions against independent data (Figure 3 and Methods). Computed by `scripts/validate.py`. Fuel yield and carbon "
+          "b, Validation: model predictions against independent data (Figure 4 and Methods). Computed by `scripts/validate.py`. Fuel yield and carbon "
           "recovery against published designs are compared in Supplementary Table 21.", "",
           md_table(VA.rename(columns=_ren)), ""]
 
@@ -302,7 +277,7 @@ for sid, name, key, unit, dec in SROWS:
         v = 0.0 if abs(v) < 0.5 * 10 ** -dec else v
         vals.append("–" if (key == "plastic" and c["x"] == 0) else f"{v:,.{dec}f}")
     rows.append({"Stream": sid, "Description": name, "Unit": unit, "0 wt%": vals[0], "20 wt%": vals[1], "40 wt%": vals[2]})
-parts += ["## Supplementary Table 10 | Stream table of the process flow diagram (Figure 1)",
+parts += ["## Supplementary Table 10 | Stream table of the process flow diagram (Figure 2)",
           "", f"Plant of {PS['basis']['plant_dry_t_per_h']*24:,.0f} dry t d⁻¹ of feed; US residual MSW (EPA composition) with the US resin "
           "mix added at 0, 20 and 40 wt% of plant feed; CO₂ captured. Computed by `scripts/process_streams.py` from the plant model.",
           "", md_table(pd.DataFrame(rows)), ""]
@@ -311,62 +286,6 @@ from si_revision import revision_parts
 parts += revision_parts(R, ROOT, ref, md_table)
 md = "\n".join(parts)
 md = re.sub(r"(?<=[\s(])-(?=\d)", "\u2212", md)  # true minus sign for negative numbers in the notes as well
-if "--md-only" in sys.argv:
-    # the tables and notes of the Supplementary Information as Markdown, without Word formatting
-    (R / "si_tables.md").write_text(md.replace(str(ROOT) + "/", ""), encoding="utf-8")
-    print("Supplementary Tables 1-24 and Note 1 written to results/si_tables.md")
-    raise SystemExit(0)
-(HERE / "_si.md").write_text(md, encoding="utf-8")
-out = HERE / "P2_Supplementary_Information.docx"
-subprocess.run(["pandoc", str(HERE / "_si.md"), "-f", "markdown", "-o", str(out)], check=True)
-(HERE / "_si.md").unlink()
-# landscape pages, Arial, 8-pt table text, black headings
-import zipfile, shutil
-work = HERE / "_si_docx"
-if work.exists():
-    shutil.rmtree(work)
-with zipfile.ZipFile(out) as z:
-    z.extractall(work)
-d = (work / "word" / "document.xml").read_text(encoding="utf-8")
-SECT = ('<w:sectPr><w:pgSz w:w="15840" w:h="12240" w:orient="landscape"/>'
-        '<w:pgMar w:top="1080" w:right="1080" w:bottom="1080" w:left="1080" w:header="720" w:footer="720" w:gutter="0"/></w:sectPr>')
-d = re.sub(r"<w:sectPr\s*/>|<w:sectPr\b.*?</w:sectPr>", SECT, d, count=1, flags=re.S)
-
-
-# tables span the text width (13,680 twips): scale pandoc's relative grid so that every renderer, not only Word, uses it
-def _grid(m):
-    cols = [int(v) for v in re.findall(r'w:w="(\d+)"', m.group(0))]
-    tot = sum(cols) or 1
-    return "<w:tblGrid>" + "".join(f'<w:gridCol w:w="{round(c * 13680 / tot)}" />' for c in cols) + "</w:tblGrid>"
-
-
-d = re.sub(r"<w:tblGrid>.*?</w:tblGrid>", _grid, d, flags=re.S)
-
-
-# pandoc caps images at 5.83 in; show each Supplementary Figure at its drawn size (171 mm = 6.73 in)
-def _full_width(m):
-    g = m.group(0)
-    cx, cy = (int(v) for v in re.search(r'<wp:extent cx="(\d+)" cy="(\d+)"', g).groups())
-    ncx = int(171 / 25.4 * 914400)
-    ncy = round(cy * ncx / cx)
-    return re.sub(r'(<wp:extent|<a:ext) cx="\d+" cy="\d+"', lambda k: f'{k.group(1)} cx="{ncx}" cy="{ncy}"', g)
-
-
-d, nfw = re.subn(r"<w:drawing>.*?</w:drawing>", _full_width, d, flags=re.S)
-if nfw != len(SFILES):
-    raise SystemExit(f"figure width fix applied to {nfw} drawings, expected {len(SFILES)}")
-(work / "word" / "document.xml").write_text(d, encoding="utf-8")
-st = (work / "word" / "styles.xml").read_text(encoding="utf-8")
-st = re.sub(r'<w:rFonts [^>]*/>', '<w:rFonts w:ascii="Arial" w:hAnsi="Arial" w:eastAsia="Arial" w:cs="Arial"/>', st)
-st = re.sub(r'<w:color [^>]*w:themeColor="accent\d"[^>]*/>', '<w:color w:val="000000" />', st)
-st = re.sub(r'(<w:color [^>]*/>)&gt;', r'\1', st)
-st = re.sub(r'(<w:style w:styleId="Compact" w:type="paragraph">.*?)(</w:style>)',
-            lambda m: m.group(1) + '<w:rPr><w:sz w:val="15"/><w:szCs w:val="15"/></w:rPr>' + m.group(2), st, count=1, flags=re.S)
-(work / "word" / "styles.xml").write_text(st, encoding="utf-8")
-out.unlink()
-with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED) as z:
-    for pth in sorted(work.rglob("*")):
-        if pth.is_file():
-            z.write(pth, pth.relative_to(work).as_posix())
-shutil.rmtree(work)
-print(out.name, len(md) // 1000, "kB of text")
+# the tables and notes as Markdown (--md-only is accepted for older instructions and changes nothing)
+(R / "si_tables.md").write_text(md.replace(str(ROOT) + "/", ""), encoding="utf-8")
+print("Supplementary Tables 1-24 and Note 1 written to results/si_tables.md")

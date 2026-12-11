@@ -406,7 +406,7 @@ for ccs in (False, True):
                 1e-9,
             )
 
-# eq. (19) with the case's own counterfactual, as reported at the limits (Fig. 12c, Supplementary Table 17)
+# eq. (19) with the case's own counterfactual, as reported at the limits (Figure 13c, Supplementary Table 17)
 if (ROOT / "results" / "rev_tea_at_limits.csv").exists():
     for _, r in pd.read_csv(ROOT / "results" / "rev_tea_at_limits.csv").iterrows():
         for x, mf, ci, ab in (("x0", r.MFSP_x0, r.CI_x0, r.abatement_x0), ("x*", r.MFSP_xstar, r.CI_xstar, r.abatement_xstar)):

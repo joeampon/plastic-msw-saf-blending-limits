@@ -166,7 +166,7 @@ def revision_parts(R, ROOT, ref, md_table):
          "Slip scenarios: methane and tar after the reformer scale with the hydrocarbons in the raw gas (Methods), relative to MSW alone or to the "
          "biomass design case. Gasifier calibrated to the commercial plant: heat loss of the gasification block raised from 2% to "
          f"{100 * PS.heat_loss_commercial.dropna().iloc[0]:.1f}% of the feed's lower heating value, until the CO₂ share of the dry gas matches the "
-         "commercial MSW gasifier of Figure 3a; the extra loss stands in for burning more of the gas.", "",
+         "commercial MSW gasifier of Figure 4a; the extra loss stands in for burning more of the gas.", "",
          md_table(pd.DataFrame(srows)), "",
          "b, Every limit of Table 3 with the gasifier calibrated to the commercial plant. Square brackets: limit set by carbon intensity alone "
          "where the chlorine cap binds.", "",
@@ -302,7 +302,7 @@ def revision_parts(R, ROOT, ref, md_table):
          md_table(pd.DataFrame(trows)), "",
          "b, Plastic price (USD per tonne as received, delivered) at which 20% plastic leaves the selling price unchanged, for the tipping fee "
          f"that the displaced MSW would have paid ({ref('o28')}). Below this price plastic lowers the selling price; above it, raises it. "
-         f"The grid of Figure 12b spans plastic prices of {sw.plastic_price.min():.0f} to {sw.plastic_price.max():.0f} USD t⁻¹ and tipping fees "
+         f"The grid of Figure 13b spans plastic prices of {sw.plastic_price.min():.0f} to {sw.plastic_price.max():.0f} USD t⁻¹ and tipping fees "
          f"of {-sw.tipping_fee.max():.1f} to {-sw.tipping_fee.min():.1f} USD t⁻¹.", "",
          md_table(pd.DataFrame(berows)), ""])
 
@@ -512,7 +512,7 @@ def structural_table(R, md_table):
     row("Fate of the added plastic set apart from the MSW (Supplementary Table 12)", "scenario",
         [_rng(fv[fv.msw_fate == "landfill"].x_star), _rng(fv[fv.msw_fate == "us_mix"].x_star), "not applicable"])
     lfs = SC[(SC.archetype == US) & SC.scenario.str.startswith("lf_")]
-    row("Landfill decay model, gas collection, storage convention, landfill-gas power, dumpsite (Supplementary Fig. 3)", "scenarios",
+    row("Landfill decay model, gas collection, storage convention, landfill-gas power, dumpsite (Supplementary Fig. 2)", "scenarios",
         [_rng(list(lfs[(lfs.method == "CI_landfill")].x_star) + [Ec.loc[(US, 'CI_landfill', '50%')].x_star]),
          _rng(list(lfs[(lfs.method == "CI_us_mix")].x_star) + [Ec.loc[(US, 'CI_us_mix', '50%')].x_star]),
          _rng(list(lfs[(lfs.method == "corsia_actual_landfill")].x_star) + [Ec.loc[(US, 'corsia_actual_landfill', 'CORSIA 10%')].x_star])])

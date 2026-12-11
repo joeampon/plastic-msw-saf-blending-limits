@@ -93,7 +93,7 @@ def save(fig, name):
     S.save(fig, FIG / name)
 
 
-def fig3():
+def fig4():
     V = pd.read_csv(RES / "validation.csv")
     det = json.loads((RES / "validation_detail.json").read_text(encoding="utf-8"))
     GH = dict(
@@ -252,7 +252,7 @@ def fig3():
     ax.set_title("US combusted MSW", loc="left")
     ygrid(ax)
     letter(ax, "d", -0.16, 1.06)
-    save(fig, "Fig3_model_checks")
+    save(fig, "Fig4_model_checks")
 
 
 POLY_MK = {"PE": "o", "PS": "^", "PET": "D", "us_residual_2018": "s", "PVC": None}
@@ -296,7 +296,7 @@ def _poly(ax, col, sc, xmax=90, pvc=True):
             ax.plot(xc, yc, "o", ms=5, mfc="white", mec=c, mew=1.2, zorder=4)
 
 
-def fig4():
+def fig5():
     fig, axs = plt.subplots(2, 2, figsize=(S.W2, 128 * S.MM))
     fig.subplots_adjust(left=0.085, right=0.985, top=0.86, bottom=0.085, wspace=0.28, hspace=0.42)
     specs = [
@@ -348,7 +348,7 @@ def fig4():
         ),
     ]
     box_legend(fig, h, loc="upper center", bbox_to_anchor=(0.53, 1.01), ncol=3, fontsize=S.FS_XS)
-    save(fig, "Fig4_blending_physics")
+    save(fig, "Fig5_blending_physics")
 
 
 GROUPS = [
@@ -496,7 +496,7 @@ def _sankey(ax, r):
     ax.axis("off")
 
 
-def fig5():
+def fig6():
     fig = plt.figure(figsize=(S.W2, 150 * S.MM))
     ax_a = fig.add_axes([0.17, 0.56, 0.36, 0.37])
     ax_b = fig.add_axes([0.62, 0.56, 0.36, 0.37])
@@ -530,7 +530,7 @@ def fig5():
         title_fontsize=S.FS_XS,
         alignment="left",
     )
-    save(fig, "Fig5_ci_breakdown")
+    save(fig, "Fig6_ci_breakdown")
 
 
 def _heat(ax, arch, show_y):
@@ -579,7 +579,7 @@ def _heat(ax, arch, show_y):
     return im
 
 
-def fig6():
+def fig7():
     fig = plt.figure(figsize=(S.W2, 160 * S.MM))
     ax_a = fig.add_axes([0.235, 0.6, 0.3, 0.3])
     ax_b = fig.add_axes([0.58, 0.6, 0.3, 0.3])
@@ -709,7 +709,7 @@ def fig6():
     box_legend(ax, h, loc="upper left", fontsize=S.FS_XS - 0.3, ncol=2)
     ygrid(ax)
     letter(ax, "d", -0.13, 1.04)
-    save(fig, "Fig6_blending_envelope")
+    save(fig, "Fig7_blending_envelope")
 
 
 RB = [
@@ -762,7 +762,7 @@ def _radar(ax):
     return ax
 
 
-def fig8():
+def fig9():
     fig = plt.figure(figsize=(S.W2, 100 * S.MM))
     col = {k: c for k, c, _l, _t in RB}
     top, h = 0.13, 0.65
@@ -871,10 +871,10 @@ def fig8():
     lg.get_frame().set_linewidth(0.6)
     ygrid(ax)
     letter(ax, "c", -0.36, 1.05)
-    save(fig, "Fig8_rule_books")
+    save(fig, "Fig9_rule_books")
 
 
-def fig9():
+def fig10():
     fig = plt.figure(figsize=(S.W2, 175 * S.MM))
     ax = fig.add_axes([0.125, 0.6, 0.86, 0.33])
     archs = S.ARCHS
@@ -948,10 +948,10 @@ def fig9():
     )
     lg.get_frame().set_linewidth(0.6)
     ax.text(-0.2, 1.17, "b", transform=ax.transAxes, fontsize=13, fontweight="bold")
-    save(fig, "Fig9_corsia_by_composition")
+    save(fig, "Fig10_corsia_by_composition")
 
 
-def fig10():
+def fig11():
     grp = [
         ("Food", ["food"], "#1ca37b"),
         ("Paper, card", ["paper_cardboard"], "#69bfe9"),
@@ -1020,7 +1020,7 @@ def fig10():
         xgrid(bx)
         bx.locator_params(axis="x", nbins=3)
     fig.text(0.632, 0.83, "b", fontsize=13, fontweight="bold", va="top")
-    save(fig, "Fig10_msw_compositions")
+    save(fig, "Fig11_msw_compositions")
 
 
 def _xheat(ax, method, target, ccs, show_y=True, vmax=50):
@@ -1061,7 +1061,7 @@ def _xheat(ax, method, target, ccs, show_y=True, vmax=50):
     return im
 
 
-def fig11():
+def fig12():
     fig = plt.figure(figsize=(S.W2, 160 * S.MM))
     ax_a = fig.add_axes([0.135, 0.615, 0.345, 0.3])
     ax_b = fig.add_axes([0.545, 0.615, 0.345, 0.3])
@@ -1119,7 +1119,7 @@ def fig11():
     lg.get_frame().set_linewidth(0.6)
     xgrid(ax)
     letter(ax, "c", -0.41, 1.04)
-    save(fig, "Fig11_what_moves_the_limit")
+    save(fig, "Fig12_what_moves_the_limit")
 
 
 def mfsp_parts(x, ccs, tp):
@@ -1174,7 +1174,7 @@ SHORT = {"none": "None", "landfill": "Landfill", "us_mix": "US fate mix"}
 LIM_CASES = (("none", "No counterfactual"), ("landfill", "Otherwise landfilled"), ("us_mix", "US fate mix"))
 
 
-def fig12():
+def fig13():
     tp = tea.load_tea_params()
     E_ = pd.read_csv(RES / "envelope.csv")
     SW = pd.read_csv(RES / "rev_tea_sweep.csv")
@@ -1287,12 +1287,12 @@ def fig12():
     lg.get_frame().set_linewidth(0.6)
     ygrid(ax)
     letter(ax, "c", -0.55, 1.04)
-    save(fig, "Fig12_price_of_the_limit")
+    save(fig, "Fig13_price_of_the_limit")
 
 
-def sfig1():
+def fig1():
     fig = plt.figure(figsize=(S.W2, 100 * S.MM))
-    ax = fig.add_axes([0.1, 0.12, 0.38, 0.74])
+    ax = fig.add_axes([0.1, 0.27, 0.38, 0.59])
     xmax = 60
     ax.set_xlim(0, xmax)
     ax.set_ylim(-50, 160)
@@ -1348,11 +1348,13 @@ def sfig1():
         Patch(color=S.CAP[True], alpha=0.18, label=f"5–95% of {MC['params'].shape[0]:,} draws"),
         Patch(color="#eeeeee", label="Below the 50% target"),
     ]
-    lg = ax.legend(handles=h, loc="lower right", fontsize=S.FS_XS)
+    # legend below panel a, so it covers neither the dotted line at the limit nor either marker
+    lg = fig.legend(handles=h, loc="upper center", bbox_to_anchor=(0.29, 0.13), ncol=2, fontsize=S.FS_XS - 0.3,
+                    handlelength=1.4, columnspacing=1.2, borderpad=0.35, labelspacing=0.3)
     lg.get_frame().set_linewidth(0.6)
     ygrid(ax)
     letter(ax, "a", -0.22, 1.04)
-    ax = fig.add_axes([0.665, 0.12, 0.265, 0.6])
+    ax = fig.add_axes([0.665, 0.27, 0.265, 0.47])
     cats = [
         ("fuels", "Liquid fuels", "#e0742a"),
         ("agr", "AGR CO$_2$ (capturable)", "#13958f"),
@@ -1403,17 +1405,17 @@ def sfig1():
     )
     lg.get_frame().set_linewidth(0.6)
     fig.text(0.535, 0.97, "b", fontsize=13, fontweight="bold", va="top")
-    save(fig, "SFig1_system_and_limit")
+    save(fig, "Fig1_blending_limit_definition")
 
 
 FIGS = {
-    "fig3": fig3,
     "fig4": fig4,
     "fig5": fig5,
     "fig6": fig6,
-    "fig8": fig8,
+    "fig7": fig7,
     "fig9": fig9,
     "fig10": fig10,
     "fig11": fig11,
     "fig12": fig12,
+    "fig13": fig13,
 }

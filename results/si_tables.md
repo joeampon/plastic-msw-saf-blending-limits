@@ -1,42 +1,8 @@
-# Supplementary Information
+# Supplementary Tables
 
 **Plastic blending limits for sustainable aviation fuel from municipal solid waste**
 
-Joseph Amponsah^1^, Pallavi Dubey^1^, Jian Shi^2^, Mark Mba Wright^1\*^
-
-^1^ Department of Mechanical Engineering, Iowa State University, Ames, IA, USA. ^2^ Department of Biosystems and Agricultural Engineering, University of Kentucky, Lexington, KY, USA.
-
-\*Corresponding author: markmw@iastate.edu
-
 Reference numbers refer to the reference list of the main article. Every value in these tables is read from the model's parameter and result files by `scripts/si/build_si.py`. The blending limit is the largest share of added plastic (wt% of plant feed as received) at which the fuel still meets a target, with every smaller share also meeting it and the dry feed at or below 1 wt% chlorine (the chlorine cap).
-
-```{=openxml}
-<w:p><w:pPr><w:pStyle w:val="Heading2"/><w:pageBreakBefore/></w:pPr><w:r><w:t>Supplementary Figures</w:t></w:r></w:p>
-```
-
-![](figures/SFig1_system_and_limit.png){width=6.73in}
-
-**Supplementary Fig. 1 | How the blending limit is defined.** **a**, Jet carbon intensity (US fate mix, EPA baseline) against plastic share without and with capture; the band is the 5th–95th percentile range of 2,000 Monte Carlo draws with capture, and the grey area lies below the target; the thin black line is fossil jet (89 g CO₂e MJ⁻¹). The blending limit is the largest plastic share at which the line stays at or below the target (here 50% below 89 g CO₂e MJ⁻¹), with the feed at or below 1 wt% chlorine. Here the chlorine cap binds first (filled marker, on the curve); the target alone would allow the share marked by the open circle. **b**, Fate of feed carbon (EPA baseline, no capture) for MSW alone and with 20 and 40 wt% added plastic, split into fossil and biogenic carbon; the right-hand column gives the fossil share of feed carbon. The 40 wt% case (*) lies above the 1 wt% chlorine cap and is shown for comparison only.
-
-```{=openxml}
-<w:p><w:r><w:br w:type="page"/></w:r></w:p>
-```
-
-![](figures/SFig2_target_probability.png){width=6.73in}
-
-**Supplementary Fig. 2 | Probability of meeting each target.** Share of 2,000 Monte Carlo draws in which the fuel meets the target and the feed meets the chlorine cap, with capture, for the EPA (top) and ¹⁴C-anchored (bottom) baselines. **a,d**, physical accounting with the waste otherwise landfilled and **b,e**, with the US fate mix, one line for each target; **c,f**, the CORSIA threshold (80.1 g CO₂e MJ⁻¹) applied to the actual value minus the landfill credit, under the central reading (solid) and if stored biogenic CO₂ were credited (dashed). The grey dashed line marks 90% of draws.
-
-```{=openxml}
-<w:p><w:r><w:br w:type="page"/></w:r></w:p>
-```
-
-![](figures/SFig3_landfill_sensitivity.png){width=6.73in}
-
-**Supplementary Fig. 3 | Sensitivity of the landfill result.** Blending limit for 50% below 89, waste otherwise landfilled, with capture, US resin mix, under alternative landfill settings: IPCC bulk decay; minimal or active gas collection (ICAO Document 07 Table 4, temperate wet climate); landfill carbon storage not counted; all undecomposed biogenic carbon counted as stored; no power from landfill gas; and an unmanaged dumpsite. Cl: the chlorine cap binds. With landfill carbon storage not counted, the landfill credit for US residual MSW alone (EPA baseline) grows from −13.9 to −67 g CO₂e MJ⁻¹.
-
-```{=openxml}
-<w:p><w:r><w:br w:type="page"/></w:r></w:p>
-```
 
 ## Supplementary Table 1 | CORSIA rule text that sets the central reading
 
@@ -65,7 +31,7 @@ Reference higher heating values of US MSW as received: EPA GHGRP default 11.57 M
 
 ## Supplementary Table 3 | Scenario results
 
-Blending limit (wt% of plant feed) with capture and the US resin mix, one setting changed from the central case. (Cl): chlorine cap binds; (–): MSW alone misses the target. Chlorine of non-plastic MSW, low and high: 0.24 and 0.83 wt% dry instead of 0.51. Storage of all undecomposed biogenic carbon: the landfill stores all biogenic carbon that does not decompose, not only the degradable organic carbon. Gasifier calibrated to a commercial plant: heat loss raised until the CO₂ share of the dry gas matches the commercial MSW gasifier of Figure 3a. CH₄ and tar slip: methane and tar after the reformer scale with the hydrocarbons in the raw gas, relative to MSW alone (rise with plastic) or to the biomass design case (above biomass design; Methods). FT chain-growth probability and methane selectivity: the ends of their sampled ranges. Every limit under each plant setting is in Supplementary Table 13.
+Blending limit (wt% of plant feed) with capture and the US resin mix, one setting changed from the central case. (Cl): chlorine cap binds; (–): MSW alone misses the target. Chlorine of non-plastic MSW, low and high: 0.24 and 0.83 wt% dry instead of 0.51. Storage of all undecomposed biogenic carbon: the landfill stores all biogenic carbon that does not decompose, not only the degradable organic carbon. Gasifier calibrated to a commercial plant: heat loss raised until the CO₂ share of the dry gas matches the commercial MSW gasifier of Figure 4a. CH₄ and tar slip: methane and tar after the reformer scale with the hydrocarbons in the raw gas, relative to MSW alone (rise with plastic) or to the biomass design case (above biomass design; Methods). FT chain-growth probability and methane selectivity: the ends of their sampled ranges. Every limit under each plant setting is in Supplementary Table 13.
 
 | Scenario | Physical, US fate mix, 50% below 89 — EPA | Physical, US fate mix, 50% below 89 — ¹⁴C | Physical, otherwise landfilled, 50% below 89 — EPA | Physical, otherwise landfilled, 50% below 89 — ¹⁴C | CORSIA actual value, 10% below 89 (central reading) — EPA | CORSIA actual value, 10% below 89 (central reading) — ¹⁴C |
 |-----------------------------------|---------------------------------|---------------------------------|---------------------------------------|---------------------------------------|------------------------------|------------------------------|
@@ -388,7 +354,7 @@ a, Verification: the code solves the equations as written (closure, thermodynami
 | V2 thermo | *K*~WGS~ at 1000 K | 1.438 | 1.438 | - | NIST-JANAF 1000 K: dfG CO −200.275, H₂O −192.590, CO₂ −395.886 kJ mol⁻¹ → dG −3.021 kJ mol⁻¹ |  |
 | V8 equations | independent re-coding of equations (1)–(22) against the model, all cases and plastic shares | 0 failures | 3,197 comparisons | - | scripts/check_equations.py | relative tolerance 1e-6 (1e-9 for carbon intensities); includes 816 blending limits recomputed from the grid and checked against the root-finding solution |
 
-b, Validation: model predictions against independent data (Figure 3 and Methods). Computed by `scripts/validate.py`. Fuel yield and carbon recovery against published designs are compared in Supplementary Table 21.
+b, Validation: model predictions against independent data (Figure 4 and Methods). Computed by `scripts/validate.py`. Fuel yield and carbon recovery against published designs are compared in Supplementary Table 21.
 
 | Check | Quantity | Model | Reference | Unit | Reference source | Note |
 |------------------------------|-----------------------------------------------|---------------------|---------------------------------|------------------|------------------------------------------------------|--------------------------------------------|
@@ -413,7 +379,7 @@ b, Validation: model predictions against independent data (Figure 3 and Methods)
 | V7 CORSIA (same plant, NBC 0 vs 1) | intercept, waw3_LMIC | 7.591 | 5.2 | g MJ⁻¹ | ICAO Doc 06 Nov 2025 Table 1 row 1.3 |  |
 | V7 CORSIA (same plant, NBC 0 vs 1) | slope, waw3_LMIC | 228.9 | 170.5 | g MJ⁻¹ per unit NBC | ICAO Doc 06 Nov 2025 Table 1 row 1.4 | slope = feed carbon per MJ of products; higher means a less carbon-efficient plant than ICAO's reference |
 
-## Supplementary Table 10 | Stream table of the process flow diagram (Figure 1)
+## Supplementary Table 10 | Stream table of the process flow diagram (Figure 2)
 
 Plant of 2,000 dry t d⁻¹ of feed; US residual MSW (EPA composition) with the US resin mix added at 0, 20 and 40 wt% of plant feed; CO₂ captured. Computed by `scripts/process_streams.py` from the plant model.
 
@@ -591,7 +557,7 @@ Physical accounting with capture, US resin mix; blending limit in wt% of plant f
 
 ## Supplementary Table 13 | Plant settings and the blending limit
 
-a, Each plant setting changed alone from the central case (US residual MSW, US resin mix, capture). Yields at 0% plastic on the EPA baseline; limits in wt% of plant feed on the EPA and ¹⁴C-anchored baselines. (Cl): chlorine cap binds; (–): MSW alone misses the target. Slip scenarios: methane and tar after the reformer scale with the hydrocarbons in the raw gas (Methods), relative to MSW alone or to the biomass design case. Gasifier calibrated to the commercial plant: heat loss of the gasification block raised from 2% to 17.6% of the feed's lower heating value, until the CO₂ share of the dry gas matches the commercial MSW gasifier of Figure 3a; the extra loss stands in for burning more of the gas.
+a, Each plant setting changed alone from the central case (US residual MSW, US resin mix, capture). Yields at 0% plastic on the EPA baseline; limits in wt% of plant feed on the EPA and ¹⁴C-anchored baselines. (Cl): chlorine cap binds; (–): MSW alone misses the target. Slip scenarios: methane and tar after the reformer scale with the hydrocarbons in the raw gas (Methods), relative to MSW alone or to the biomass design case. Gasifier calibrated to the commercial plant: heat loss of the gasification block raised from 2% to 17.6% of the feed's lower heating value, until the CO₂ share of the dry gas matches the commercial MSW gasifier of Figure 4a; the extra loss stands in for burning more of the gas.
 
 | Setting | Jet (MJ per kg dry feed) | Feed C to liquids (%) | AGR CO₂ (kg per kg dry feed) | Physical, no counterfactual, 50% below 89 (EPA / ¹⁴C) | Physical, landfill, 50% below 89 (EPA / ¹⁴C) | Physical, US fate mix, 50% below 89 (EPA / ¹⁴C) | CORSIA actual value with LEC, 10% below 89 (EPA / ¹⁴C) |
 |-----------------------------------|---------------------|---------------------------|---------------------|---------------------------------------------------|---------------------------------|---------------------------------|------------------------|
@@ -767,7 +733,7 @@ a, Minimum jet selling price with capture (10% internal rate of return, 2023 US 
 | ¹⁴C | US fate mix | 30.1 (Cl) | 20.6 | 34.82 | 32.88 | −29.7 | 32.6 | 120 | 218 |
 | ¹⁴C | US fate mix | 30.1 (Cl) | 17.8 | 34.82 | 32.88 | −29.7 | 32.6 | 143 | 267 |
 
-b, Plastic price (USD per tonne as received, delivered) at which 20% plastic leaves the selling price unchanged, for the tipping fee that the displaced MSW would have paid (ref. 41). Below this price plastic lowers the selling price; above it, raises it. The grid of Figure 12b spans plastic prices of −50 to 100 USD t⁻¹ and tipping fees of 47.6 to 93.1 USD t⁻¹.
+b, Plastic price (USD per tonne as received, delivered) at which 20% plastic leaves the selling price unchanged, for the tipping fee that the displaced MSW would have paid (ref. 41). Below this price plastic lowers the selling price; above it, raises it. The grid of Figure 13b spans plastic prices of −50 to 100 USD t⁻¹ and tipping fees of 47.6 to 93.1 USD t⁻¹.
 
 | Baseline | Tipping fee (USD t⁻¹) | Region | Break-even plastic price (USD t⁻¹) |
 |------------------------------|---------------------------|----------------------------|------------------------------------|
@@ -1001,7 +967,7 @@ Range of the blending limit (wt% of plant feed; US residual MSW, EPA baseline un
 | Measured ¹⁴C spread (5th–95th percentiles of samples; ¹⁴C-calibrated compositions, not the EPA baseline) | scenario | 20.3–32.2 | 23.8–35.5 | 8.9–22.3 |
 | Counterfactual (none, landfill, incineration, US fate mix) | all reported | 11.5–27.2 | 11.5–27.2 | 4.2–5.9 |
 | Fate of the added plastic set apart from the MSW (Supplementary Table 12) | scenario | 17.8–27.2 | 23.1–27.2 | not applicable |
-| Landfill decay model, gas collection, storage convention, landfill-gas power, dumpsite (Supplementary Fig. 3) | scenarios | 2.6–27.2 | 18.6–27.2 | 4.2–27.2 |
+| Landfill decay model, gas collection, storage convention, landfill-gas power, dumpsite (Supplementary Fig. 2) | scenarios | 2.6–27.2 | 18.6–27.2 | 4.2–27.2 |
 | Chlorine of non-plastic waste: sampled range as scenarios and measured component values | scenarios | 8.0–17.9 | 8.0–32.0 | 5.8–6.0 |
 | Chlorine specification (0.6 and 1.5 wt% instead of 1 wt%) | scenarios | 0.0–17.8 | 0.0–31.9 | 0.0–5.9 |
 | Plant settings: FT conversion, AGR removal, refinery, FT selectivity and chain growth, CH₄ and tar slip, calibrated gasifier (Supplementary Table 13) | scenarios | 15.2–21.3 | 27.2 | 0.0–21.6 |

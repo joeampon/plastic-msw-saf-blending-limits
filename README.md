@@ -67,44 +67,45 @@ The steps, one by one:
 | 9 | `python scripts/revision_analyses.py` | `results/rev_*.csv` (the analyses added in revision; see Outputs) |
 | 10 | `python scripts/worked_example.py` | `results/worked_example.json`, `worked_example.txt` (Supplementary Note 1) |
 | 11 | `python scripts/process_streams.py` | `results/process_streams.json` |
-| 12 | `python scripts/make_figures.py` | `figures/*.pdf`, `figures/*.png`, `results/Fig1_process_flow_values.csv` |
+| 12 | `python scripts/make_figures.py` | `figures/*.pdf`, `figures/*.png`, `results/Fig2_process_flow_values.csv` |
 | 13 | `python scripts/make_tables.py` | `results/tables.md` |
-| 14 | `python scripts/si/build_si.py --md-only` | `results/si_tables.md` (Supplementary Tables 1–24 and Note 1; without `--md-only`, and with pandoc installed, a Word file of the same content) |
+| 14 | `python scripts/si/build_si.py` | `results/si_tables.md` (Supplementary Tables 1–24 and Note 1) |
 
 Notes on step 4:
 - `--only grid,envelope` (for example) runs only the named parts; the parts are `grid`, `envelope`, `scenarios`, `mc` and `sobol`.
 - It appends progress lines to `results/run_all.log`. The shipped log holds the article's run; a new run adds its lines below.
 - It saves the Sobol work in blocks under `results/sobol_parts/`, so an interrupted run resumes where it stopped. Blocks made with other code or data are discarded, and the folder is removed when the Sobol step finishes.
 
-Later steps read the outputs of earlier ones, so run the steps in order. Step 14 needs steps 1–13. Step 12 needs a complete step 4, because it reads the Sobol sample size from `run_all.log`, and step 9, because Figure 12 reads `rev_tea_at_limits.csv` and `rev_tea_sweep.csv`. Step 9 accepts `--only` with the parts `plant`, `fate`, `c14`, `regime`, `cl`, `tea`, `dense`, `dominance`, `composition`, `convergence`, `line159`, `lightends` and `ledger`.
+Later steps read the outputs of earlier ones, so run the steps in order. Step 14 needs steps 1–13. Step 12 needs a complete step 4, because it reads the Sobol sample size from `run_all.log`, and step 9, because Figure 13 reads `rev_tea_at_limits.csv` and `rev_tea_sweep.csv`. Step 9 accepts `--only` with the parts `plant`, `fate`, `c14`, `regime`, `cl`, `tea`, `dense`, `dominance`, `composition`, `convergence`, `line159`, `lightends` and `ledger`.
 
-To draw only some figures, name them, for example `python scripts/make_figures.py fig6 sfig2`.
+To draw only some figures, name them, for example `python scripts/make_figures.py fig7 sfig1`.
 
-The `results/` and `figures/` folders in this package already hold the outputs of a complete run made with the commands above.
+The `results/` folder in this package already holds the outputs of a complete run made with the commands above. The figures are not included: step 12 draws them into `figures/` from these results.
 
 ## Figures and tables
 
-Files are named by their number in the article.
+Step 12 names each file by its number in the revised article.
 
 | File | Article |
 |---|---|
-| `Fig1_process_flow` | Figure 1, process flow of the modelled plant |
-| `Fig2_system_boundary` | Figure 2, system boundary, avoided system and accounting rules |
-| `Fig3_model_checks` | Figure 3, model checks against public data |
-| `Fig4_blending_physics` | Figure 4, plastic adds fuel and hydrogen, but every added carbon atom is fossil |
-| `Fig5_ci_breakdown` | Figure 5, where the emissions come from |
-| `Fig6_blending_envelope` | Figure 6, the blending envelope under physical accounting |
-| `Fig7_scenarios` | Figure 7, scenarios: the limit when one setting is changed |
-| `Fig8_rule_books` | Figure 8, one plant, three rule books |
-| `Fig9_corsia_by_composition` | Figure 9, CORSIA values and blending limits by waste composition |
-| `Fig10_msw_compositions` | Figure 10, waste compositions |
-| `Fig11_what_moves_the_limit` | Figure 11, what moves the limit |
-| `Fig12_price_of_the_limit` | Figure 12, the price of the limit |
-| `SFig1_system_and_limit` … `SFig3_landfill_sensitivity` | Supplementary Figures 1–3 |
+| `Fig1_blending_limit_definition` | Figure 1, how the blending limit is defined |
+| `Fig2_process_flow` | Figure 2, process flow of the modelled plant |
+| `Fig3_system_boundary` | Figure 3, system boundary, avoided system and accounting rules |
+| `Fig4_model_checks` | Figure 4, model checks against public data |
+| `Fig5_blending_physics` | Figure 5, plastic adds fuel and hydrogen, but every added carbon atom is fossil |
+| `Fig6_ci_breakdown` | Figure 6, where the emissions come from |
+| `Fig7_blending_envelope` | Figure 7, the blending envelope under physical accounting |
+| `Fig8_scenarios` | Figure 8, scenarios: the limit when one setting is changed |
+| `Fig9_rule_books` | Figure 9, one plant, three rule books |
+| `Fig10_corsia_by_composition` | Figure 10, CORSIA values and blending limits by waste composition |
+| `Fig11_msw_compositions` | Figure 11, waste compositions |
+| `Fig12_what_moves_the_limit` | Figure 12, what moves the limit |
+| `Fig13_price_of_the_limit` | Figure 13, the price of the limit |
+| `SFig1_target_probability`, `SFig2_landfill_sensitivity` | Supplementary Figures 1 and 2 |
 
 Each figure is drawn 17.1 cm wide (the double-column width of RSC journals) and saved as a vector PDF with embedded fonts and as a 1,200-dpi PNG. Every value drawn is read from `results/` or recomputed with the model.
 
-`results/tables.md` holds Table 1 (design basis and principal inputs) and Table 3 (blending limits) of the article, with Table 3 and its note exactly as printed (`scripts/article_tables.py`, which the manuscript build also uses). Both are generated from the parameter files and the results. Tables 2 and 4 (how each accounting method treats the plant, and the provisions behind each treatment) contain no computed values. `results/si_tables.md` holds every Supplementary Table and Supplementary Note 1, generated by `scripts/si/build_si.py`.
+`results/tables.md` holds Table 1 (design basis and principal inputs) and Table 3 (blending limits) of the article, with Table 3 and its note exactly as printed (`scripts/article_tables.py`). Both are generated from the parameter files and the results. Tables 2 and 4 (how each accounting method treats the plant, and the provisions behind each treatment) contain no computed values. `results/si_tables.md` holds every Supplementary Table and Supplementary Note 1, generated by `scripts/si/build_si.py`.
 
 ## Code
 
@@ -125,7 +126,7 @@ Each figure is drawn 17.1 cm wide (the double-column width of RSC journals) and 
 | `envelope.py`, `uncertainty.py` | Targets and thresholds; the blending limit with the chlorine cap; triangular sampling; Sobol indices |
 
 `scripts/` holds the analysis steps listed above and these other files:
-- the figure code: `make_figures.py` (the driver, Figure 7 and Supplementary Figures 2–3), `nefigs.py` (Figures 3–6 and 8–12 and Supplementary Figure 1), `diagrams.py` (Figures 1 and 2), `figdata.py` (data and helpers shared by the figure scripts), `figstyle.py` and `pfd_kit.py`;
+- the figure code: `make_figures.py` (the driver, Figure 8 and Supplementary Figures 1–2), `nefigs.py` (Figures 1, 4–7 and 9–13), `diagrams.py` (Figures 2 and 3), `figdata.py` (data and helpers shared by the figure scripts), `figstyle.py` and `pfd_kit.py`;
 - `common.py`, which checks that the results a script needs exist;
 - two scripts that recompute inputs from their raw sources (see below).
 
@@ -183,7 +184,7 @@ The analysis stops if any input lacks one of these statuses. Rows with a `low`�
 - `what_a_waste/waw3_country.csv`: the World Bank What a Waste 3.0 country data set (CC BY 4.0).
 - `components/`: Phyllis2 records and summaries, and the 2024 textile fibre mix.
 
-`data/validation/` holds the reference data behind the model checks. `scripts/validate.py` enters the reference values it uses with their sources, and Figure 3 reads the EPA GHGRP file:
+`data/validation/` holds the reference data behind the model checks. `scripts/validate.py` enters the reference values it uses with their sources, and Figure 4 reads the EPA GHGRP file:
 - Swanson et al. 2010;
 - Sebastiani et al. 2021 (Swindon pilot);
 - a commercial MSW gasifier (Zhang et al. 2025);
@@ -238,7 +239,7 @@ Apart from these values, physical constants (molar masses, heating values of pur
 ## Licences
 
 - **Code:** MIT licence (`LICENSE`).
-- **The authors' data files and outputs** (`data/parameters/`, the tables the authors compiled in `data/raw/` and `data/validation/`, and `results/` and `figures/`): CC BY 4.0 (`LICENSE-data`). Every value keeps the terms of its source.
+- **The authors' data files and outputs** (`data/parameters/`, the tables the authors compiled in `data/raw/` and `data/validation/`, and `results/`, and the figures the scripts draw): CC BY 4.0 (`LICENSE-data`). Every value keeps the terms of its source.
 - **Third-party data:**
   - `data/raw/what_a_waste/waw3_country.csv`: World Bank, What a Waste Global Database, country-level data set of What a Waste 3.0 (Cook et al., 2026), https://datacatalog.worldbank.org/search/dataset/0039597/what-a-waste-global-database. Licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Exported from the original spreadsheet to CSV; values unchanged.
   - `data/raw/components/phyllis2_*.csv`: records from Phyllis2, database for (treated) biomass, algae, feedstocks for biogas production and biochar (TNO, https://phyllis.nl), used with the citation Phyllis2 asks for.
@@ -258,7 +259,7 @@ Apart from these values, physical constants (molar masses, heating values of pur
 | `validation.csv`, `validation_detail.json` | Model checks |
 | `hv_check.csv` | Heating value of the modelled US MSW, central and lowered to the EPA GHGRP default, and the effect on jet yield, selling price and blending limits |
 | `rec_indicative.csv` | Indicative CORSIA recycling credit for the recovered metals (not part of the central case) |
-| `process_streams.json`, `Fig1_process_flow_values.csv` | Stream table of the plant at 0, 20 and 40 wt% plastic, and the values drawn in Figure 1 |
+| `process_streams.json`, `Fig2_process_flow_values.csv` | Stream table of the plant at 0, 20 and 40 wt% plastic, and the values drawn in Figure 2 |
 | `numbers.json` | The computed numbers quoted in the article, collected from the outputs above |
 | `tables.md` | Tables 1 and 3 as printed in the article (Table 3 uses the root-finding limits of `envelope.csv`) |
 | `si_tables.md` | Supplementary Tables 1–24 and Supplementary Note 1 |
@@ -271,7 +272,7 @@ Apart from these values, physical constants (molar masses, heating values of pur
 | `rev_c14.csv` | ¹⁴C weighting choices and spread propagated to the limits (Supplementary Table 14) |
 | `rev_cl_components.csv` | Limits with the NBS component chlorine values (Supplementary Table 15) |
 | `rev_landfill_regime.csv` | Landfill regime matched to each income group (Supplementary Table 16) |
-| `rev_tea_at_limits.csv`, `rev_tea_sweep.csv` | Costs at the limits; plastic price × tipping fee sweep and break-even prices (Figure 12, Supplementary Table 17) |
+| `rev_tea_at_limits.csv`, `rev_tea_sweep.csv` | Costs at the limits; plastic price × tipping fee sweep and break-even prices (Figure 13, Supplementary Table 17) |
 | `rev_convergence.csv`, `rev_correlated_composition.csv` | Convergence and joint sampling of the composition (Supplementary Tables 18 and 19) |
 | `rev_ledger.csv` | Every emission item under each accounting method (Supplementary Table 22) |
 | `worked_example.json`, `worked_example.txt` | The worked example of Supplementary Note 1 |
