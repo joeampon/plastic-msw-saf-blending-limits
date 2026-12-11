@@ -1,7 +1,7 @@
 {
   "title": "Code and data for: Plastic blending limits for sustainable aviation fuel from municipal solid waste",
   "upload_type": "software",
-  "description": "Model, input data, results and scripts that reproduce every number, table and figure of the article \"Plastic blending limits for sustainable aviation fuel from municipal solid waste\" (Sustainable Energy & Fuels, manuscript SE-ART-10-2026-001335), including the analyses added in revision. Run python reproduce.py; see README.md.",
+  "description": "Model, input data, results and scripts that reproduce every number, table and figure of the article \"Plastic blending limits for sustainable aviation fuel from municipal solid waste\". Run python reproduce.py; see README.md.",
   "creators": [
     {
       "name": "Amponsah, Joseph",

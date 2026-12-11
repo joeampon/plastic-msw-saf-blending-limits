@@ -99,7 +99,7 @@ def _fit_width(fig, width_mm=171.0, scale_all=False):
             o.set_linewidth(o.get_linewidth() * k)
 
 
-def fig2_process_flow(out):
+def fig1_process_flow(out):
     import csv
     from pfd_kit import PFD, GREY, INK as INK_
 
@@ -275,7 +275,7 @@ def fig2_process_flow(out):
     ]
     for k_, line in enumerate(foot):
         e.text(2, -8.6 - 3.1 * k_, line, color=GREY)
-    with open(RES / "Fig2_process_flow_values.csv", "w", newline="", encoding="utf-8") as fh:
+    with open(RES / "Fig1_process_flow_values.csv", "w", newline="", encoding="utf-8") as fh:
         w_ = csv.writer(fh, lineterminator="\n")
         w_.writerow(["stream", "quantity", "value", "unit"])
         for sid, key, val in used:
@@ -291,7 +291,7 @@ def fig2_process_flow(out):
     S.save(e.fig, out)
 
 
-def fig3_system_boundary(out):
+def fig2_system_boundary(out):
     W, H = 183.0, 186.0
     fig = plt.figure(figsize=(W * S.MM, H * S.MM))
     ax = _ax(fig, [0, 0, 1, 1], W, H)

@@ -272,11 +272,11 @@ if __name__ == "__main__":
     import nefigs
 
     FIGURES = {
-        "fig2": lambda: diagrams.fig2_process_flow(FIG / "Fig2_process_flow"),
-        "fig3": lambda: diagrams.fig3_system_boundary(FIG / "Fig3_system_boundary"),
+        "fig1": lambda: diagrams.fig1_process_flow(FIG / "Fig1_process_flow"),
+        "fig2": lambda: diagrams.fig2_system_boundary(FIG / "Fig2_system_boundary"),
         **nefigs.FIGS,
         "fig8": fig8,
-        "fig1": nefigs.fig1,
+        "fig3": nefigs.fig3,
         "sfig1": sfig1,
         "sfig2": sfig2,
     }

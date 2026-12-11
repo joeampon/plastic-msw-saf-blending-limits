@@ -1177,7 +1177,7 @@ LIM_CASES = (("none", "No counterfactual"), ("landfill", "Otherwise landfilled")
 def fig13():
     tp = tea.load_tea_params()
     E_ = pd.read_csv(RES / "envelope.csv")
-    SW = pd.read_csv(RES / "rev_tea_sweep.csv")
+    SW = pd.read_csv(RES / "ext_tea_sweep.csv")
     HV = pd.read_csv(RES / "hv_check.csv")
     jet_draw = MC["params"][:, list(MC["names"]).index("tea:fossil_jet_price")]
     fig = plt.figure(figsize=(S.W2, 112 * S.MM))
@@ -1290,7 +1290,7 @@ def fig13():
     save(fig, "Fig13_price_of_the_limit")
 
 
-def fig1():
+def fig3():
     fig = plt.figure(figsize=(S.W2, 100 * S.MM))
     ax = fig.add_axes([0.1, 0.27, 0.38, 0.59])
     xmax = 60
@@ -1405,7 +1405,7 @@ def fig1():
     )
     lg.get_frame().set_linewidth(0.6)
     fig.text(0.535, 0.97, "b", fontsize=13, fontweight="bold", va="top")
-    save(fig, "Fig1_blending_limit_definition")
+    save(fig, "Fig3_blending_limit_definition")
 
 
 FIGS = {

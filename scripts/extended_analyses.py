@@ -97,7 +97,7 @@ def plant_settings(pool):
     rows = [r for b in pool.map(_plant_task, [(k, None, hl) for k in PLANT_SETTINGS]) for r in b]
     df = pd.DataFrame(rows)
     df["heat_loss_commercial"] = hl
-    df.to_csv(RES / "rev_plant_settings.csv", index=False, lineterminator="\n")
+    df.to_csv(RES / "ext_plant_settings.csv", index=False, lineterminator="\n")
     return df
 
 
@@ -112,7 +112,7 @@ def plastic_fate():
             m, q = d["method"][3:].split("+")
             rows.append({"msw_fate": m, "plastic_fate": q, **d})
     df = pd.DataFrame(rows)
-    df.to_csv(RES / "rev_plastic_fate.csv", index=False, lineterminator="\n")
+    df.to_csv(RES / "ext_plastic_fate.csv", index=False, lineterminator="\n")
     return df
 
 
@@ -192,7 +192,7 @@ def c14():
         fs.C14_TARGET_FOSSIL = base
         fs._K14.clear()
     df = pd.DataFrame(rows)
-    df.to_csv(RES / "rev_c14.csv", index=False, lineterminator="\n")
+    df.to_csv(RES / "ext_c14.csv", index=False, lineterminator="\n")
     return df
 
 
@@ -268,7 +268,7 @@ def landfill_regime():
                 }
             )
     df = pd.DataFrame(rows)
-    df.to_csv(RES / "rev_landfill_regime.csv", index=False, lineterminator="\n")
+    df.to_csv(RES / "ext_landfill_regime.csv", index=False, lineterminator="\n")
     return df
 
 
@@ -296,7 +296,7 @@ def cl_components():
                 }
             )
     df = pd.DataFrame(rows)
-    df.to_csv(RES / "rev_cl_components.csv", index=False, lineterminator="\n")
+    df.to_csv(RES / "ext_cl_components.csv", index=False, lineterminator="\n")
     return df
 
 
@@ -327,7 +327,7 @@ def tea_at_limits():
                         "abatement_xstar": 1e3 * (mx - pf) / (89 - cix),
                     }
                 )
-    pd.DataFrame(rows).to_csv(RES / "rev_tea_at_limits.csv", index=False, lineterminator="\n")
+    pd.DataFrame(rows).to_csv(RES / "ext_tea_at_limits.csv", index=False, lineterminator="\n")
     sweep = []
     lo_pp, hi_pp = -50.0, 100.0
     lo_tf, hi_tf = -93.1, -47.6
@@ -357,7 +357,7 @@ def tea_at_limits():
             )
     s = pd.DataFrame(sweep)
     s["dMFSP_20"] = s.MFSP_x20 - s.MFSP_x0
-    s.to_csv(RES / "rev_tea_sweep.csv", index=False, lineterminator="\n")
+    s.to_csv(RES / "ext_tea_sweep.csv", index=False, lineterminator="\n")
     return s
 
 
@@ -411,7 +411,7 @@ def dense_check(pool, n):
             }
         )
     df = pd.DataFrame(rows)
-    df.to_csv(RES / "rev_grid_check.csv", index=False, lineterminator="\n")
+    df.to_csv(RES / "ext_grid_check.csv", index=False, lineterminator="\n")
     return df
 
 
@@ -435,7 +435,7 @@ def _dom_task(args_):
 def dominance(pool):
     hl = hl_commercial()
     df = pd.DataFrame([r for b in pool.map(_dom_task, [(k, hl) for k in DOM_SETTINGS]) for r in b])
-    df.to_csv(RES / "rev_dominance.csv", index=False, lineterminator="\n")
+    df.to_csv(RES / "ext_dominance.csv", index=False, lineterminator="\n")
     s = []
     for key, g in df.groupby("setting"):
         poly = g[g.method == "CI_landfill"].x_carbon
@@ -447,7 +447,7 @@ def dominance(pool):
                 "spread_across_rules_and_counterfactuals_US_mix": float(mix.max() - mix.min()),
             }
         )
-    pd.DataFrame(s).to_csv(RES / "rev_dominance_summary.csv", index=False, lineterminator="\n")
+    pd.DataFrame(s).to_csv(RES / "ext_dominance_summary.csv", index=False, lineterminator="\n")
     return df
 
 
@@ -492,7 +492,7 @@ def correlated_composition(pool, n):
             q = np.percentile(r[:, j], [5, 50, 95])
             rows.append({"case": lab, "sampling": name, "n": n, "p5": q[0], "p50": q[1], "p95": q[2], "concentration": conc, "food_share_cv_dirichlet": float(D[:, food_j].std() / D[:, food_j].mean()), "plastic_share_cv_dirichlet": float(D[:, keys.index("plastic")].std() / D[:, keys.index("plastic")].mean())})
     df = pd.DataFrame(rows)
-    df.to_csv(RES / "rev_correlated_composition.csv", index=False, lineterminator="\n")
+    df.to_csv(RES / "ext_correlated_composition.csv", index=False, lineterminator="\n")
     return df
 
 
@@ -520,18 +520,18 @@ def convergence():
             for i in top:
                 rows.append({"analysis": "Sobol", "case": col, "N": n, "param": names[i], "ST": float(ST[i])})
     df = pd.DataFrame(rows)
-    df.to_csv(RES / "rev_convergence.csv", index=False, lineterminator="\n")
+    df.to_csv(RES / "ext_convergence.csv", index=False, lineterminator="\n")
     return df
 
 
-def line159():
+def ft_h2_limited():
     M = np.load(RES / "mc_curves.npz", allow_pickle=False)
     h = M["h2_limited"]
     rows = []
     for i, c in enumerate(M["cases"]):
         rows.append({"case": str(c), "share_draws_H2_limited_x0": float(h[:, i, 0].mean()), "share_draws_H2_limited_any_x": float(h[:, i, :].any(axis=1).mean())})
     df = pd.DataFrame(rows)
-    df.to_csv(RES / "rev_ft_h2_limited.csv", index=False, lineterminator="\n")
+    df.to_csv(RES / "ext_ft_h2_limited.csv", index=False, lineterminator="\n")
     return df
 
 
@@ -547,7 +547,7 @@ def light_ends(pool):
     res = pool.map(_le_one, list(V), chunksize=20)
     df = pd.DataFrame(rows)
     df["share_MC_draws_yield_responds_to_alpha"] = float(np.mean(res))
-    df.to_csv(RES / "rev_refinery_light_ends.csv", index=False, lineterminator="\n")
+    df.to_csv(RES / "ext_refinery_light_ends.csv", index=False, lineterminator="\n")
     return df
 
 
@@ -613,15 +613,15 @@ def ledger():
         rows.append({"x": x, "item": "Total (model)", **tot})
         rows.append({"x": x, "item": "Allocation basis", "physical": f"jet share of liquids by energy ({jet / liq:.3f})",
                      "corsia": f"liquids plus exported power ({jet / prod:.3f} to jet)", "eu_bio": "as CORSIA", "eu_rcf": "as CORSIA"})
-    pd.DataFrame(rows).to_csv(RES / "rev_ledger.csv", index=False)
+    pd.DataFrame(rows).to_csv(RES / "ext_ledger.csv", index=False)
     print(pd.DataFrame(rows).round(2).to_string())
 
 
-PARTS = ["plant", "fate", "c14", "regime", "cl", "tea", "dense", "dominance", "composition", "convergence", "line159", "lightends", "ledger"]
+PARTS = ["plant", "fate", "c14", "regime", "cl", "tea", "dense", "dominance", "composition", "convergence", "h2limit", "lightends", "ledger"]
 
 
 def main():
-    ap = argparse.ArgumentParser(description="Additional analyses for the revision (results/rev_*.csv).")
+    ap = argparse.ArgumentParser(description="Further analyses behind Supplementary Tables 11-24 and Figure 13 (results/ext_*.csv).")
     ap.add_argument("--only", default=",".join(PARTS))
     ap.add_argument("--jobs", type=int, default=0)
     ap.add_argument("--dense", type=int, default=400, help="Monte Carlo draws for the dense-grid check")
@@ -659,9 +659,9 @@ def main():
                 ledger()
             elif part == "lightends":
                 light_ends(pool)
-            elif part == "line159":
+            elif part == "h2limit":
                 require("mc_curves.npz")
-                line159()
+                ft_h2_limited()
             else:
                 raise SystemExit(f"unknown part {part}")
             print(f"{part} done  {time.time() - t0:.0f}s", flush=True)

@@ -379,7 +379,7 @@ b, Validation: model predictions against independent data (Figure 4 and Methods)
 | V7 CORSIA (same plant, NBC 0 vs 1) | intercept, waw3_LMIC | 7.591 | 5.2 | g MJ⁻¹ | ICAO Doc 06 Nov 2025 Table 1 row 1.3 |  |
 | V7 CORSIA (same plant, NBC 0 vs 1) | slope, waw3_LMIC | 228.9 | 170.5 | g MJ⁻¹ per unit NBC | ICAO Doc 06 Nov 2025 Table 1 row 1.4 | slope = feed carbon per MJ of products; higher means a less carbon-efficient plant than ICAO's reference |
 
-## Supplementary Table 10 | Stream table of the process flow diagram (Figure 2)
+## Supplementary Table 10 | Stream table of the process flow diagram (Figure 1)
 
 Plant of 2,000 dry t d⁻¹ of feed; US residual MSW (EPA composition) with the US resin mix added at 0, 20 and 40 wt% of plant feed; CO₂ captured. Computed by `scripts/process_streams.py` from the plant model.
 

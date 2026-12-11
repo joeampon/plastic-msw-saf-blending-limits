@@ -407,8 +407,8 @@ for ccs in (False, True):
             )
 
 # eq. (19) with the case's own counterfactual, as reported at the limits (Figure 13c, Supplementary Table 17)
-if (ROOT / "results" / "rev_tea_at_limits.csv").exists():
-    for _, r in pd.read_csv(ROOT / "results" / "rev_tea_at_limits.csv").iterrows():
+if (ROOT / "results" / "ext_tea_at_limits.csv").exists():
+    for _, r in pd.read_csv(ROOT / "results" / "ext_tea_at_limits.csv").iterrows():
         for x, mf, ci, ab in (("x0", r.MFSP_x0, r.CI_x0, r.abatement_x0), ("x*", r.MFSP_xstar, r.CI_xstar, r.abatement_xstar)):
             chk(19, f"abatement {r.archetype} {r.method} {x} {r.fossil_jet_price}", 1e3 * (mf - r.fossil_jet_price) / (89 - ci), ab, 1e-9)
 

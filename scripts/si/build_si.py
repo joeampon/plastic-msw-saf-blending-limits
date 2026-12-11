@@ -41,12 +41,12 @@ def tidy(v):
     return s
 
 
-_NUM = json.load(open(HERE / "citation_numbers.json"))  # citation numbers of the revised main article
+_NUM = json.load(open(HERE / "citation_numbers.json"))  # reference numbers of the main article
 _BIB2O = {"icao_doc07": "o6", "ghgrp_c1": "o51", "eia2007": "o52", "doe2019": "o53", "nbs1985": "o26"}
 
 
 def ref(k):
-    """Reference number in the revised main article (keys: bibliography keys or o<n> = number in the submitted article)."""
+    """Reference number in the main article (keys: bibliography keys, or o<n> keys used in the data notes)."""
     return f"ref. {_NUM[_BIB2O.get(k, k)]}"
 
 
@@ -277,13 +277,13 @@ for sid, name, key, unit, dec in SROWS:
         v = 0.0 if abs(v) < 0.5 * 10 ** -dec else v
         vals.append("–" if (key == "plastic" and c["x"] == 0) else f"{v:,.{dec}f}")
     rows.append({"Stream": sid, "Description": name, "Unit": unit, "0 wt%": vals[0], "20 wt%": vals[1], "40 wt%": vals[2]})
-parts += ["## Supplementary Table 10 | Stream table of the process flow diagram (Figure 2)",
+parts += ["## Supplementary Table 10 | Stream table of the process flow diagram (Figure 1)",
           "", f"Plant of {PS['basis']['plant_dry_t_per_h']*24:,.0f} dry t d⁻¹ of feed; US residual MSW (EPA composition) with the US resin "
           "mix added at 0, 20 and 40 wt% of plant feed; CO₂ captured. Computed by `scripts/process_streams.py` from the plant model.",
           "", md_table(pd.DataFrame(rows)), ""]
 
-from si_revision import revision_parts
-parts += revision_parts(R, ROOT, ref, md_table)
+from si_tables_extra import extra_parts
+parts += extra_parts(R, ROOT, ref, md_table)
 md = "\n".join(parts)
 md = re.sub(r"(?<=[\s(])-(?=\d)", "\u2212", md)  # true minus sign for negative numbers in the notes as well
 # the tables and notes as Markdown (--md-only is accepted for older instructions and changes nothing)

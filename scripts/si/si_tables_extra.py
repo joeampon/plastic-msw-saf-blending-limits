@@ -1,5 +1,5 @@
-"""Supplementary Tables 11-24 and Supplementary Note 1, added in revision (SE-ART-10-2026-001335).
-Every value is read from results/ and data/ files; build_si.py calls revision_parts()."""
+"""Supplementary Tables 11-24 and Supplementary Note 1.
+Every value is read from results/ and data/ files; build_si.py calls extra_parts()."""
 import json
 import pandas as pd
 
@@ -64,7 +64,7 @@ def lim(v, st=None, carbon=None):
     return s
 
 
-def revision_parts(R, ROOT, ref, md_table):
+def extra_parts(R, ROOT, ref, md_table):
     P = []
     add = P.extend
 
@@ -84,7 +84,7 @@ def revision_parts(R, ROOT, ref, md_table):
               "Capture": "yes" if r.ccs else "no", "Accounting and counterfactual": MNAME.get(r.method, r.method), "Target": TLAB[r.target],
               "Window from (%)": f"{100 * r.x_min:.1f}", "Window to (%)": f"{100 * min(r.x_max, r.x_cl):.1f}",
               "Limit by equation (20)": f"{100 * r.x_eq20:.1f}"} for _, r in W.iterrows()]
-    G = pd.read_csv(R / "rev_grid_check.csv")
+    G = pd.read_csv(R / "ext_grid_check.csv")
     grows = [{"Baseline": BASE[r.archetype], "Accounting and counterfactual": MNAME.get(r.method, r.method), "Target": TLAB[r.target],
               "Draws": int(r.n_draws), "Largest change in limit, 5-pp vs 0.5-pp grid (pp)": f"{100 * r["max_abs_diff_eq20_5pp_exact_vs_0.5pp_exact"]:.3f}",
               "Draws whose class changes": int(r.n_class_mismatch), "Windows found (5-pp / 0.5-pp grid)": f"{int(r.n_windows_5pp)} / {int(r["n_windows_0.5pp"])}",
@@ -103,7 +103,7 @@ def revision_parts(R, ROOT, ref, md_table):
          md_table(pd.DataFrame(grows)), ""])
 
     # ---------------- Supplementary Table 12
-    F = pd.read_csv(R / "rev_plastic_fate.csv")
+    F = pd.read_csv(R / "ext_plastic_fate.csv")
     FL = {"landfill": "landfill", "incineration": "incineration", "us_mix": "US fate mix"}
     frows = []
     for (mf, pf), g in F.groupby(["msw_fate", "plastic_fate"], sort=False):
@@ -120,7 +120,7 @@ def revision_parts(R, ROOT, ref, md_table):
          md_table(pd.DataFrame(frows)), ""])
 
     # ---------------- Supplementary Table 13
-    S = pd.read_csv(R / "rev_plant_settings.csv")
+    S = pd.read_csv(R / "ext_plant_settings.csv")
     S = S[S.plastic == US]
     order = list(dict.fromkeys(S.setting))
     lab = dict(zip(S.setting, S.label))
@@ -148,17 +148,17 @@ def revision_parts(R, ROOT, ref, md_table):
                 r = C[(C.archetype == a) & (C.method == m) & (C.target == t)]
                 row[TLAB[t]] = lim(r.x_star.iloc[0], r.status.iloc[0], r.x_carbon.iloc[0]) if len(r) else "–"
             crow.append(row)
-    D = pd.read_csv(R / "rev_dominance_summary.csv")
+    D = pd.read_csv(R / "ext_dominance_summary.csv")
     drows = [{"Setting": lab.get(r.setting, r.setting).replace("CO2", "CO₂").replace("CH4", "CH₄"),
               "Spread across PE, PP, PS and PET, landfill, 50% below 89 (pp)": f1(100 * r.spread_across_polymers_landfill_50),
               "Spread across counterfactuals and rule books, US resin mix, carbon-only limits (pp)": f1(100 * r.spread_across_rules_and_counterfactuals_US_mix)}
              for _, r in D.iterrows()]
-    L = pd.read_csv(R / "rev_refinery_light_ends.csv")
+    L = pd.read_csv(R / "ext_refinery_light_ends.csv")
     piv = L.pivot_table(index="ft_CH4_sel", columns="ft_alpha", values="jet_MJ_per_kg_dry")
     PS = S
     lrows = [{"FT methane selectivity (%)": f"{100 * s:.1f}", **{f"Jet, α = {a:g} (MJ per kg dry feed)": f"{piv.loc[s, a]:.3f}" for a in piv.columns}}
              for s in piv.index]
-    H = pd.read_csv(R / "rev_ft_h2_limited.csv")
+    H = pd.read_csv(R / "ext_ft_h2_limited.csv")
     share_alpha = L.share_MC_draws_yield_responds_to_alpha.iloc[0]
     add(["## Supplementary Table 13 | Plant settings and the blending limit", "",
          "a, Each plant setting changed alone from the central case (US residual MSW, US resin mix, capture). Yields at 0% plastic on the EPA "
@@ -194,7 +194,7 @@ def revision_parts(R, ROOT, ref, md_table):
             "share_plants_median_at_or_above_0.594": "Share of plants with median at or above 0.594", "median_by_year": "Median by reporting year"}
     wrows = [{"Statistic": WLAB.get(r.statistic, r.statistic), "Value": str(r.value).replace(" ", "; ") if r.statistic not in ("median_by_year", "source") else str(r.value)}
              for _, r in Wt.iterrows() if r.statistic != "source"]
-    C14 = pd.read_csv(R / "rev_c14.csv")
+    C14 = pd.read_csv(R / "ext_c14.csv")
     crows = []
     for _, r in C14.iterrows():
         if "critical" in r["item"] or pd.isna(r.plastic_factor):
@@ -229,7 +229,7 @@ def revision_parts(R, ROOT, ref, md_table):
     NB = pd.read_csv(ROOT / "data" / "raw" / "chlorine" / "nbs1985_component_chlorine.csv", comment="#")
     nrows = [{"Component in this model": r.component.replace("_", " "), "Baltimore County, MD": f2(r.Cl_low), "Brooklyn, NY": f2(r.Cl_high),
               "Mean": f2(r.Cl_central), "Source": r.source} for _, r in NB.iterrows()]
-    CC = pd.read_csv(R / "rev_cl_components.csv")
+    CC = pd.read_csv(R / "ext_cl_components.csv")
     SETL = {"low": "Baltimore County values", "central": "Mean of the two cities", "high": "Brooklyn values"}
     ccrows = []
     for s, g in CC.groupby("setting", sort=False):
@@ -265,7 +265,7 @@ def revision_parts(R, ROOT, ref, md_table):
          md_table(pd.DataFrame(calrows)), ""])
 
     # ---------------- Supplementary Table 16
-    LR = pd.read_csv(R / "rev_landfill_regime.csv")
+    LR = pd.read_csv(R / "ext_landfill_regime.csv")
     RL = {"sanitary_moderate": "Managed, moderate gas collection (central)", "managed_no_gas": "Managed, no gas collection",
           "dumpsite": "Unmanaged dumpsite", "matched": "Matched: weighted by the group's disposal shares"}
     lrows = []
@@ -282,14 +282,14 @@ def revision_parts(R, ROOT, ref, md_table):
          md_table(pd.DataFrame(lrows)), ""])
 
     # ---------------- Supplementary Table 17
-    T = pd.read_csv(R / "rev_tea_at_limits.csv")
+    T = pd.read_csv(R / "ext_tea_at_limits.csv")
     CF = {"CI_none": "No counterfactual", "CI_landfill": "Landfill", "CI_us_mix": "US fate mix"}
     trows = [{"Baseline": BASE[r.archetype], "Counterfactual": CF[r.method], "Limit, 50% below 89 (%)": lim(r.x_star, r.status),
               "Fossil jet price (USD GJ⁻¹)": f1(r.fossil_jet_price), "Selling price at 0% (USD GJ⁻¹)": f2(r.MFSP_x0),
               "Selling price at the limit (USD GJ⁻¹)": f2(r.MFSP_xstar), "CI at 0% (g CO₂e MJ⁻¹)": f1(r.CI_x0),
               "CI at the limit (g CO₂e MJ⁻¹)": f1(r.CI_xstar), "Abatement cost at 0% (USD t⁻¹ CO₂e)": f"{r.abatement_x0:.0f}",
               "Abatement cost at the limit (USD t⁻¹ CO₂e)": f"{r.abatement_xstar:.0f}"} for _, r in T.iterrows()]
-    SW = pd.read_csv(R / "rev_tea_sweep.csv")
+    SW = pd.read_csv(R / "ext_tea_sweep.csv")
     BE = SW[SW.breakeven_plastic_price.notna()]
     TF = {-93.1: "Northeast (highest regional)", -62.6: "US average", -47.6: "Southeast (lowest regional)"}
     berows = [{"Baseline": BASE[r.archetype], "Tipping fee (USD t⁻¹)": f"{-r.tipping_fee:.1f}", "Region": TF.get(round(r.tipping_fee, 1), ""),
@@ -307,7 +307,7 @@ def revision_parts(R, ROOT, ref, md_table):
          md_table(pd.DataFrame(berows)), ""])
 
     # ---------------- Supplementary Table 18
-    CV = pd.read_csv(R / "rev_convergence.csv")
+    CV = pd.read_csv(R / "ext_convergence.csv")
     MCc = CV[CV.analysis == "Monte Carlo"]
 
     def clab(c):
@@ -336,7 +336,7 @@ def revision_parts(R, ROOT, ref, md_table):
          md_table(pd.DataFrame(srows2)), ""])
 
     # ---------------- Supplementary Table 19
-    CO = pd.read_csv(R / "rev_correlated_composition.csv")
+    CO = pd.read_csv(R / "ext_correlated_composition.csv")
     corows = [{"Case": clab(r.case), "Sampling": r.sampling, "Draws": int(r.n), "5th percentile (%)": f"{100 * r.p5:.1f}",
                "Median (%)": f"{100 * r.p50:.1f}", "95th percentile (%)": f"{100 * r.p95:.1f}"} for _, r in CO.iterrows()]
     r0 = CO.iloc[0]
@@ -392,7 +392,7 @@ def revision_parts(R, ROOT, ref, md_table):
          md_table(pd.DataFrame(b21)), ""])
 
     # ---------------- Supplementary Table 22
-    LG = pd.read_csv(R / "rev_ledger.csv")
+    LG = pd.read_csv(R / "ext_ledger.csv")
     def cell(v):
         try:
             return f1(float(v))
@@ -472,10 +472,10 @@ def structural_table(R, md_table):
     E = pd.read_csv(R / "envelope.csv")
     Ec = E[(E.ccs == True) & (E.plastic == US)].set_index(["archetype", "method", "target"])  # noqa: E712
     SC = pd.read_csv(R / "scenarios.csv")
-    PS = pd.read_csv(R / "rev_plant_settings.csv")
-    C14 = pd.read_csv(R / "rev_c14.csv")
-    FATE = pd.read_csv(R / "rev_plastic_fate.csv")
-    CC = pd.read_csv(R / "rev_cl_components.csv")
+    PS = pd.read_csv(R / "ext_plant_settings.csv")
+    C14 = pd.read_csv(R / "ext_c14.csv")
+    FATE = pd.read_csv(R / "ext_plastic_fate.csv")
+    CC = pd.read_csv(R / "ext_cl_components.csv")
     HV = pd.read_csv(R / "hv_check.csv")
     POL = E[(E.ccs == True) & (E.archetype == US) & (E.plastic.isin(["PE", "PP", "PS", "PET"]))]  # noqa: E712
     COLS = [("CI_landfill", "50%", "corsia_actual_landfill"), ("CI_us_mix", "50%", "CI_us_mix"), ("corsia_actual_lec", "CORSIA 10%", "corsia_actual_landfill")]
@@ -493,7 +493,7 @@ def structural_table(R, md_table):
         r = M.loc[(US, True, m, t)]
         mc.append(f"{100 * r.p5:.1f}–{100 * r.p95:.1f}")
     row("84 process, economic, life-cycle and composition inputs", "sampled (Monte Carlo, 5th–95th percentiles)", mc)
-    CO = pd.read_csv(R / "rev_correlated_composition.csv")
+    CO = pd.read_csv(R / "ext_correlated_composition.csv")
     dv = []
     for m, t, _ in COLS:
         key = f"{US}|{m}|{t}"
